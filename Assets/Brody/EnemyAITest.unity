@@ -325,6 +325,37 @@ MonoBehaviour:
     m_VarianceClampScale: 0.9
     m_ContrastAdaptiveSharpening: 0
   m_Version: 2
+--- !u!1 &446586055
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 446586056}
+  m_Layer: 0
+  m_Name: GameObject
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &446586056
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 446586055}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -3.76, y: 2.21, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &467992832
 GameObject:
   m_ObjectHideFlags: 0
@@ -3135,7 +3166,23 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9a5f76f8fd11d6a4cae0a99ec203d3a6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HealthTracker
+  MaxHealth: 5
   Health: 20
+  MaxArmor: 5
+  Armor: 0
+--- !u!114 &1176052106
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1176052103}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6d07956167e1a964d9c9824cc3f3f88d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ShootPlayer
+  tracker: {fileID: 446586055}
 --- !u!1 &1350975630
 GameObject:
   m_ObjectHideFlags: 0
@@ -3256,6 +3303,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 8277801690989435969, guid: 90c40dc74c3cbec4e883e9b3df0e88f3, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1176052104}
+    - targetCorrespondingSourceObject: {fileID: 8277801690989435969, guid: 90c40dc74c3cbec4e883e9b3df0e88f3, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1176052106}
   m_SourcePrefab: {fileID: 100100000, guid: 90c40dc74c3cbec4e883e9b3df0e88f3, type: 3}
 --- !u!1 &1770911916
 GameObject:
@@ -3409,3 +3459,4 @@ SceneRoots:
   - {fileID: 1350975632}
   - {fileID: 876963048}
   - {fileID: 750390773}
+  - {fileID: 446586056}
