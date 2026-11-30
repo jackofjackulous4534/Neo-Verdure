@@ -29,13 +29,10 @@ public class SoundManager : MonoBehaviour
         {
             Destroy(this);
         }
-    }
-
-    private void Start()
-    {
         _musicObject = Resources.Load<AudioSource>("MusicObject");
         if (!_musicObject) Debug.LogError("FAILED TO GET MusicObject");
         _musicInstance = Instantiate(_musicObject, Vector3.zero, Quaternion.identity);
+        DontDestroyOnLoad(_musicInstance);
 
         _SFXObject = Resources.Load<AudioSource>("SFXObject");
         if (!_SFXObject) Debug.LogError("FAILED TO GET SFXObject");
@@ -51,10 +48,18 @@ public class SoundManager : MonoBehaviour
 
     public void PlayMusic(AudioClip musicTrack, float volume = 1f, bool resetTrackIfSame = false)
     {
-        //if ()
-        _musicInstance.clip = musicTrack;
+        Debug.Log("playing music:" + musicTrack.name);
+        if (musicTrack == _musicInstance.clip && !resetTrackIfSame) return;
         _musicInstance.volume = volume;
+        _musicInstance.clip = musicTrack;
         _musicInstance.Play();
     }
-
+    public void PauseMusic()
+    {
+        _musicInstance.Pause();
+    }
+    public void ResumeMusic()
+    {
+        _musicInstance.Play();
+    }
 }

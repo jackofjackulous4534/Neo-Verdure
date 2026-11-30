@@ -618,6 +618,53 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::SpawnFXOnDeath
   _deathParticleVFX: {fileID: 508170569971445651, guid: 4a511df98fd9a444093acfdef8595fb8, type: 3}
   _deathSFX: {fileID: 0}
+--- !u!1 &445851854
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 445851856}
+  - component: {fileID: 445851855}
+  m_Layer: 0
+  m_Name: PlayTrackOnStart
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &445851855
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 445851854}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 822e2dc51e434384792d17079df4e6cb, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayTrackOnStart
+  _musicTrack: {fileID: 8300000, guid: 1ac13e20b077aea4c96a87d1904c4a00, type: 3}
+  _volume: 1
+  _resetTrackIfSame: 0
+--- !u!4 &445851856
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 445851854}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -12.6951, y: -1.0096686, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &498988902
 GameObject:
   m_ObjectHideFlags: 0
@@ -1520,7 +1567,7 @@ Transform:
   m_GameObject: {fileID: 906301167}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -1.29, y: -3.04, z: 0}
+  m_LocalPosition: {x: -1.29, y: -2.86, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -2375,7 +2422,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 527, y: 385}
+  m_AnchoredPosition: {x: 97, y: 155}
   m_SizeDelta: {x: 160, y: 30}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1673746138
@@ -2521,7 +2568,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 776, y: 385}
+  m_AnchoredPosition: {x: 346, y: 155}
   m_SizeDelta: {x: 160, y: 30}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1821661705
@@ -2886,7 +2933,7 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 9160670700694774670}
         m_TargetAssemblyTypeName: TestSounds, Assembly-CSharp
-        m_MethodName: PlaySoundTest
+        m_MethodName: Start
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -2968,7 +3015,7 @@ MonoBehaviour:
     m_ActionName: 'Player/Drop[/Keyboard/q]'
   m_NeverAutoSwitchControlSchemes: 0
   m_DefaultControlScheme: Keyboard&Mouse
-  m_DefaultActionMap: df70fa95-8a34-4494-b137-73ab6b9c7d37
+  m_DefaultActionMap: Player
   m_SplitScreenIndex: -1
   m_Camera: {fileID: 0}
 --- !u!114 &5148434053513059351
@@ -3326,3 +3373,4 @@ SceneRoots:
   - {fileID: 413539807}
   - {fileID: 906301173}
   - {fileID: 344118252}
+  - {fileID: 445851856}
