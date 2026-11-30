@@ -11,11 +11,6 @@ public class ValueBar : MonoBehaviour, IDisplaysValue
         maxValue = newMax;
         minValue = newMin;
 
-        if (barDisplay == null)
-        {
-            Debug.LogError("VALUE BAR INCORRECTLY SET UP");
-            return;
-        }
         SetValue(currentValue);
     }
 
@@ -33,6 +28,6 @@ public class ValueBar : MonoBehaviour, IDisplaysValue
 
     private void Awake()
     {
-        SetValue(currentValue);
+        //SetValue(currentValue);
     }
 }
