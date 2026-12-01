@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using Unity.VisualScripting;
 using UnityEngine;
 
+[RequireComponent(typeof(Collider2D))]
 public class DoorScript : MonoBehaviour
 {
     [SerializeField] float openSpeed = 2f;
@@ -29,20 +30,20 @@ public class DoorScript : MonoBehaviour
         {
             transform.position = Vector2.Lerp(transform.position, closedPosition, openSpeed * Time.deltaTime);
         }
+    }
 
-        float playerDistance = Vector2.Distance(transform.position, player.transform.position);
-        if (playerDistance <= 4f)
+    private void OnTriggerEnter2D(Collider2D collision)
+    {
+        if (collision.TryGetComponent(out DoorOpener DO))
         {
-            opened = true;
-        } else if (playerDistance > 4f)
-        {
-            opened = false;
+            StartCoroutine(Open());
         }
     }
-    public IEnumerator open()
+
+    IEnumerator Open()
     {
         opened = true;
-        yield return new WaitForSeconds(4f);
+        yield return new WaitForSeconds(3f);
         opened = false;
     }
 }

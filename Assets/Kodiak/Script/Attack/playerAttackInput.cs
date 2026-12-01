@@ -40,7 +40,8 @@ public class playerAttackInput : MonoBehaviour
         {
             hasGun = true;
             gun.orbitScript.enabled = true;
-        } else if (ctx.started && hasGun)
+        }
+        else if (ctx.started && hasGun)
         {
             hasGun = false;
             gun.orbitScript.enabled = false;

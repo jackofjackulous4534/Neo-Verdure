@@ -35,13 +35,15 @@ public class PlayerMovement : MonoBehaviour
             _rb.linearVelocity = _movement * _moveSpeed * speedMulti;
         }
     }
-
+    private void FixedUpdate()
+    {
+        UpdateSpeed();
+    }
     public void Move(InputAction.CallbackContext ctx)
     {
         // updates movement vector based on WASD
         _movement = ctx.ReadValue<Vector2>();
         // Debug.Log(movement);
-        UpdateSpeed();
     }
     public void Run(InputAction.CallbackContext ctx)
     {
@@ -53,6 +55,5 @@ public class PlayerMovement : MonoBehaviour
         {
             _moveSpeed = _walkSpeed;
         }
-        UpdateSpeed();
     }
 }

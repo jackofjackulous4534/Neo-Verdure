@@ -8,8 +8,9 @@ public class GunScript : MonoBehaviour
     [SerializeField] int MaxAmmo = 25;
     [SerializeField] int Ammo;
     [SerializeField] float fireRate = 0.4f;
-    [SerializeField] float reloadSpeed = 1f;
+    [SerializeField] float reloadSpeed = 2f;
     [SerializeField] bool canShoot;
+    [SerializeField] bool AutoReload;
     [SerializeField] GameObject Bullet;
     [SerializeField] GameObject Muzzle;
     public OrbitAnchorAndAimAtTarget orbitScript;
@@ -35,6 +36,13 @@ public class GunScript : MonoBehaviour
         {
             yield return new WaitForSeconds(reloadSpeed);
             Ammo = MaxAmmo;
+        }
+    }
+    void Update()
+    {
+        if (AutoReload && Ammo <= 0)
+        {
+            StartCoroutine(Reload());
         }
     }
 }

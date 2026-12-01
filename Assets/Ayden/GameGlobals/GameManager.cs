@@ -9,11 +9,20 @@ public class GameManager : MonoBehaviour
     [RuntimeInitializeOnLoadMethod]
     static void OnGameStart()
     {
-        GameObject instance = new GameObject();
-        instance.name = MethodBase.GetCurrentMethod().DeclaringType.ToString();
-        instance.AddComponent<GameManager>();
-        DontDestroyOnLoad(instance);
-        _instance = instance.GetComponent<GameManager>();
+        new GameObject(MethodBase.GetCurrentMethod().DeclaringType.ToString(), typeof(GameManager));
+    }
+
+    private void Awake()
+    {
+        if (!_instance)
+        {
+            _instance = this;
+            DontDestroyOnLoad(_instance);
+        }
+        else
+        {
+            Destroy(this);
+        }
     }
 
     public bool gameRunning = true;
