@@ -30,6 +30,13 @@ public class AStarManager : MonoBehaviour
         tile.hScore = GetDistanceScore(tile, target);
     }
 
+    /// <summary>
+    /// Returns null on failure.
+    /// On success returns a List&lt;Vector3Int&gt; of all positions in the path, ordered from the start position leading to the target position.
+    /// </summary>
+    /// <param name="startPos"></param>
+    /// <param name="targetPos"></param>
+    /// <returns></returns>
     public List<Vector3> GetPath(Vector3 startPos, Vector3 targetPos)
     {
         TileAStarData startTile = _selfTileData.GetTileData(_selfTilemap.WorldToCell(startPos));

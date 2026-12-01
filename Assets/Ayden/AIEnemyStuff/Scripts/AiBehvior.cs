@@ -1,6 +1,14 @@
-using NUnit.Framework;
 using UnityEngine;
 using System.Collections.Generic;
+using System;
+using Unity.VisualScripting;
+
+[Serializable]
+public class TempRayDescriber
+{
+    public float angleOffset = 0f;
+    public float length = 5f;
+}
 
 [RequireComponent(typeof(Rigidbody2D))]
 public class AiBehvior : MonoBehaviour
@@ -11,6 +19,9 @@ public class AiBehvior : MonoBehaviour
 
     [SerializeField] float _sightRange;
     [SerializeField] LayerMask _groundLayer;
+
+    [SerializeField] List<TempRayDescriber> _leftChecks = new List<TempRayDescriber>();
+    [SerializeField] List<TempRayDescriber> _rightChecks = new List<TempRayDescriber>();
 
     private AStarManager _AStar;
     private Rigidbody2D _rb;
@@ -104,6 +115,9 @@ public class AiBehvior : MonoBehaviour
     }
 
     [SerializeField] bool _debug = true;
+    [SerializeField] float _angle = 1f;
+
+    [SerializeField] Transform pos1;
     private void OnDrawGizmos()
     {
         if (!_debug)
@@ -112,5 +126,20 @@ public class AiBehvior : MonoBehaviour
         }
         Gizmos.color = Color.rebeccaPurple;
         Gizmos.DrawWireSphere(transform.position, _sightRange);
+
+        _angle = Vector3.SignedAngle(transform.right, (pos1.position - transform.position), -transform.right);
+
+        Gizmos.color = Color.tomato;
+        Gizmos.DrawLine(transform.position, pos1.position);
+        Gizmos.color = Color.red;
+        Gizmos.DrawLine(transform.position, transform.position + CustomUtilities.GetVectorByAngleAndDistance(5, _angle));
+        foreach (TempRayDescriber rayinfo in _rightChecks)
+        {
+            Gizmos.color = Color.green;
+            Gizmos.DrawLine(transform.position, transform.position + CustomUtilities.GetVectorByAngleAndDistance(rayinfo.length, _angle + rayinfo.angleOffset));
+            Gizmos.color = Color.blue;
+            Gizmos.DrawLine(transform.position, transform.position + CustomUtilities.GetVectorByAngleAndDistance(rayinfo.length, _angle - rayinfo.angleOffset));
+        }
+
     }
 }

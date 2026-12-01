@@ -152,6 +152,7 @@ MonoBehaviour:
   startTransform: {fileID: 1980743452}
   targetTransform: {fileID: 5592111164222588843}
   path: []
+  _giveNullNotifications: 0
   framesPerRequest: 2
 --- !u!4 &27890747
 Transform:
@@ -903,11 +904,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3553713080776402026, guid: fe857012e38f73745b2c5efbe006ad67, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -7.5
+      value: -5.09
       objectReference: {fileID: 0}
     - target: {fileID: 3553713080776402026, guid: fe857012e38f73745b2c5efbe006ad67, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -2.32
+      value: -6.93
       objectReference: {fileID: 0}
     - target: {fileID: 3553713080776402026, guid: fe857012e38f73745b2c5efbe006ad67, type: 3}
       propertyPath: m_LocalPosition.z
@@ -964,6 +965,46 @@ PrefabInstance:
     - target: {fileID: 6770232920579155236, guid: fe857012e38f73745b2c5efbe006ad67, type: 3}
       propertyPath: _groundLayer.m_Bits
       value: 128
+      objectReference: {fileID: 0}
+    - target: {fileID: 6770232920579155236, guid: fe857012e38f73745b2c5efbe006ad67, type: 3}
+      propertyPath: _leftChecks.Array.size
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6770232920579155236, guid: fe857012e38f73745b2c5efbe006ad67, type: 3}
+      propertyPath: _rightChecks.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6770232920579155236, guid: fe857012e38f73745b2c5efbe006ad67, type: 3}
+      propertyPath: _rightChecks.Array.data[0].length
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 6770232920579155236, guid: fe857012e38f73745b2c5efbe006ad67, type: 3}
+      propertyPath: _rightChecks.Array.data[1].length
+      value: 1.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 6770232920579155236, guid: fe857012e38f73745b2c5efbe006ad67, type: 3}
+      propertyPath: _rightChecks.Array.data[2].length
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6770232920579155236, guid: fe857012e38f73745b2c5efbe006ad67, type: 3}
+      propertyPath: _rightChecks.Array.data[3].length
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6770232920579155236, guid: fe857012e38f73745b2c5efbe006ad67, type: 3}
+      propertyPath: _rightChecks.Array.data[0].angleOffset
+      value: 15
+      objectReference: {fileID: 0}
+    - target: {fileID: 6770232920579155236, guid: fe857012e38f73745b2c5efbe006ad67, type: 3}
+      propertyPath: _rightChecks.Array.data[1].angleOffset
+      value: 30
+      objectReference: {fileID: 0}
+    - target: {fileID: 6770232920579155236, guid: fe857012e38f73745b2c5efbe006ad67, type: 3}
+      propertyPath: _rightChecks.Array.data[2].angleOffset
+      value: 40
+      objectReference: {fileID: 0}
+    - target: {fileID: 6770232920579155236, guid: fe857012e38f73745b2c5efbe006ad67, type: 3}
+      propertyPath: _rightChecks.Array.data[3].angleOffset
+      value: 40
       objectReference: {fileID: 0}
     m_RemovedComponents:
     - {fileID: 6775620292848932613, guid: fe857012e38f73745b2c5efbe006ad67, type: 3}
@@ -1412,6 +1453,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TilemapTileAStarData
   _wallEdgeTileWeight: 0.3
+  _debug: 1
 --- !u!483693784 &686308759
 TilemapRenderer:
   serializedVersion: 2
