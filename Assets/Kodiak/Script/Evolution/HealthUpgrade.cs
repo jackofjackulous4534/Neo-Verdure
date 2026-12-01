@@ -22,8 +22,7 @@ public class HealthUpgrade : MonoBehaviour
         {
             if (collision.gameObject.TryGetComponent<HealthTracker>(out HealthTracker HT))
             {
-                HT.MaxHealth = HT.MaxHealth * 2;
-                HT.Health = HT.MaxHealth;
+                HT.SetHealth(HT.MaxHealth * 2, HT.MaxHealth);
                 Spawner.currentUpgrades -= 1f;
                 Destroy(gameObject);
             }

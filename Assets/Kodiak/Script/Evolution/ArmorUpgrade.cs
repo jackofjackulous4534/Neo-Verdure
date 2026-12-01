@@ -20,8 +20,7 @@ public class ArmorUpgrade : MonoBehaviour
         {
             if (collision.gameObject.TryGetComponent<HealthTracker>(out HealthTracker HT))
             {
-                HT.MaxArmor = HT.MaxArmor * 2;
-                HT.Armor = HT.MaxArmor;
+                HT.SetArmor(HT.MaxArmor * 2, HT.Armor);
                 Spawner.currentUpgrades -= 1f;
                 Destroy(gameObject);
             }

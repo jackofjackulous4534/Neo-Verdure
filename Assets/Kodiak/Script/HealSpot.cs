@@ -6,7 +6,10 @@ public class HealSpot : MonoBehaviour
     private HealthTracker healthT;
     [SerializeField] bool healing;
     [SerializeField] float StartTime;
-    [SerializeField] float healAmount;
+    [SerializeField] float healAmountPerSecond;
+    [SerializeField] float multi;
+    [SerializeField] float multiCurrentTime;
+    [SerializeField] float multiMaxTime;
     void OnTriggerEnter2D(Collider2D collision)
     {
         if (collision.TryGetComponent(out HealthTracker HT))
@@ -37,7 +40,12 @@ public class HealSpot : MonoBehaviour
             {
                 if (healing)
                 {
-                    healthT.Health += healAmount * Time.deltaTime;
+                    if (multiCurrentTime < multiMaxTime)
+                    {
+                        multiCurrentTime += Time.deltaTime;
+                        multi += 0.001f;
+                    }
+                    healthT.Heal((healAmountPerSecond * multi) * Time.deltaTime);
                 }
             }
             else

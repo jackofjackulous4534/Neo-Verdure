@@ -3,10 +3,14 @@ using UnityEngine;
 
 public class HealthTracker : MonoBehaviour//, IHasTeam
 {
-    public float MaxHealth = 5f;
-    public float Health = 5f;
-    public float MaxArmor = 5f;
-    public float Armor = 0f;
+    public float MaxHealth { get { return _maxHealth; } }
+    private float _maxHealth = 5f;
+    public float Health { get { return _health; } }
+    private float _health = 1f;
+    public float MaxArmor { get { return _maxArmor; } }
+    private float _maxArmor = 5f;
+    public float Armor { get { return _armor; } }
+    private float _armor = 0f;
     public event Action HealthZero;
     public event Action<float> HealthChanged;
     public event Action<float> ArmorChanged;
@@ -18,18 +22,35 @@ public class HealthTracker : MonoBehaviour//, IHasTeam
         if (Armor > 0)
         {
             damage = damage * 0.7f;
-            Armor = Mathf.Clamp(Armor - damage, 0, MaxArmor);
-            ArmorChanged?.Invoke(Armor);
+            _armor = Mathf.Clamp(_armor - damage, 0, _maxArmor);
+            ArmorChanged?.Invoke(_armor);
         }
         else
         {
-            Health = Mathf.Clamp(Health - damage, 0, MaxHealth);
-            HealthChanged?.Invoke(Health);
+            _health = Mathf.Clamp(_health - damage, 0, _maxHealth);
+            HealthChanged?.Invoke(_health);
         }
 
         if (Health <= 0)
         {
             HealthZero?.Invoke();
         }
+    }
+    public void SetHealth(float MaxHealth, float Health)
+    {
+        _maxHealth = MaxHealth;
+        _health = Health;
+        HealthChanged?.Invoke(_health);
+    }
+    public void SetArmor(float MaxArmor, float Armor)
+    {
+        _maxArmor = MaxArmor;
+        _armor = Armor;
+        ArmorChanged?.Invoke(_armor);
+    }
+    public void Heal(float healAmount)
+    {
+        _health += healAmount;
+        HealthChanged?.Invoke(_health);
     }
 }
