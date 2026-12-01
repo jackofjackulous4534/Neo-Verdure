@@ -10,11 +10,11 @@ using UnityEngine.Tilemaps;
 public class TilemapTileAStarData : MonoBehaviour
 {
     [System.NonSerialized] public Dictionary<Vector3Int, TileAStarData> tilemapData = new Dictionary<Vector3Int, TileAStarData>();
-    private Tilemap selfTilemap;
+    private Tilemap _selfTilemap;
 
     private void Awake()
     {
-        selfTilemap = GetComponent<Tilemap>();
+        _selfTilemap = GetComponent<Tilemap>();
     }
 
     private void Start()
@@ -26,13 +26,14 @@ public class TilemapTileAStarData : MonoBehaviour
     {
         tilemapData = new Dictionary<Vector3Int, TileAStarData>();
 
-        BoundsInt bounds = selfTilemap.cellBounds;
+        // Initial Setup, loop through all positions of tilemap. If a tile exists there, add it to the tiles list.
+        BoundsInt bounds = _selfTilemap.cellBounds;
         for (int x = bounds.xMin; x < bounds.xMax; x++)
         {
             for (int y = bounds.yMin; y < bounds.yMax; y++)
             {
                 Vector3Int pos = new Vector3Int(x, y, 0);
-                if (selfTilemap.GetTile(pos) == null)
+                if (_selfTilemap.GetTile(pos) == null)
                 {
                     continue;
                 }
@@ -41,6 +42,8 @@ public class TilemapTileAStarData : MonoBehaviour
                 tilemapData.Add(pos, tileData);
             }
         }
+
+
     }
 
     public TileAStarData GetTileData(Vector3Int tilePosition)

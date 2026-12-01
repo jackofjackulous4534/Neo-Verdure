@@ -4,35 +4,27 @@ using UnityEngine;
 
 public class EnemyMovement : MonoBehaviour
 {
-    [SerializeField]
-    private float _speed;
-    [SerializeField]
-    private float _rotationSpeed;
-    [SerializeField]
-    private float _obstacleCheckCircle;
-    [SerializeField]
-    private float checkDistance;
-    [SerializeField]
-    private LayerMask obstacleLayerMask;
+    [SerializeField] float _speed;
+    [SerializeField] float _rotationSpeed;
+    [SerializeField] float _obstacleCheckCircle;
+    [SerializeField] float _checkDistance;
+    [SerializeField] LayerMask _obstacleLayerMask;
 
     private Rigidbody2D _rigidbody;
     private PlayerAwareness _playerAwareness;
     private Vector2 _targetDirection;
-    private float directionCooldown;
-    private RaycastHit2D[] obstacleCollision;
-    private float avoidanceCooldown;
-    private Vector2 avoidanceTargetDirection;
+    private float _directionCooldown;
+    private RaycastHit2D[] _obstacleCollision = new RaycastHit2D[10];
+    private float _avoidanceCooldown;
+    private Vector2 _avoidanceTargetDirection;
 
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
     private void Awake()
     {
         _rigidbody = GetComponent<Rigidbody2D>();
         _playerAwareness = GetComponent<PlayerAwareness>();
         _targetDirection = transform.up;
-        obstacleCollision = new RaycastHit2D[10];
     }
 
-    // Update is called once per frame
     void FixedUpdate()
     {
         UpdateTargetDirection();
@@ -54,47 +46,47 @@ public class EnemyMovement : MonoBehaviour
 
     public void RandomDirection()
     {
-        directionCooldown -= Time.deltaTime;
+        _directionCooldown -= Time.deltaTime;
 
-        if (directionCooldown <= 0)
+        if (_directionCooldown <= 0)
         {
             float angleChange = Random.Range(-90f, 90f);
             Quaternion rotation = Quaternion.AngleAxis(angleChange, transform.forward);
             _targetDirection = rotation * _targetDirection;
 
-            directionCooldown = Random.Range(1f, 5f);
+            _directionCooldown = Random.Range(1f, 5f);
         }
     }
 
     private void HandleObstacles()
     {
-        avoidanceCooldown -= Time.deltaTime;
+        _avoidanceCooldown -= Time.deltaTime;
 
         var contactFilter = new ContactFilter2D();
-        contactFilter.SetLayerMask(obstacleLayerMask);
+        contactFilter.SetLayerMask(_obstacleLayerMask);
         int numberOfCollisions = Physics2D.CircleCast(
             transform.position, 
             _obstacleCheckCircle, 
             transform.up, 
             contactFilter, 
-            obstacleCollision, 
-            checkDistance);
+            _obstacleCollision, 
+            _checkDistance);
         for (int index = 0; index < numberOfCollisions; index++)
         {
-            var obstacleCollisions = obstacleCollision[index];
+            var obstacleCollisions = _obstacleCollision[index];
 
             if (obstacleCollisions.collider.gameObject == gameObject)
             {
                 continue;
             }
 
-            if (avoidanceCooldown <= 0)
+            if (_avoidanceCooldown <= 0)
             {
-                avoidanceTargetDirection = obstacleCollisions.normal;
-                avoidanceCooldown = 0.5f;
+                _avoidanceTargetDirection = obstacleCollisions.normal;
+                _avoidanceCooldown = 0.5f;
             }
 
-            var targetRotation = Quaternion.LookRotation(transform.forward, avoidanceTargetDirection);
+            var targetRotation = Quaternion.LookRotation(transform.forward, _avoidanceTargetDirection);
             var rotation = Quaternion.RotateTowards(transform.rotation, targetRotation, _rotationSpeed * Time.deltaTime);
 
             _targetDirection = rotation * Vector2.up;

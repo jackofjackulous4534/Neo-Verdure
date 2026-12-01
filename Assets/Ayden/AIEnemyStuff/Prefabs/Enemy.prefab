@@ -12,8 +12,7 @@ GameObject:
   - component: {fileID: 9182766177540221719}
   - component: {fileID: 1779657096929975995}
   - component: {fileID: 9001317641647629780}
-  - component: {fileID: 6529147182205987660}
-  - component: {fileID: 5195682722849199875}
+  - component: {fileID: 6770232920579155236}
   m_Layer: 0
   m_Name: Enemy
   m_TagString: Untagged
@@ -159,7 +158,7 @@ CircleCollider2D:
   m_CompositeOrder: 0
   m_Offset: {x: 0, y: 0.21133333}
   m_Radius: 0.5
---- !u!114 &6529147182205987660
+--- !u!114 &6770232920579155236
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -168,26 +167,14 @@ MonoBehaviour:
   m_GameObject: {fileID: 2726345577480559550}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 193295fddaa9fda4b865fbf243884cca, type: 3}
+  m_Script: {fileID: 11500000, guid: 15185f45338bd8943b8eecc1a6ca26e8, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::PlayerAwareness
-  _playerAwarenessDistance: 0
---- !u!114 &5195682722849199875
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2726345577480559550}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 9cff6117b10cb90448265c13a26223b9, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::EnemyMovement
-  _speed: 5
-  _rotationSpeed: 5
-  _obstacleCheckCircle: 5
-  checkDistance: 5
-  obstacleLayerMask:
+  m_EditorClassIdentifier: Assembly-CSharp::AiBehvior
+  walkSpeed: 0
+  runSpeed: 0
+  player: {fileID: 0}
+  _sightRange: 0
+  _groundLayer:
     serializedVersion: 2
-    m_Bits: 128
+    m_Bits: 0
+  _debug: 1

@@ -9,26 +9,19 @@ using UnityEngine.Tilemaps;
 [RequireComponent(typeof(TilemapTileAStarData))]
 public class AStarManager : MonoBehaviour
 {
-    private TilemapTileAStarData selfTileData;
-    private Tilemap selfTilemap;
-    [SerializeField] int maxSteps = 10000; // 10,000
+    private TilemapTileAStarData _selfTileData;
+    private Tilemap _selfTilemap;
+    [SerializeField] int _maxIterations = 10000;
 
-    public static AStarManager instance;
     private void Awake()
     {
-        instance = this;
-        selfTileData = GetComponent<TilemapTileAStarData>();
-        selfTilemap = GetComponent<Tilemap>();
-    }
-
-    private void Start()
-    {
-        //GameManager.Instance.pathfindingInstance = this;
+        _selfTileData = GetComponent<TilemapTileAStarData>();
+        _selfTilemap = GetComponent<Tilemap>();
     }
 
     private float GetDistanceScore(TileAStarData tile, TileAStarData target, float offset = 0)
     {
-        return (selfTilemap.CellToWorld(tile.selfPos) - selfTilemap.CellToWorld(target.selfPos)).magnitude + offset;
+        return (_selfTilemap.CellToWorld(tile.selfPos) - _selfTilemap.CellToWorld(target.selfPos)).magnitude + offset;
     }
 
     private void SetTileCost(TileAStarData tile, TileAStarData start, TileAStarData target, float offset = 0)
@@ -39,20 +32,10 @@ public class AStarManager : MonoBehaviour
 
     public List<Vector3> GetPath(Vector3 startPos, Vector3 targetPos)
     {
-        //Debug.Log(selfTilemap);
-        //Debug.Log(selfTilemap.WorldToCell(targetPos));
-        //return null;
-        TileAStarData startTile = selfTileData.GetTileData(selfTilemap.WorldToCell(startPos));
-        TileAStarData targetTile = selfTileData.GetTileData(selfTilemap.WorldToCell(targetPos));
-        //return null;
+        TileAStarData startTile = _selfTileData.GetTileData(_selfTilemap.WorldToCell(startPos));
+        TileAStarData targetTile = _selfTileData.GetTileData(_selfTilemap.WorldToCell(targetPos));
         if (startTile == null || targetTile == null)
         {
-            //Debug.LogWarning("Failed to get start/target tile");
-            //Debug.Log(startPos);
-            //Debug.Log(startTile);
-            //Debug.Log(targetPos);
-            //Debug.Log(targetTile);
-            //Debug.Log("#####");
             return null;
         }
         
@@ -62,20 +45,14 @@ public class AStarManager : MonoBehaviour
         List<Vector3> finalPath = new List<Vector3>();
 
         bool foundPath = false;
-        int currentStep = 0;
+        int currentIteration = 0;
         TileAStarData currentTile;
 
         SetTileCost(startTile, startTile, targetTile);
         openTiles.Add(startTile);
-        while (!foundPath && currentStep < maxSteps)
+        // Setup done, start looking for path.
+        while (!foundPath)
         {
-            //Debug.Log("Step:");
-            //Debug.Log(currentStep);
-            //Debug.Log("closedTiles.Count");
-            //Debug.Log(closedTiles.Count);
-            //Debug.Log("openTiles.Count");
-            //Debug.Log(openTiles.Count);
-            //Debug.Log(openTiles[0].selfPos);
             openTiles = openTiles.OrderBy(t => t.FScore()).ToList();
             currentTile = openTiles[0];
             openTiles.RemoveAt(0);
@@ -85,15 +62,13 @@ public class AStarManager : MonoBehaviour
             {
                 foundPath = true;
             }
-            //Debug.Log("Checking neighbors");
             for (int x = currentTile.selfPos.x - 1; x <= currentTile.selfPos.x + 1; x++)
             {
                 for (int y = currentTile.selfPos.y - 1; y <= currentTile.selfPos.y + 1; y++)
                 {
-                    //Debug.Log(new Vector2(x, y));
                     if (x == currentTile.selfPos.x && y == currentTile.selfPos.y)
                         continue;
-                    TileAStarData neighborTile = selfTileData.GetTileData(new Vector3Int(x, y, 0));
+                    TileAStarData neighborTile = _selfTileData.GetTileData(new Vector3Int(x, y, 0));
                     if (neighborTile == null || closedTiles.Contains(neighborTile))
                         continue;
 
@@ -104,27 +79,24 @@ public class AStarManager : MonoBehaviour
                         if (!openTiles.Contains(neighborTile))
                         {
                             openTiles.Add(neighborTile);
-                            //Debug.Log("add neighbor");
                         }
                     }
                 }
             }
-            currentStep++;
+            currentIteration++;
+            if (currentIteration >= _maxIterations)
+            {
+                return null;
+            }
         }
 
-        if (currentStep >= maxSteps)
-        {
-            //Debug.LogWarning("FAILED TO FIND PATH");
-            //Debug.Log(currentStep);
-            return null;
-        }
-
-        currentStep = 0;
+        // Path found, make it into a list of points to be returned.
+        currentIteration = 0;
         bool madePath = false;
         TileAStarData current = targetTile;
-        while (currentStep < maxSteps)
+        while (!madePath)
         {
-            finalPath.Add(selfTilemap.CellToWorld(current.selfPos) + selfTilemap.cellSize / 2);
+            finalPath.Add(_selfTilemap.CellToWorld(current.selfPos) + _selfTilemap.cellSize / 2);
             if (current == startTile)
             {
                 madePath = true;
@@ -133,19 +105,14 @@ public class AStarManager : MonoBehaviour
                
             if (current.parentTile == null)
             {
-                //Debug.LogWarning("ERROR in generating path");
-                //Debug.Log(current.selfPos);
-                //Debug.Log(startTile.selfPos);
-                //Debug.Log(targetTile.selfPos);
                 return null;
             }
             current = current.parentTile;
-            currentStep++;
-        }
-        if (!madePath)
-        {
-            //Debug.Log("Couldnt make path in time");
-            return null;
+            currentIteration++;
+            if (currentIteration >= _maxIterations)
+            {
+                return null;
+            }
         }
 
         finalPath.Reverse();

@@ -9,6 +9,8 @@ public class TileAStarData
 
     public float FScore()
     {
-        return gScore + hScore;
+        return (gScore + hScore) * scoreWeight;
     }
+
+    public float scoreWeight = 1f;
 }
