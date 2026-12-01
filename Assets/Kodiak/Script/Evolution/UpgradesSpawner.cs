@@ -11,18 +11,30 @@ public class UpgradesSpawner : MonoBehaviour
     public float currentUpgrades;
     void Awake()
     {
-        SpawnOne();
-        SpawnTwo();
+        upgradeOne = Random.Range(0, 3);
+        upgradeTwo = Random.Range(0, 3);
     }
-
+    void Update()
+    {
+        if (upgradeOne == upgradeTwo)
+        {
+            upgradeOne = Random.Range(0, 3);
+            upgradeTwo = Random.Range(0, 3);
+        }
+        if (upgradeOne != upgradeTwo && currentUpgrades == 0)
+        {
+            SpawnOne();
+            SpawnTwo();
+        }
+    }
     void SpawnOne()
     {
-        upgradeOne = Random.Range(0, 2);
         Instantiate(upgrades[upgradeOne], posOne.transform.position, Quaternion.identity);
+        currentUpgrades += 1f;
     }
     void SpawnTwo()
     {
-        upgradeTwo = Random.Range(0, 2);
         Instantiate(upgrades[upgradeTwo], posTwo.transform.position, Quaternion.identity);
+        currentUpgrades += 1f;
     }
 }
