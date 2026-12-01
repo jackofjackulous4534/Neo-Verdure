@@ -19,7 +19,7 @@ public class HealthTracker : MonoBehaviour//, IHasTeam
         {
             damage = damage * 0.7f;
             Armor = Mathf.Clamp(Armor - damage, 0, MaxArmor);
-            HealthChanged?.Invoke(Armor);
+            ArmorChanged?.Invoke(Armor);
         }
         else
         {
