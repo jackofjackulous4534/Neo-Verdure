@@ -904,11 +904,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3553713080776402026, guid: fe857012e38f73745b2c5efbe006ad67, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -6.13
+      value: -7.8
       objectReference: {fileID: 0}
     - target: {fileID: 3553713080776402026, guid: fe857012e38f73745b2c5efbe006ad67, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -1.93
+      value: -2.72
       objectReference: {fileID: 0}
     - target: {fileID: 3553713080776402026, guid: fe857012e38f73745b2c5efbe006ad67, type: 3}
       propertyPath: m_LocalPosition.z
@@ -948,7 +948,7 @@ PrefabInstance:
       objectReference: {fileID: 5592111164222588843}
     - target: {fileID: 6770232920579155236, guid: fe857012e38f73745b2c5efbe006ad67, type: 3}
       propertyPath: _angle
-      value: 40.45
+      value: 49.32191
       objectReference: {fileID: 0}
     - target: {fileID: 6770232920579155236, guid: fe857012e38f73745b2c5efbe006ad67, type: 3}
       propertyPath: _debug
@@ -967,6 +967,10 @@ PrefabInstance:
       value: 4.5
       objectReference: {fileID: 0}
     - target: {fileID: 6770232920579155236, guid: fe857012e38f73745b2c5efbe006ad67, type: 3}
+      propertyPath: _debugAngle
+      value: 75.47585
+      objectReference: {fileID: 0}
+    - target: {fileID: 6770232920579155236, guid: fe857012e38f73745b2c5efbe006ad67, type: 3}
       propertyPath: _sightRange
       value: 0
       objectReference: {fileID: 0}
@@ -980,6 +984,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6770232920579155236, guid: fe857012e38f73745b2c5efbe006ad67, type: 3}
       propertyPath: _rightChecks.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6770232920579155236, guid: fe857012e38f73745b2c5efbe006ad67, type: 3}
+      propertyPath: _terrainRayChecks.Array.size
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 6770232920579155236, guid: fe857012e38f73745b2c5efbe006ad67, type: 3}
@@ -999,6 +1007,10 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 6770232920579155236, guid: fe857012e38f73745b2c5efbe006ad67, type: 3}
+      propertyPath: _terrainRayChecks.Array.data[0].angle
+      value: 23.49
+      objectReference: {fileID: 0}
+    - target: {fileID: 6770232920579155236, guid: fe857012e38f73745b2c5efbe006ad67, type: 3}
       propertyPath: _rightChecks.Array.data[0].angleOffset
       value: 15
       objectReference: {fileID: 0}
@@ -1013,6 +1025,22 @@ PrefabInstance:
     - target: {fileID: 6770232920579155236, guid: fe857012e38f73745b2c5efbe006ad67, type: 3}
       propertyPath: _rightChecks.Array.data[3].angleOffset
       value: 40
+      objectReference: {fileID: 0}
+    - target: {fileID: 6770232920579155236, guid: fe857012e38f73745b2c5efbe006ad67, type: 3}
+      propertyPath: _terrainRayChecks.Array.data[0].length
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 6770232920579155236, guid: fe857012e38f73745b2c5efbe006ad67, type: 3}
+      propertyPath: _terrainRayChecks.Array.data[0].position.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6770232920579155236, guid: fe857012e38f73745b2c5efbe006ad67, type: 3}
+      propertyPath: _terrainRayChecks.Array.data[0].position.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6770232920579155236, guid: fe857012e38f73745b2c5efbe006ad67, type: 3}
+      propertyPath: _terrainRayChecks.Array.data[0].angleOffset
+      value: 16.37
       objectReference: {fileID: 0}
     m_RemovedComponents:
     - {fileID: 6775620292848932613, guid: fe857012e38f73745b2c5efbe006ad67, type: 3}
@@ -6123,7 +6151,7 @@ Transform:
   m_GameObject: {fileID: 8823254451543640194}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -6.1, y: -4.71, z: 0}
+  m_LocalPosition: {x: -3.91, y: 1.46, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
