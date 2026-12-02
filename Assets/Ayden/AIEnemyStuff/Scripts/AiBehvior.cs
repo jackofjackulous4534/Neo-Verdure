@@ -8,7 +8,7 @@ public class AiBehvior : MonoBehaviour
     [Serializable]
     private class RayCastSetup
     {
-        public Vector2 position = Vector2.zero;
+        //public Vector2 position = Vector2.zero;
         public float angle = 0f;
         public float length = 5f;
     }
@@ -38,11 +38,17 @@ public class AiBehvior : MonoBehaviour
         _currentState = state.Idle;
     }
 
-    private void CheckForTerrain()
+    private void CheckForTerrain(Vector3 moveTargetPos)
     {
         foreach (RayCastSetup rayinfo in _terrainRayChecks)
         {
-            //RaycastHit2D hitData = Physics2D.Raycast(transform.position,rayinfo.)
+            // Left
+            RaycastHit2D hitData = Physics2D.Raycast(transform.position, CustomUtilities.AngleToVec2(CustomUtilities.GetAngleOf2DVect(transform.position, moveTargetPos) + rayinfo.angle), rayinfo.length, _groundLayer);
+            if (hitData) Debug.Log("Left wall detected");
+            // Rigth
+            hitData = Physics2D.Raycast(transform.position, CustomUtilities.AngleToVec2(CustomUtilities.GetAngleOf2DVect(transform.position, moveTargetPos) - rayinfo.angle), rayinfo.length, _groundLayer);
+            if (hitData) Debug.Log("Right wall detected");
+
         }
     }
 
@@ -56,6 +62,7 @@ public class AiBehvior : MonoBehaviour
     {
         CheckState();
         ExecuteState();
+        CheckForTerrain(_pos1.position);
     }
 
     private void CheckState()
@@ -126,7 +133,7 @@ public class AiBehvior : MonoBehaviour
     [SerializeField] bool _drawSightRange = true;
     [SerializeField] bool _drawRayChecks = true;
     [SerializeField] float _debugAngle = 1f;
-    [SerializeField] Transform pos1;
+    [SerializeField] Transform _pos1;
     private void OnDrawGizmos()
     {
         if (!_debug)
@@ -139,21 +146,22 @@ public class AiBehvior : MonoBehaviour
         }
         if (_drawRayChecks)
         {
-            _debugAngle = Vector3.SignedAngle(transform.right, (pos1.position - transform.position), transform.forward);
+            if (!_pos1) return;
+            _debugAngle = Vector3.SignedAngle(transform.right, (_pos1.position - transform.position), transform.forward);
 
             Gizmos.color = Color.tomato;
-            Gizmos.DrawLine(transform.position, pos1.position);
+            Gizmos.DrawLine(transform.position, _pos1.position);
             Gizmos.color = Color.red;
             Gizmos.DrawLine(transform.position, transform.position + CustomUtilities.GetVectorByAngleAndDistance(5, _debugAngle));
             foreach (RayCastSetup rayinfo in _terrainRayChecks)
             {
                 Gizmos.color = Color.green; // Left
-                Vector3 finalPos = (transform.position + (Vector3)rayinfo.position) + CustomUtilities.GetVectorByAngleAndDistance(rayinfo.length, _debugAngle + rayinfo.angle);
-                Gizmos.DrawLine(transform.position + (Vector3)rayinfo.position, finalPos);
-
+                Vector3 finalPos = (transform.position + CustomUtilities.GetVectorByAngleAndDistance(rayinfo.length, _debugAngle + rayinfo.angle));
+                Gizmos.DrawLine(transform.position, finalPos);
+                
                 Gizmos.color = Color.blue; // Right
-                finalPos = (transform.position + (Vector3)rayinfo.position) + CustomUtilities.GetVectorByAngleAndDistance(rayinfo.length, _debugAngle - rayinfo.angle);
-                Gizmos.DrawLine(transform.position + (Vector3)rayinfo.position, finalPos);
+                finalPos = (transform.position + CustomUtilities.GetVectorByAngleAndDistance(rayinfo.length, _debugAngle - rayinfo.angle));
+                Gizmos.DrawLine(transform.position, finalPos);
             }
         }
     }

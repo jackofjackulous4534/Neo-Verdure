@@ -1,18 +1,41 @@
 using System;
 using System.Collections.Generic;
+using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
 public static class CustomUtilities
 {
+    /// <summary>
+    /// 
+    /// </summary>
+    /// <param name="startPos"></param>
+    /// <param name="targetPos"></param>
+    /// <returns>Returns angle in degrees</returns>
     public static float GetAngleOf2DVect(Vector2 startPos, Vector2 targetPos)
     {
         Vector2 directonVect = targetPos - startPos;
         return Mathf.Atan2(directonVect.y, directonVect.x) * Mathf.Rad2Deg;
     }
+    /// <summary>
+    /// 
+    /// </summary>
+    /// <param name="distance"></param>
+    /// <param name="angle">Angle in degrees</param>
+    /// <returns></returns>
     public static Vector3 GetVectorByAngleAndDistance(float distance, float angle)
     {
         return new Vector3(Mathf.Cos(angle * Mathf.Deg2Rad) * distance, Mathf.Sin(angle * Mathf.Deg2Rad) * distance, 0);
+    }
+    /// <summary>
+    /// 
+    /// </summary>
+    /// <param name="angle">Angle in degrees</param>
+    /// <returns></returns>
+    public static Vector2 AngleToVec2(float angle)
+    {
+        return new Vector3(Mathf.Cos(angle * Mathf.Deg2Rad) * 1, Mathf.Sin(angle * Mathf.Deg2Rad) * 1, 0);
+
     }
 
     private static Vector2 collisionAverageNormal;
