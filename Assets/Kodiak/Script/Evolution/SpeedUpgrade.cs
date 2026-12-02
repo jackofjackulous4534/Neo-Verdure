@@ -3,6 +3,7 @@ using UnityEngine;
 public class SpeedUpgrade : MonoBehaviour
 {
     [SerializeField] UpgradesSpawner Spawner;
+    [SerializeField] AudioClip _pickUp;
     void Awake()
     {
         Spawner = FindAnyObjectByType<UpgradesSpawner>();
@@ -18,6 +19,7 @@ public class SpeedUpgrade : MonoBehaviour
     {
         if (collision.gameObject.TryGetComponent(out PlayerMovement PM))
         {
+            SoundManager.Instance.PlaySFX(_pickUp, transform.position);
             PM.speedMulti = PM.speedMulti += 0.5f;
             Spawner.currentUpgrades -= 1f;
             Destroy(gameObject);

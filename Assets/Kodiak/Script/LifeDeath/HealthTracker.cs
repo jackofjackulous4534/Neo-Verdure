@@ -3,6 +3,7 @@ using UnityEngine;
 
 public class HealthTracker : MonoBehaviour//, IHasTeam
 {
+    [SerializeField] AudioClip _hitSound;
     public float MaxHealth { get { return _maxHealth; } }
     private float _maxHealth = 5f;
     public float Health { get { return _health; } }
@@ -19,6 +20,7 @@ public class HealthTracker : MonoBehaviour//, IHasTeam
 
     public void TakeDamage(float damage)
     {
+        SoundManager.Instance.PlaySFX(_hitSound, transform.position);
         if (Armor > 0)
         {
             damage = damage * 0.7f;

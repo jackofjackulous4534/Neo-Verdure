@@ -515,6 +515,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::playerAttackInput
   gun: {fileID: 0}
   hasGun: 0
+  _attackSound: {fileID: 8300000, guid: bb7f1825b1d696d428377186fd451625, type: 3}
+  _shootSound: {fileID: 8300000, guid: 34866732ce7b1fa4cb4059830e4bee6e, type: 3}
 --- !u!114 &6795269470974198331
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -527,10 +529,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9a5f76f8fd11d6a4cae0a99ec203d3a6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HealthTracker
-  MaxHealth: 10
-  Health: 10
-  MaxArmor: 5
-  Armor: 0
+  _hitSound: {fileID: 8300000, guid: 001240e2552e4284fb48af28886f9384, type: 3}
 --- !u!114 &1873572867895011157
 MonoBehaviour:
   m_ObjectHideFlags: 0

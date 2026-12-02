@@ -1,7 +1,9 @@
 using System.Collections;
 using System.Collections.Generic;
+using TMPro;
 using Unity.VisualScripting;
 using UnityEngine;
+using UnityEngine.UI;
 
 public class GunScript : MonoBehaviour
 {
@@ -13,6 +15,10 @@ public class GunScript : MonoBehaviour
     [SerializeField] bool AutoReload;
     [SerializeField] GameObject Bullet;
     [SerializeField] GameObject Muzzle;
+    [SerializeField] TextMeshProUGUI AmmoCount;
+    [SerializeField] GameObject AmmoCountObject;
+    [SerializeField] AudioClip _shootSound;
+    public Transform Owner;
     public OrbitAnchorAndAimAtTarget orbitScript;
     void Awake()
     {
@@ -24,6 +30,7 @@ public class GunScript : MonoBehaviour
         {
             canShoot = false;
             Ammo -= 1;
+            SoundManager.Instance.PlaySFX(_shootSound, transform.position);
             Instantiate(Bullet, Muzzle.transform.position, transform.rotation);
             yield return new WaitForSeconds(fireRate);
             canShoot = true;
@@ -40,6 +47,14 @@ public class GunScript : MonoBehaviour
     }
     void Update()
     {
+        if (Owner != null)
+        {
+            AmmoCountObject.SetActive(true);
+        } else
+        {
+            AmmoCountObject.SetActive(false);
+        }
+        AmmoCount.text = (Ammo + "/" + MaxAmmo);
         if (AutoReload && Ammo <= 0)
         {
             StartCoroutine(Reload());
