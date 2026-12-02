@@ -3,9 +3,17 @@ using System.Collections.Generic;
 using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.InputSystem;
+using UnityEngine.UIElements;
 
 public static class CustomUtilities
 {
+    public static Vector2 RotateVec2ByDegrees(Vector2 v, float degrees)
+    {
+        float theta = Mathf.Rad2Deg * degrees;
+        float cs = Mathf.Cos(theta);
+        float sn = Mathf.Sin(theta);
+        return new Vector2(v.x * cs - v.y * sn, v.x * sn + v.y * cs);
+    }
     /// <summary>
     /// 
     /// </summary>

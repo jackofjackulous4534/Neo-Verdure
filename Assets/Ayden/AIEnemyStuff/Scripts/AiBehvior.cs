@@ -38,31 +38,50 @@ public class AiBehvior : MonoBehaviour
         _currentState = state.Idle;
     }
 
-    private void CheckForTerrain(Vector3 moveTargetPos)
+    private Vector3 CorrectMoveForTerrain(Vector3 moveTargetPos)
     {
+        _wallCheckPos = moveTargetPos;
+        Debug.Log(moveTargetPos);
+        bool hasLeftHit = false;
+        bool hasRightHit = false;
         foreach (RayCastSetup rayinfo in _terrainRayChecks)
         {
             // Left
             RaycastHit2D hitData = Physics2D.Raycast(transform.position, CustomUtilities.AngleToVec2(CustomUtilities.GetAngleOf2DVect(transform.position, moveTargetPos) + rayinfo.angle), rayinfo.length, _groundLayer);
-            if (hitData) Debug.Log("Left wall detected");
+            if (hitData)
+            {
+                hasLeftHit = true;
+            }
+            
             // Rigth
             hitData = Physics2D.Raycast(transform.position, CustomUtilities.AngleToVec2(CustomUtilities.GetAngleOf2DVect(transform.position, moveTargetPos) - rayinfo.angle), rayinfo.length, _groundLayer);
-            if (hitData) Debug.Log("Right wall detected");
-
+            if (hitData)
+            {
+                hasRightHit = true;
+            }
         }
+        if (hasLeftHit && !hasRightHit)
+        {
+            moveTargetPos = CustomUtilities.RotateVec2ByDegrees(moveTargetPos, -9f);
+        }
+        if (hasRightHit && !hasLeftHit)
+        {
+            moveTargetPos = CustomUtilities.RotateVec2ByDegrees(moveTargetPos, 9f);
+        }
+
+        return moveTargetPos;
     }
 
     private void MoveTowards(Vector3 targetPosition, float speed)
     {
         Vector2 Direction = targetPosition - transform.position;
         Direction = Direction.normalized * speed;
-        _rb.linearVelocity = Direction;
+        _rb.linearVelocity = CorrectMoveForTerrain(Direction);
     }
     private void Update()
     {
         CheckState();
         ExecuteState();
-        CheckForTerrain(_pos1.position);
     }
 
     private void CheckState()
@@ -133,7 +152,8 @@ public class AiBehvior : MonoBehaviour
     [SerializeField] bool _drawSightRange = true;
     [SerializeField] bool _drawRayChecks = true;
     [SerializeField] float _debugAngle = 1f;
-    [SerializeField] Transform _pos1;
+    [SerializeField] Transform _testTarget;
+    [SerializeField] Vector3 _wallCheckPos;
     private void OnDrawGizmos()
     {
         if (!_debug)
@@ -146,11 +166,12 @@ public class AiBehvior : MonoBehaviour
         }
         if (_drawRayChecks)
         {
-            if (!_pos1) return;
-            _debugAngle = Vector3.SignedAngle(transform.right, (_pos1.position - transform.position), transform.forward);
+            //if ()
+            //if (_wallCheckPos == null) return;
+            _debugAngle = Vector3.SignedAngle(transform.right, (_wallCheckPos - transform.position), transform.forward);
 
             Gizmos.color = Color.tomato;
-            Gizmos.DrawLine(transform.position, _pos1.position);
+            Gizmos.DrawLine(transform.position, _wallCheckPos);
             Gizmos.color = Color.red;
             Gizmos.DrawLine(transform.position, transform.position + CustomUtilities.GetVectorByAngleAndDistance(5, _debugAngle));
             foreach (RayCastSetup rayinfo in _terrainRayChecks)
