@@ -7,6 +7,7 @@ public class playerAttackInput : MonoBehaviour
     private MeleeAttack melee;
     public GunScript gun;
     public bool hasGun;
+    [SerializeField] AudioClip _attackSound;
 
     public void Awake()
     {
@@ -15,8 +16,11 @@ public class playerAttackInput : MonoBehaviour
     // melee attacks
     public void Attack(InputAction.CallbackContext ctx)
     {
-        if (ctx.started)
-        melee.Hit();
+        if (ctx.started && !hasGun)
+        {
+            melee.Hit();
+            SoundManager.Instance.PlaySFX(_attackSound, transform.position);
+        }
     }
     // shoot the gun
     public void Shoot(InputAction.CallbackContext ctx)

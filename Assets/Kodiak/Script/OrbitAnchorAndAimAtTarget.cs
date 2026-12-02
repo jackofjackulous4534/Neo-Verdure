@@ -5,11 +5,11 @@ using UnityEngine.InputSystem;
 public class OrbitAnchorAndAimAtTarget : MonoBehaviour
 {
     [SerializeField] bool isTargetMouse = false;
-    [SerializeField] public Transform targetTransform;
+    public Transform targetTransform;
     [SerializeField] bool rotateTowardsTarget;
     [SerializeField] float rotationOffset = 0f;
 
-    [SerializeField] Transform orbitAnchorTransform;
+    public Transform orbitAnchorTransform;
     [SerializeField] bool orbitTowardsTarget;
     [SerializeField] float orbitDistance = 0.1f;
 

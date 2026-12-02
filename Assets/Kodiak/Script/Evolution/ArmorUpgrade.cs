@@ -3,6 +3,7 @@ using UnityEngine;
 public class ArmorUpgrade : MonoBehaviour
 {
     [SerializeField] UpgradesSpawner Spawner;
+    [SerializeField] AudioClip _pickUp;
     void Awake()
     {
         Spawner = FindAnyObjectByType<UpgradesSpawner>();
@@ -20,6 +21,7 @@ public class ArmorUpgrade : MonoBehaviour
         {
             if (collision.gameObject.TryGetComponent<HealthTracker>(out HealthTracker HT))
             {
+                SoundManager.Instance.PlaySFX(_pickUp, transform.position);
                 HT.SetArmor(HT.MaxArmor * 2, HT.Armor);
                 Spawner.currentUpgrades -= 1f;
                 Destroy(gameObject);

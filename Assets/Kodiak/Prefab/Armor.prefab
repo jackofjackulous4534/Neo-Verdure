@@ -106,6 +106,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6bb272d3480d542428707e6e79fda4ca, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ArmorUpgrade
+  Spawner: {fileID: 0}
+  _pickUp: {fileID: 8300000, guid: 428cdf65cf7226b46afea06f06b37282, type: 3}
 --- !u!61 &8039803457078934024
 BoxCollider2D:
   m_ObjectHideFlags: 0

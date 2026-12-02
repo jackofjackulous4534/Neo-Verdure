@@ -11,6 +11,8 @@ public class DoorScript : MonoBehaviour
     [SerializeField] float openDistanceY = 2f;
     [SerializeField] bool opened;
     public bool locked;
+    [SerializeField] AudioClip _lockedSound;
+    [SerializeField] AudioClip _openSound;
     private Vector2 closedPosition;
     private Vector2 openPosition;
     private PlayerMovement player;
@@ -36,6 +38,13 @@ public class DoorScript : MonoBehaviour
     {
         if (collision.TryGetComponent(out DoorOpener DO))
         {
+            if (locked)
+            {
+                SoundManager.Instance.PlaySFX(_lockedSound, transform.position);
+            } else if (!locked)
+            {
+                SoundManager.Instance.PlaySFX(_openSound, transform.position);
+            }
             StartCoroutine(Open());
         }
     }

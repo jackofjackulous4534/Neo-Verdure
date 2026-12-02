@@ -152,4 +152,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 17d7ba044fc142a40907819ade3acb08, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GunUpgrade
-  Gun: {fileID: 0}
+  Gun: {fileID: 710578865025095515, guid: 4061780d2d2e1e4439f00395e7d124ae, type: 3}
+  _pickUp: {fileID: 8300000, guid: 428cdf65cf7226b46afea06f06b37282, type: 3}
