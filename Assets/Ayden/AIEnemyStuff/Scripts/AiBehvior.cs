@@ -154,7 +154,6 @@ public class AiBehvior : MonoBehaviour
                 Gizmos.color = Color.blue; // Right
                 finalPos = (transform.position + (Vector3)rayinfo.position) + CustomUtilities.GetVectorByAngleAndDistance(rayinfo.length, _debugAngle - rayinfo.angle);
                 Gizmos.DrawLine(transform.position + (Vector3)rayinfo.position, finalPos);
-
             }
         }
     }
