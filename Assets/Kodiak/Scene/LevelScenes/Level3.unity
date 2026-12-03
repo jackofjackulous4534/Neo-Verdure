@@ -1076,14 +1076,14 @@ RectTransform:
   m_GameObject: {fileID: 694300915}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 0.5676629, y: 0.25085574, z: 0.16914}
+  m_LocalScale: {x: 1, y: 1, z: 0}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1816916032}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 18.4, y: 8.1}
+  m_AnchorMin: {x: 0.283658, y: 0.378}
+  m_AnchorMax: {x: 0.8708551, y: 0.6745042}
+  m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &694300917
@@ -1137,7 +1137,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -1028044939536241147, guid: fa7a19fd937d91d48b919d7c859d832b, type: 3}
+  m_Sprite: {fileID: 21300000, guid: fa7a19fd937d91d48b919d7c859d832b, type: 3}
   m_Type: 3
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -12440,7 +12440,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -1028044939536241147, guid: fa7a19fd937d91d48b919d7c859d832b, type: 3}
+  m_Sprite: {fileID: 21300000, guid: fa7a19fd937d91d48b919d7c859d832b, type: 3}
   m_Type: 3
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -12467,14 +12467,14 @@ RectTransform:
   m_GameObject: {fileID: 1245204284}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 0.5676629, y: 0.25085574, z: 0.16914}
+  m_LocalScale: {x: 1, y: 1, z: 0}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1816916032}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 18.4, y: 8.1}
+  m_AnchorMin: {x: 0.28365797, y: 0.37800002}
+  m_AnchorMax: {x: 0.8708551, y: 0.6745042}
+  m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &1268283793
@@ -13469,7 +13469,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: bc4d4f5d7ae0d744c879e768c54f18e2, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 48bf4f65b4b99a44587b2c05280672c7, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
