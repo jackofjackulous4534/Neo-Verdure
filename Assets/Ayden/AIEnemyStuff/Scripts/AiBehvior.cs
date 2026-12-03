@@ -1,8 +1,6 @@
 using System;
 using System.Collections.Generic;
-using TMPro;
 using UnityEngine;
-using static UnityEngine.UI.Image;
 
 [RequireComponent(typeof(Rigidbody2D))]
 public class AiBehvior : MonoBehaviour
@@ -50,32 +48,26 @@ public class AiBehvior : MonoBehaviour
         {
             //Left
             Debug.DrawRay(transform.position, CustomUtilities.RotateVec2ByDegrees(moveTargetPos, rayinfo.angle) * rayinfo.length, Color.blue);
-            RaycastHit2D leftHitData = Physics2D.Raycast(transform.position, CustomUtilities.RotateVec2ByDegrees(moveTargetPos, 90f), rayinfo.length, _groundLayer);
-            Debug.Log("LEFT: ");
-            Debug.Log(CustomUtilities.RotateVec2ByDegrees(moveTargetPos, 90f));
-            Debug.Log(rayinfo.length);
-
-            if (leftHitData) Debug.Log("LEFT HIT");
+            RaycastHit2D leftHitData = Physics2D.Raycast(transform.position, CustomUtilities.RotateVec2ByDegrees(moveTargetPos, rayinfo.angle), rayinfo.length, _groundLayer);
+            if (leftHitData) hasLeftHit = true;
 
             //Right
             Debug.DrawRay(transform.position, CustomUtilities.RotateVec2ByDegrees(moveTargetPos, -rayinfo.angle) * rayinfo.length, Color.green);
-            RaycastHit2D rightHitData = Physics2D.Raycast(transform.position, CustomUtilities.RotateVec2ByDegrees(moveTargetPos, -90f), rayinfo.length, _groundLayer);
-            Debug.Log("RIGHT: ");
-            Debug.Log(CustomUtilities.RotateVec2ByDegrees(moveTargetPos, -90f));
-            Debug.Log(rayinfo.length); 
-            if (leftHitData) Debug.Log("RIGHT HIT");
+            RaycastHit2D rightHitData = Physics2D.Raycast(transform.position, CustomUtilities.RotateVec2ByDegrees(moveTargetPos, -rayinfo.angle), rayinfo.length, _groundLayer);
+            if (rightHitData) hasRightHit = true;
         }
-        //if (hasLeftHit && hasRightHit) Debug.Log("BOTH??");
+        if (hasLeftHit && hasRightHit) Debug.Log("BOTH??");
         if (hasLeftHit && !hasRightHit)
         {
-            //Debug.Log("only left");
-            moveTargetPos = CustomUtilities.RotateVec2ByDegrees(moveTargetPos, -90f);
+            Debug.Log("only left");
+            moveTargetPos = CustomUtilities.RotateVec2ByDegrees(moveTargetPos, -15f);
         }
         if (hasRightHit && !hasLeftHit)
         {
-            //Debug.Log("only right");
-            moveTargetPos = CustomUtilities.RotateVec2ByDegrees(moveTargetPos, 90f);
+            Debug.Log("only right");
+            moveTargetPos = CustomUtilities.RotateVec2ByDegrees(moveTargetPos, 15f);
         }
+        Debug.DrawRay(transform.position, moveTargetPos * 2f, Color.purple);
         return moveTargetPos;
     }
 
@@ -87,19 +79,19 @@ public class AiBehvior : MonoBehaviour
     }
     private void Update() // Blue = Left, Green = Right
     {
-        //CheckState();
-        //ExecuteState();
+        CheckState();
+        ExecuteState();
 
 
-        Vector2 direction = _testTarget.position - transform.position;
-        
+        //Vector2 direction = _testTarget.position - transform.position;
+
         //Debug.DrawRay(transform.position, CustomUtilities.RotateVec2ByDegrees(direction.normalized, 30f), Color.blue);
-        Debug.DrawRay(transform.position, CustomUtilities.RotateVec2ByDegrees(direction.normalized, 0f) * 10f, Color.red);
+        //Debug.DrawRay(transform.position, CustomUtilities.RotateVec2ByDegrees(direction.normalized, 0f) * 10f, Color.red);
         //Debug.DrawRay(transform.position, CustomUtilities.RotateVec2ByDegrees(direction.normalized, -30f), Color.green);
-        
-        direction = CorrectMoveForTerrain(direction.normalized) * 1f;
-        //_rb.linearVelocity = Direction;
-        Debug.DrawLine(transform.position, _testTarget.position, Color.white);
+
+        //direction = CorrectMoveForTerrain(direction.normalized) * 1f;
+        //_rb.linearVelocity = direction * 2f;
+        //Debug.DrawLine(transform.position, _testTarget.position, Color.white);
     }
 
     private void CheckState()
