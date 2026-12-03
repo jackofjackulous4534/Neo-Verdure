@@ -17,7 +17,10 @@ public class HealSpot : MonoBehaviour
         if (collision.TryGetComponent(out HealthTracker HT))
         {
             healthT = HT;
-            StartCoroutine(Heal());
+            if (healthT.Health < healthT.MaxHealth)
+            {
+                StartCoroutine(Heal());
+            }
         }
     }
     void OnTriggerExit2D(Collider2D collision)

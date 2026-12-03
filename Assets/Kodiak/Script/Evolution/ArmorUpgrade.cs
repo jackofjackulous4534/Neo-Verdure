@@ -22,7 +22,7 @@ public class ArmorUpgrade : MonoBehaviour
             if (collision.gameObject.TryGetComponent<HealthTracker>(out HealthTracker HT))
             {
                 SoundManager.Instance.PlaySFX(_pickUp, transform.position);
-                HT.SetArmor(HT.MaxArmor * 2, HT.Armor);
+                HT.SetArmor(HT.MaxArmor * 2, HT.MaxArmor * 2);
                 Spawner.currentUpgrades -= 1f;
                 Destroy(gameObject);
             }

@@ -12913,26 +12913,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
-    - target: {fileID: 1877684612844438256, guid: f7f966ed064cf5e4ab83bcb45c7fb1aa, type: 3}
-      propertyPath: m_Sprite
-      value: 
-      objectReference: {fileID: 21300000, guid: d6f325b282635424396c853460dd1e26, type: 3}
-    - target: {fileID: 1877684612844438256, guid: f7f966ed064cf5e4ab83bcb45c7fb1aa, type: 3}
-      propertyPath: m_Color.b
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 1877684612844438256, guid: f7f966ed064cf5e4ab83bcb45c7fb1aa, type: 3}
-      propertyPath: m_Color.g
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 1877684612844438256, guid: f7f966ed064cf5e4ab83bcb45c7fb1aa, type: 3}
-      propertyPath: m_Color.r
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 4465664442099077664, guid: f7f966ed064cf5e4ab83bcb45c7fb1aa, type: 3}
-      propertyPath: m_LocalScale.y
-      value: 1
-      objectReference: {fileID: 0}
     - target: {fileID: 4465664442099077664, guid: f7f966ed064cf5e4ab83bcb45c7fb1aa, type: 3}
       propertyPath: m_LocalPosition.x
       value: -3.58
@@ -12973,65 +12953,9 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 4947590912792808735, guid: f7f966ed064cf5e4ab83bcb45c7fb1aa, type: 3}
-      propertyPath: m_Size.x
-      value: 2.15
-      objectReference: {fileID: 0}
-    - target: {fileID: 4947590912792808735, guid: f7f966ed064cf5e4ab83bcb45c7fb1aa, type: 3}
-      propertyPath: m_Size.y
-      value: 0.3
-      objectReference: {fileID: 0}
-    - target: {fileID: 4947590912792808735, guid: f7f966ed064cf5e4ab83bcb45c7fb1aa, type: 3}
-      propertyPath: m_SpriteTilingProperty.oldSize.x
-      value: 2.15625
-      objectReference: {fileID: 0}
-    - target: {fileID: 4947590912792808735, guid: f7f966ed064cf5e4ab83bcb45c7fb1aa, type: 3}
-      propertyPath: m_SpriteTilingProperty.oldSize.y
-      value: 0.21875
-      objectReference: {fileID: 0}
     - target: {fileID: 7431809506793983635, guid: f7f966ed064cf5e4ab83bcb45c7fb1aa, type: 3}
       propertyPath: m_Name
       value: Door
-      objectReference: {fileID: 0}
-    - target: {fileID: 8151160504402140136, guid: f7f966ed064cf5e4ab83bcb45c7fb1aa, type: 3}
-      propertyPath: m_Size.x
-      value: 2.15
-      objectReference: {fileID: 0}
-    - target: {fileID: 8151160504402140136, guid: f7f966ed064cf5e4ab83bcb45c7fb1aa, type: 3}
-      propertyPath: m_Size.y
-      value: 0.25
-      objectReference: {fileID: 0}
-    - target: {fileID: 8151160504402140136, guid: f7f966ed064cf5e4ab83bcb45c7fb1aa, type: 3}
-      propertyPath: m_IsTrigger
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8151160504402140136, guid: f7f966ed064cf5e4ab83bcb45c7fb1aa, type: 3}
-      propertyPath: m_SpriteTilingProperty.pivot.x
-      value: 0.5
-      objectReference: {fileID: 0}
-    - target: {fileID: 8151160504402140136, guid: f7f966ed064cf5e4ab83bcb45c7fb1aa, type: 3}
-      propertyPath: m_SpriteTilingProperty.pivot.y
-      value: 0.5
-      objectReference: {fileID: 0}
-    - target: {fileID: 8151160504402140136, guid: f7f966ed064cf5e4ab83bcb45c7fb1aa, type: 3}
-      propertyPath: m_SpriteTilingProperty.newSize.x
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 8151160504402140136, guid: f7f966ed064cf5e4ab83bcb45c7fb1aa, type: 3}
-      propertyPath: m_SpriteTilingProperty.newSize.y
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 8151160504402140136, guid: f7f966ed064cf5e4ab83bcb45c7fb1aa, type: 3}
-      propertyPath: m_SpriteTilingProperty.oldSize.x
-      value: 2.15625
-      objectReference: {fileID: 0}
-    - target: {fileID: 8151160504402140136, guid: f7f966ed064cf5e4ab83bcb45c7fb1aa, type: 3}
-      propertyPath: m_SpriteTilingProperty.oldSize.y
-      value: 0.21875
-      objectReference: {fileID: 0}
-    - target: {fileID: 8151160504402140136, guid: f7f966ed064cf5e4ab83bcb45c7fb1aa, type: 3}
-      propertyPath: m_SpriteTilingProperty.adaptiveTilingThreshold
-      value: 0.5
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

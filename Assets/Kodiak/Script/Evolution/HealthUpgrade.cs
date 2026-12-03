@@ -24,7 +24,7 @@ public class HealthUpgrade : MonoBehaviour
             if (collision.gameObject.TryGetComponent<HealthTracker>(out HealthTracker HT))
             {
                 SoundManager.Instance.PlaySFX(_pickUp, transform.position);
-                HT.SetHealth(HT.MaxHealth * 2, HT.MaxHealth);
+                HT.SetHealth(HT.MaxHealth * 2, HT.MaxHealth * 2);
                 Spawner.currentUpgrades -= 1f;
                 Destroy(gameObject);
             }
