@@ -38,9 +38,10 @@ public class AiBehvior : MonoBehaviour
         _currentState = state.Idle;
     }
 
-    private Vector3 CorrectMoveForTerrain(Vector3 moveTargetPos)
+    private Vector3 CorrectMoveForTerrain(Vector3 moveTargetPos) // Blue = Left, Green = Right
     {
         moveTargetPos = moveTargetPos.normalized;
+        Color FixedColor = Color.white;
 
         bool hasLeftHit = false;
         bool hasRightHit = false;
@@ -56,18 +57,23 @@ public class AiBehvior : MonoBehaviour
             RaycastHit2D rightHitData = Physics2D.Raycast(transform.position, CustomUtilities.RotateVec2ByDegrees(moveTargetPos, -rayinfo.angle), rayinfo.length, _groundLayer);
             if (rightHitData) hasRightHit = true;
         }
-        if (hasLeftHit && hasRightHit) Debug.Log("BOTH??");
+        //if (hasLeftHit && hasRightHit) Debug.Log("BOTH??");
         if (hasLeftHit && !hasRightHit)
         {
-            Debug.Log("only left");
+            //Debug.Log("only left");
             moveTargetPos = CustomUtilities.RotateVec2ByDegrees(moveTargetPos, -15f);
+            FixedColor = Color.purple;
+
         }
         if (hasRightHit && !hasLeftHit)
         {
-            Debug.Log("only right");
+            //Debug.Log("only right");
             moveTargetPos = CustomUtilities.RotateVec2ByDegrees(moveTargetPos, 15f);
+            FixedColor = Color.purple;
+
         }
-        Debug.DrawRay(transform.position, moveTargetPos * 2f, Color.purple);
+
+        Debug.DrawRay(transform.position, moveTargetPos * 2f, FixedColor);
         return moveTargetPos;
     }
 
@@ -77,21 +83,10 @@ public class AiBehvior : MonoBehaviour
         direction = CorrectMoveForTerrain(direction.normalized) * speed;
         _rb.linearVelocity = direction;
     }
-    private void Update() // Blue = Left, Green = Right
+    private void Update()
     {
         CheckState();
         ExecuteState();
-
-
-        //Vector2 direction = _testTarget.position - transform.position;
-
-        //Debug.DrawRay(transform.position, CustomUtilities.RotateVec2ByDegrees(direction.normalized, 30f), Color.blue);
-        //Debug.DrawRay(transform.position, CustomUtilities.RotateVec2ByDegrees(direction.normalized, 0f) * 10f, Color.red);
-        //Debug.DrawRay(transform.position, CustomUtilities.RotateVec2ByDegrees(direction.normalized, -30f), Color.green);
-
-        //direction = CorrectMoveForTerrain(direction.normalized) * 1f;
-        //_rb.linearVelocity = direction * 2f;
-        //Debug.DrawLine(transform.position, _testTarget.position, Color.white);
     }
 
     private void CheckState()

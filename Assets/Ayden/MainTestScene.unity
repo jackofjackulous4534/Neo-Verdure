@@ -1532,7 +1532,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 19d4445f8894eea44aab689bb084b0b2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TilemapTileAStarData
-  _wallEdgeTileWeight: 0.3
+  _wallEdgeTileWeight: -0.3
   _debug: 0
 --- !u!483693784 &686308759
 TilemapRenderer:
