@@ -1,6 +1,8 @@
-using UnityEngine;
-using System.Collections.Generic;
 using System;
+using System.Collections.Generic;
+using TMPro;
+using UnityEngine;
+using static UnityEngine.UI.Image;
 
 [RequireComponent(typeof(Rigidbody2D))]
 public class AiBehvior : MonoBehaviour
@@ -40,48 +42,64 @@ public class AiBehvior : MonoBehaviour
 
     private Vector3 CorrectMoveForTerrain(Vector3 moveTargetPos)
     {
-        _wallCheckPos = moveTargetPos;
-        Debug.Log(moveTargetPos);
+        moveTargetPos = moveTargetPos.normalized;
+
         bool hasLeftHit = false;
         bool hasRightHit = false;
         foreach (RayCastSetup rayinfo in _terrainRayChecks)
         {
-            // Left
-            RaycastHit2D hitData = Physics2D.Raycast(transform.position, CustomUtilities.AngleToVec2(CustomUtilities.GetAngleOf2DVect(transform.position, moveTargetPos) + rayinfo.angle), rayinfo.length, _groundLayer);
-            if (hitData)
-            {
-                hasLeftHit = true;
-            }
-            
-            // Rigth
-            hitData = Physics2D.Raycast(transform.position, CustomUtilities.AngleToVec2(CustomUtilities.GetAngleOf2DVect(transform.position, moveTargetPos) - rayinfo.angle), rayinfo.length, _groundLayer);
-            if (hitData)
-            {
-                hasRightHit = true;
-            }
+            //Left
+            Debug.DrawRay(transform.position, CustomUtilities.RotateVec2ByDegrees(moveTargetPos, rayinfo.angle) * rayinfo.length, Color.blue);
+            RaycastHit2D leftHitData = Physics2D.Raycast(transform.position, CustomUtilities.RotateVec2ByDegrees(moveTargetPos, 90f), rayinfo.length, _groundLayer);
+            Debug.Log("LEFT: ");
+            Debug.Log(CustomUtilities.RotateVec2ByDegrees(moveTargetPos, 90f));
+            Debug.Log(rayinfo.length);
+
+            if (leftHitData) Debug.Log("LEFT HIT");
+
+            //Right
+            Debug.DrawRay(transform.position, CustomUtilities.RotateVec2ByDegrees(moveTargetPos, -rayinfo.angle) * rayinfo.length, Color.green);
+            RaycastHit2D rightHitData = Physics2D.Raycast(transform.position, CustomUtilities.RotateVec2ByDegrees(moveTargetPos, -90f), rayinfo.length, _groundLayer);
+            Debug.Log("RIGHT: ");
+            Debug.Log(CustomUtilities.RotateVec2ByDegrees(moveTargetPos, -90f));
+            Debug.Log(rayinfo.length); 
+            if (leftHitData) Debug.Log("RIGHT HIT");
         }
+        //if (hasLeftHit && hasRightHit) Debug.Log("BOTH??");
         if (hasLeftHit && !hasRightHit)
         {
-            moveTargetPos = CustomUtilities.RotateVec2ByDegrees(moveTargetPos, -9f);
+            //Debug.Log("only left");
+            moveTargetPos = CustomUtilities.RotateVec2ByDegrees(moveTargetPos, -90f);
         }
         if (hasRightHit && !hasLeftHit)
         {
-            moveTargetPos = CustomUtilities.RotateVec2ByDegrees(moveTargetPos, 9f);
+            //Debug.Log("only right");
+            moveTargetPos = CustomUtilities.RotateVec2ByDegrees(moveTargetPos, 90f);
         }
-
         return moveTargetPos;
     }
 
     private void MoveTowards(Vector3 targetPosition, float speed)
     {
-        Vector2 Direction = targetPosition - transform.position;
-        Direction = Direction.normalized * speed;
-        _rb.linearVelocity = CorrectMoveForTerrain(Direction);
+        Vector2 direction = targetPosition - transform.position;
+        direction = CorrectMoveForTerrain(direction.normalized) * speed;
+        _rb.linearVelocity = direction;
     }
-    private void Update()
+    private void Update() // Blue = Left, Green = Right
     {
-        CheckState();
-        ExecuteState();
+        //CheckState();
+        //ExecuteState();
+
+
+        Vector2 direction = _testTarget.position - transform.position;
+        
+        //Debug.DrawRay(transform.position, CustomUtilities.RotateVec2ByDegrees(direction.normalized, 30f), Color.blue);
+        Debug.DrawRay(transform.position, CustomUtilities.RotateVec2ByDegrees(direction.normalized, 0f) * 10f, Color.red);
+        //Debug.DrawRay(transform.position, CustomUtilities.RotateVec2ByDegrees(direction.normalized, -30f), Color.green);
+        
+        direction = CorrectMoveForTerrain(direction.normalized) * 1f;
+        //_rb.linearVelocity = Direction;
+        Debug.DrawLine(transform.position, _testTarget.position, Color.white);
     }
 
     private void CheckState()
@@ -150,10 +168,7 @@ public class AiBehvior : MonoBehaviour
     [Header("Debug Gizmo Options")]
     [SerializeField] bool _debug = true;
     [SerializeField] bool _drawSightRange = true;
-    [SerializeField] bool _drawRayChecks = true;
-    [SerializeField] float _debugAngle = 1f;
     [SerializeField] Transform _testTarget;
-    [SerializeField] Vector3 _wallCheckPos;
     private void OnDrawGizmos()
     {
         if (!_debug)
@@ -163,27 +178,6 @@ public class AiBehvior : MonoBehaviour
         if (_drawSightRange) {
             Gizmos.color = Color.rebeccaPurple;
             Gizmos.DrawWireSphere(transform.position, _sightRange);
-        }
-        if (_drawRayChecks)
-        {
-            //if ()
-            //if (_wallCheckPos == null) return;
-            _debugAngle = Vector3.SignedAngle(transform.right, (_wallCheckPos - transform.position), transform.forward);
-
-            Gizmos.color = Color.tomato;
-            Gizmos.DrawLine(transform.position, _wallCheckPos);
-            Gizmos.color = Color.red;
-            Gizmos.DrawLine(transform.position, transform.position + CustomUtilities.GetVectorByAngleAndDistance(5, _debugAngle));
-            foreach (RayCastSetup rayinfo in _terrainRayChecks)
-            {
-                Gizmos.color = Color.green; // Left
-                Vector3 finalPos = (transform.position + CustomUtilities.GetVectorByAngleAndDistance(rayinfo.length, _debugAngle + rayinfo.angle));
-                Gizmos.DrawLine(transform.position, finalPos);
-                
-                Gizmos.color = Color.blue; // Right
-                finalPos = (transform.position + CustomUtilities.GetVectorByAngleAndDistance(rayinfo.length, _debugAngle - rayinfo.angle));
-                Gizmos.DrawLine(transform.position, finalPos);
-            }
         }
     }
 }
