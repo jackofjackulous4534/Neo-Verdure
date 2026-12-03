@@ -7,11 +7,11 @@ public class HealthTracker : MonoBehaviour//, IHasTeam
     public float MaxHealth { get { return _maxHealth; } }
     private float _maxHealth = 5f;
     public float Health { get { return _health; } }
-    private float _health = 1f;
+    private float _health = 5f;
     public float MaxArmor { get { return _maxArmor; } }
     private float _maxArmor = 5f;
     public float Armor { get { return _armor; } }
-    private float _armor = 0f;
+    private float _armor = 5f;
     public event Action HealthZero;
     public event Action<float> HealthChanged;
     public event Action<float> ArmorChanged;
