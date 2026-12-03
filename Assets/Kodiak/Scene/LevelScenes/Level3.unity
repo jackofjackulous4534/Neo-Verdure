@@ -1388,8 +1388,8 @@ Tilemap:
   - first: {x: -2, y: -9, z: 0}
     second:
       serializedVersion: 2
-      m_TileIndex: 6
-      m_TileSpriteIndex: 0
+      m_TileIndex: 3
+      m_TileSpriteIndex: 3
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_TileObjectToInstantiateIndex: 65535
@@ -1398,8 +1398,8 @@ Tilemap:
   - first: {x: -1, y: -9, z: 0}
     second:
       serializedVersion: 2
-      m_TileIndex: 6
-      m_TileSpriteIndex: 0
+      m_TileIndex: 3
+      m_TileSpriteIndex: 3
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_TileObjectToInstantiateIndex: 65535
@@ -12077,8 +12077,8 @@ Tilemap:
     m_RefCount: 0
     m_Data: {fileID: 11400000, guid: 364fd1f01c057b24c8d5f506d7fc6345, type: 2}
   - serializedVersion: 2
-    m_RefCount: 0
-    m_Data: {fileID: 11400000, guid: 2fe3f1af37333f44abe4eee4c83a9144, type: 2}
+    m_RefCount: 2
+    m_Data: {fileID: 11400000, guid: aed4edb58a9968843a319c8d71ffddce, type: 2}
   - serializedVersion: 2
     m_RefCount: 7
     m_Data: {fileID: 11400000, guid: 9d7fa09da1139a1428ec3deb8552e4e6, type: 2}
@@ -12086,11 +12086,11 @@ Tilemap:
     m_RefCount: 719
     m_Data: {fileID: 11400000, guid: 50544809752d09b48bbc1b8b44fe5286, type: 2}
   - serializedVersion: 2
-    m_RefCount: 346
+    m_RefCount: 344
     m_Data: {fileID: 11400000, guid: ac902a6a7d6eba24fae0554976fbcdfe, type: 2}
   m_TileSpriteArray:
   - serializedVersion: 2
-    m_RefCount: 346
+    m_RefCount: 344
     m_Data: {fileID: 725423084, guid: c247225dd1b4a2c4e92cde48b483c1bc, type: 3}
   - serializedVersion: 2
     m_RefCount: 719
@@ -12098,6 +12098,9 @@ Tilemap:
   - serializedVersion: 2
     m_RefCount: 7
     m_Data: {fileID: -1698951673, guid: c247225dd1b4a2c4e92cde48b483c1bc, type: 3}
+  - serializedVersion: 2
+    m_RefCount: 2
+    m_Data: {fileID: 21300000, guid: 7d374b0ce008cef40a7759f19e89e176, type: 3}
   m_TileMatrixArray:
   - serializedVersion: 2
     m_RefCount: 1072
@@ -12918,7 +12921,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 4465664442099077664, guid: f7f966ed064cf5e4ab83bcb45c7fb1aa, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -3.58
+      value: -3.6
       objectReference: {fileID: 0}
     - target: {fileID: 4465664442099077664, guid: f7f966ed064cf5e4ab83bcb45c7fb1aa, type: 3}
       propertyPath: m_LocalPosition.y
