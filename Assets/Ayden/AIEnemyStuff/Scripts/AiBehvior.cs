@@ -13,67 +13,66 @@ public class AiBehvior : MonoBehaviour
         public float length = 5f;
     }
 
-    public float walkSpeed;
-    public float runSpeed;
-    public GameObject player;
-
+    [Header("Setup Vars")]
+    [SerializeField] GameObject _player;
+    [SerializeField] float _runSpeed;
     [SerializeField] float _sightRange;
+    [Header("Terrain Avoidence")]
     [SerializeField] LayerMask _groundLayer;
-
     [SerializeField] List<RayCastSetup> _terrainRayChecks = new List<RayCastSetup>();
+    [Header("Helper Options")]
+    [SerializeField] bool _drawSightRange = true;
+    [SerializeField] bool _drawTerrainAvoidence = false;
 
     private AStarManager _AStar;
     private Rigidbody2D _rb;
-
     private enum state
     {
         Idle, ChaseDirect, ChasePathfind 
     }
-    private state _currentState;
+    private state _currentState = state.Idle;
 
     private void Awake()
     {
-        _AStar = FindAnyObjectByType<AStarManager>();
+        _AStar = FindAnyObjectByType<AStarManager>(); // :/ Service locator? Same for player?
         _rb = GetComponent<Rigidbody2D>();
-        _currentState = state.Idle;
     }
 
     private Vector3 CorrectMoveForTerrain(Vector3 moveTargetPos) // Blue = Left, Green = Right
     {
         moveTargetPos = moveTargetPos.normalized;
-        Color FixedColor = Color.white;
-
+        Color moveDirectionColor = Color.white; // White by defualt, becomes purple if it has been modified.
         bool hasLeftHit = false;
         bool hasRightHit = false;
         foreach (RayCastSetup rayinfo in _terrainRayChecks)
         {
             //Left
-            Debug.DrawRay(transform.position, CustomUtilities.RotateVec2ByDegrees(moveTargetPos, rayinfo.angle) * rayinfo.length, Color.blue);
             RaycastHit2D leftHitData = Physics2D.Raycast(transform.position, CustomUtilities.RotateVec2ByDegrees(moveTargetPos, rayinfo.angle), rayinfo.length, _groundLayer);
             if (leftHitData) hasLeftHit = true;
-
+            if (_drawTerrainAvoidence) Debug.DrawRay(transform.position, CustomUtilities.RotateVec2ByDegrees(moveTargetPos, rayinfo.angle) * rayinfo.length, Color.blue);
+            
             //Right
-            Debug.DrawRay(transform.position, CustomUtilities.RotateVec2ByDegrees(moveTargetPos, -rayinfo.angle) * rayinfo.length, Color.green);
             RaycastHit2D rightHitData = Physics2D.Raycast(transform.position, CustomUtilities.RotateVec2ByDegrees(moveTargetPos, -rayinfo.angle), rayinfo.length, _groundLayer);
             if (rightHitData) hasRightHit = true;
+            if (_drawTerrainAvoidence) Debug.DrawRay(transform.position, CustomUtilities.RotateVec2ByDegrees(moveTargetPos, -rayinfo.angle) * rayinfo.length, Color.green);
         }
-        //if (hasLeftHit && hasRightHit) Debug.Log("BOTH??");
+
+        float correction = 20f; // TEMPish
         if (hasLeftHit && !hasRightHit)
         {
-            //Debug.Log("only left");
-            moveTargetPos = CustomUtilities.RotateVec2ByDegrees(moveTargetPos, -15f);
-            FixedColor = Color.purple;
+            moveTargetPos = CustomUtilities.RotateVec2ByDegrees(moveTargetPos, -correction);
+            moveDirectionColor = Color.purple;
 
         }
         if (hasRightHit && !hasLeftHit)
         {
-            //Debug.Log("only right");
-            moveTargetPos = CustomUtilities.RotateVec2ByDegrees(moveTargetPos, 15f);
-            FixedColor = Color.purple;
+            moveTargetPos = CustomUtilities.RotateVec2ByDegrees(moveTargetPos, correction);
+            moveDirectionColor = Color.purple;
 
         }
 
-        Debug.DrawRay(transform.position, moveTargetPos * 2f, FixedColor);
+        if (_drawTerrainAvoidence) 
+            Debug.DrawRay(transform.position, moveTargetPos * 2f, moveDirectionColor);
         return moveTargetPos;
     }
 
@@ -93,7 +92,7 @@ public class AiBehvior : MonoBehaviour
     {
         if (_currentState == state.Idle)
         {
-            if ((player.transform.position - transform.position).magnitude < _sightRange)
+            if ((_player.transform.position - transform.position).magnitude < _sightRange)
             {
                 _currentState = state.ChaseDirect;
                 return;
@@ -101,12 +100,12 @@ public class AiBehvior : MonoBehaviour
         }
         else if (_currentState == state.ChaseDirect)
         {
-            if ((player.transform.position - transform.position).magnitude > _sightRange)
+            if ((_player.transform.position - transform.position).magnitude > _sightRange)
             {
                 _currentState = state.Idle;
                 return;
             }
-            RaycastHit2D hitData = Physics2D.Linecast(transform.position, player.transform.position, _groundLayer);
+            RaycastHit2D hitData = Physics2D.Linecast(transform.position, _player.transform.position, _groundLayer);
             if (hitData)
             {
                 _currentState = state.ChasePathfind;
@@ -114,12 +113,12 @@ public class AiBehvior : MonoBehaviour
         }
         else if (_currentState == state.ChasePathfind)
         {
-            if ((player.transform.position - transform.position).magnitude > _sightRange)
+            if ((_player.transform.position - transform.position).magnitude > _sightRange)
             {
                 _currentState = state.Idle;
                 return;
             }
-            RaycastHit2D hitData = Physics2D.Linecast(transform.position, player.transform.position, _groundLayer);
+            RaycastHit2D hitData = Physics2D.Linecast(transform.position, _player.transform.position, _groundLayer);
             if (!hitData)
             {
                 _currentState = state.ChaseDirect; 
@@ -135,11 +134,11 @@ public class AiBehvior : MonoBehaviour
         }
         else if (_currentState == state.ChaseDirect)
         {
-            MoveTowards(player.transform.position, runSpeed);
+            MoveTowards(_player.transform.position, _runSpeed);
         }
         else if (_currentState == state.ChasePathfind)
         {
-            List<Vector3> pathPoints = _AStar.GetPath(transform.position, player.transform.position);
+            List<Vector3> pathPoints = _AStar.GetPath(transform.position, _player.transform.position);
             if (pathPoints == null)
             {
                 return;
@@ -148,20 +147,12 @@ public class AiBehvior : MonoBehaviour
             {
                 pathPoints.RemoveAt(0);
             }
-            MoveTowards(pathPoints[0], runSpeed);
+            MoveTowards(pathPoints[0], _runSpeed);
         }
     }
 
-    [Header("Debug Gizmo Options")]
-    [SerializeField] bool _debug = true;
-    [SerializeField] bool _drawSightRange = true;
-    [SerializeField] Transform _testTarget;
     private void OnDrawGizmos()
     {
-        if (!_debug)
-        {
-            return;
-        }
         if (_drawSightRange) {
             Gizmos.color = Color.rebeccaPurple;
             Gizmos.DrawWireSphere(transform.position, _sightRange);
