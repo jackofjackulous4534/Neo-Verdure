@@ -1010,6 +1010,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Enemy
       objectReference: {fileID: 0}
+    - target: {fileID: 2726345577480559550, guid: fe857012e38f73745b2c5efbe006ad67, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3553713080776402026, guid: fe857012e38f73745b2c5efbe006ad67, type: 3}
       propertyPath: m_LocalPosition.x
       value: 3
@@ -5932,9 +5936,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0b6608c411538764a8a94b3990961268, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::OrbitAnchorAndAimAtTarget
-  _isTargetMouse: 1
-  targetTransform: {fileID: 0}
-  _rotateTowardsTarget: 0
+  _isTargetMouse: 0
+  targetTransform: {fileID: 240996015}
+  _rotateTowardsTarget: 1
   _rotationOffset: 0
   orbitAnchorTransform: {fileID: 5592111164222588843}
   _orbitTowardsTarget: 1

@@ -15,19 +15,6 @@ public static class CustomUtilities
     /// <summary>
     /// 
     /// </summary>
-    /// <param name="startPos"></param>
-    /// <param name="targetPos"></param>
-    /// <returns>Returns angle in degrees</returns>
-    [System.Obsolete("DO NOT USE. Use native unity Vector2 and Vector3 funcs instead.")]
-    public static float GetAngleOf2DVect(Vector2 startPos, Vector2 targetPos)
-    {
-        Vector2 directonVect = targetPos - startPos;
-        return Mathf.Atan2(directonVect.y, directonVect.x) * Mathf.Rad2Deg;
-    }
-
-    /// <summary>
-    /// 
-    /// </summary>
     /// <param name="distance"></param>
     /// <param name="angle">Angle in degrees</param>
     /// <returns></returns>

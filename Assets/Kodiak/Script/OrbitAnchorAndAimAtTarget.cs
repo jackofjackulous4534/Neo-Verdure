@@ -5,11 +5,13 @@ using UnityEngine.InputSystem;
 public class OrbitAnchorAndAimAtTarget : MonoBehaviour
 {
     [Header("Target")]
+    [Tooltip("Overides targetTransform")]
     [SerializeField] bool _isTargetMouse = false;
     public Transform targetTransform;
 
     [Header("Rotating")]
     [SerializeField] bool _rotateTowardsTarget;
+    [Tooltip("In Degrees")]
     [SerializeField] float _rotationOffset = 0f;
 
     
@@ -18,22 +20,15 @@ public class OrbitAnchorAndAimAtTarget : MonoBehaviour
     [SerializeField] bool _orbitTowardsTarget;
     [SerializeField] float _orbitDistance = 0.1f;
 
-    private Transform _selfTransform;
     private Vector2 _targetPosition;
-
-    private void Awake()
-    {
-        _selfTransform = GetComponent<Transform>();
-    }
 
     private void FixedUpdate()
     {
         if (!_isTargetMouse && targetTransform == null)
         {
-            _selfTransform.localPosition = Vector3.zero;
+            transform.localPosition = Vector3.zero;
             return;
         }
-
 
         if (_isTargetMouse)
         {
@@ -44,9 +39,8 @@ public class OrbitAnchorAndAimAtTarget : MonoBehaviour
             _targetPosition = (Vector2)targetTransform.position;
         }
 
-        Vector2 selfPos = (Vector2)_selfTransform.position;
-        float angleToTarget = CustomUtilities.GetAngleOf2DVect(orbitAnchorTransform.position, _targetPosition);
-
+        Vector2 selfPos = (Vector2)transform.position;
+        float angleToTarget = Vector2.SignedAngle(Vector2.right, ((Vector3)_targetPosition - orbitAnchorTransform.position).normalized);
         angleToTarget += _rotationOffset;
 
         if (_rotateTowardsTarget)
@@ -55,7 +49,7 @@ public class OrbitAnchorAndAimAtTarget : MonoBehaviour
         }
         if (_orbitTowardsTarget)
         {
-            _selfTransform.position = orbitAnchorTransform.position + CustomUtilities.GetVectorByAngleAndDistance(_orbitDistance, angleToTarget);
+            transform.position = orbitAnchorTransform.position + CustomUtilities.GetVectorByAngleAndDistance(_orbitDistance, angleToTarget);
         }
     }
 }

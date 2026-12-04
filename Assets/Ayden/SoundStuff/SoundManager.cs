@@ -42,7 +42,7 @@ public class SoundManager : MonoBehaviour
     {
         if (!sfx)
         {
-            Debug.LogError("No SFX given");
+            Debug.LogWarning("No SFX given");
             return;
         }
         AudioSource audioInstance = Instantiate(_SFXObject, spawnPos, Quaternion.identity);
