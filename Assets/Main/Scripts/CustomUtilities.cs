@@ -1,28 +1,13 @@
 using System;
 using System.Collections.Generic;
-using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.InputSystem;
-using UnityEngine.UIElements;
 
 public static class CustomUtilities
 {
     public static Vector2 RotateVec2ByDegrees(Vector2 v, float degrees)
     {
         return Quaternion.Euler(0, 0, degrees) * v;
-    }
-
-    /// <summary>
-    /// 
-    /// </summary>
-    /// <param name="startPos"></param>
-    /// <param name="targetPos"></param>
-    /// <returns>Returns angle in degrees</returns>
-    [System.Obsolete("DO NOT USE. Use native unity Vector2 and Vector3 funcs instead.")]
-    public static float GetAngleOf2DVect(Vector2 startPos, Vector2 targetPos)
-    {
-        Vector2 directonVect = targetPos - startPos;
-        return Mathf.Atan2(directonVect.y, directonVect.x) * Mathf.Rad2Deg;
     }
 
     /// <summary>
@@ -80,15 +65,20 @@ public static class CustomUtilities
     public static float Sign(float value)
     {
         if (value == 0)
-            return 0;
+            return 0f;
         else if (value > 0)
-            return 1;
+            return 1f;
         else
-            return -1;
+            return -1f;
     }
 
     public static Vector3 GetMousePos()
     {
+        if (Mouse.current == null)
+        {
+            Debug.LogAssertion("No mouse detected.");
+            return Vector3.zero;
+        }
         Vector3 worldPosition = Camera.main.ScreenToWorldPoint(Mouse.current.position.ReadValue());
         worldPosition.z = 0f;
         return worldPosition;
