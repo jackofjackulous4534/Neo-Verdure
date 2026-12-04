@@ -3,7 +3,7 @@ using System.Collections.Generic;
 using UnityEngine;
 
 [RequireComponent(typeof(Rigidbody2D))]
-public class AiBehvior : MonoBehaviour
+public class AIMovement : MonoBehaviour
 {
     [Serializable]
     private class RayCastSetup
@@ -16,13 +16,19 @@ public class AiBehvior : MonoBehaviour
     [Header("Setup Vars")]
     [SerializeField] float _runSpeed;
     [SerializeField] float _sightRange;
+
     [Header("Terrain Avoidence")]
     [SerializeField] LayerMask _groundLayer;
     [SerializeField] List<RayCastSetup> _terrainRayChecks = new List<RayCastSetup>();
+
     [Header("Helper Options")]
-    [SerializeField] bool _drawSightRange = true;
-    [SerializeField] bool _drawTerrainAvoidence = false;
-    [Header("Optional Setup")]
+    [SerializeField] bool _drawSightRangeAllways = false;
+    [SerializeField] bool _drawSightRangeWhileSelected = true;
+    [Space(8f)]
+    [SerializeField] bool _drawTerrainAvoidenceWhileRunning = false;
+
+    [Header("Optional, see tooltip for details.")]
+    [Tooltip("If left blank the player object needs a PlayerServiceUploader attached.")]
     [SerializeField] GameObject _player;
 
     private AStarManager _AStar;
@@ -136,12 +142,12 @@ public class AiBehvior : MonoBehaviour
             //Left
             RaycastHit2D leftHitData = Physics2D.Raycast(transform.position, CustomUtilities.RotateVec2ByDegrees(moveTargetPos, rayinfo.angle), rayinfo.length, _groundLayer);
             if (leftHitData) hasLeftHit = true;
-            if (_drawTerrainAvoidence) Debug.DrawRay(transform.position, CustomUtilities.RotateVec2ByDegrees(moveTargetPos, rayinfo.angle) * rayinfo.length, Color.blue);
+            if (_drawTerrainAvoidenceWhileRunning) Debug.DrawRay(transform.position, CustomUtilities.RotateVec2ByDegrees(moveTargetPos, rayinfo.angle) * rayinfo.length, Color.blue);
             
             //Right
             RaycastHit2D rightHitData = Physics2D.Raycast(transform.position, CustomUtilities.RotateVec2ByDegrees(moveTargetPos, -rayinfo.angle), rayinfo.length, _groundLayer);
             if (rightHitData) hasRightHit = true;
-            if (_drawTerrainAvoidence) Debug.DrawRay(transform.position, CustomUtilities.RotateVec2ByDegrees(moveTargetPos, -rayinfo.angle) * rayinfo.length, Color.green);
+            if (_drawTerrainAvoidenceWhileRunning) Debug.DrawRay(transform.position, CustomUtilities.RotateVec2ByDegrees(moveTargetPos, -rayinfo.angle) * rayinfo.length, Color.green);
         }
 
         float correction = 20f; // TEMPish
@@ -158,16 +164,23 @@ public class AiBehvior : MonoBehaviour
 
         }
 
-        if (_drawTerrainAvoidence) 
+        if (_drawTerrainAvoidenceWhileRunning) 
             Debug.DrawRay(transform.position, moveTargetPos * 2f, moveDirectionColor);
         return moveTargetPos;
     }
 
     private void OnDrawGizmos()
     {
-        if (_drawSightRange) {
-            Gizmos.color = Color.rebeccaPurple;
-            Gizmos.DrawWireSphere(transform.position, _sightRange);
-        }
+        if (_drawSightRangeAllways) DrawSightRange();
+    }
+    private void OnDrawGizmosSelected()
+    {
+        if (_drawSightRangeWhileSelected) DrawSightRange();
+    }
+
+    private void DrawSightRange()
+    {
+        Gizmos.color = Color.rebeccaPurple;
+        Gizmos.DrawWireSphere(transform.position, _sightRange);
     }
 }

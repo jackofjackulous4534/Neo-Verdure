@@ -13,6 +13,8 @@ GameObject:
   - component: {fileID: 1779657096929975995}
   - component: {fileID: 9001317641647629780}
   - component: {fileID: 6770232920579155236}
+  - component: {fileID: 2056020289127260423}
+  - component: {fileID: 4365437635541743272}
   m_Layer: 0
   m_Name: Enemy
   m_TagString: Untagged
@@ -170,9 +172,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 15185f45338bd8943b8eecc1a6ca26e8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AiBehvior
-  _player: {fileID: 0}
   _runSpeed: 4
-  _sightRange: 99
+  _sightRange: 10
   _groundLayer:
     serializedVersion: 2
     m_Bits: 128
@@ -183,5 +184,36 @@ MonoBehaviour:
     length: 0.85
   - angle: 60
     length: 0.7
-  _drawSightRange: 0
+  _drawSightRange: 1
   _drawTerrainAvoidence: 0
+  _player: {fileID: 0}
+--- !u!114 &2056020289127260423
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2726345577480559550}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a5f76f8fd11d6a4cae0a99ec203d3a6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HealthTracker
+  MaxHealth: 5
+  Health: 5
+  MaxArmor: 0
+  Armor: 0
+--- !u!114 &4365437635541743272
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2726345577480559550}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3de4f20264ec4564abb9d5ed481aa127, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HurtBox
+  _playerTeam: 2
+  _healthTracker: {fileID: 2056020289127260423}
