@@ -105,13 +105,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0b6608c411538764a8a94b3990961268, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::OrbitAnchorAndAimAtTarget
-  isTargetMouse: 1
+  _isTargetMouse: 0
   targetTransform: {fileID: 0}
-  rotateTowardsTarget: 1
-  rotationOffset: 0
+  _rotateTowardsTarget: 0
+  _rotationOffset: 0
   orbitAnchorTransform: {fileID: 5592111163522659205}
-  orbitTowardsTarget: 1
-  orbitDistance: 1.5
+  _orbitTowardsTarget: 0
+  _orbitDistance: 0.1
 --- !u!1 &8823254452205845676
 GameObject:
   m_ObjectHideFlags: 0
@@ -136,6 +136,7 @@ GameObject:
   - component: {fileID: 6051619594037826554}
   - component: {fileID: 4903952188347895789}
   - component: {fileID: 7909835308836087852}
+  - component: {fileID: 8233910924918990829}
   m_Layer: 0
   m_Name: Player
   m_TagString: Player
@@ -400,6 +401,34 @@ MonoBehaviour:
         m_CallState: 2
     m_ActionId: da855e99-f363-4520-b2d7-49701d0d5de4
     m_ActionName: Player/Reload
+  - m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 0}
+        m_TargetAssemblyTypeName: GameOverlayManager, Assembly-CSharp
+        m_MethodName: SetOverlay
+        m_Mode: 3
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 1
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+      - m_Target: {fileID: 0}
+        m_TargetAssemblyTypeName: PauseMenuToggle, Assembly-CSharp
+        m_MethodName: Pause
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+    m_ActionId: ecbb235a-ec5e-4035-9a16-44f92a574b5d
+    m_ActionName: 'Player/Esc[/Keyboard/escape]'
   m_NeverAutoSwitchControlSchemes: 0
   m_DefaultControlScheme: 
   m_DefaultActionMap: 
@@ -516,7 +545,6 @@ MonoBehaviour:
   gun: {fileID: 0}
   hasGun: 0
   _attackSound: {fileID: 8300000, guid: bb7f1825b1d696d428377186fd451625, type: 3}
-  _shootSound: {fileID: 8300000, guid: 34866732ce7b1fa4cb4059830e4bee6e, type: 3}
 --- !u!114 &6795269470974198331
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -530,6 +558,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HealthTracker
   _hitSound: {fileID: 8300000, guid: 001240e2552e4284fb48af28886f9384, type: 3}
+  _maxHealth: 5
+  _health: 5
+  _maxArmor: 5
+  _armor: 5
 --- !u!114 &1873572867895011157
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -653,10 +685,24 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0b6608c411538764a8a94b3990961268, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::OrbitAnchorAndAimAtTarget
-  isTargetMouse: 1
+  _isTargetMouse: 0
   targetTransform: {fileID: 5592111163522659205}
-  rotateTowardsTarget: 1
-  rotationOffset: 0
+  _rotateTowardsTarget: 0
+  _rotationOffset: 0
   orbitAnchorTransform: {fileID: 5592111163522659205}
-  orbitTowardsTarget: 0
-  orbitDistance: 0.1
+  _orbitTowardsTarget: 0
+  _orbitDistance: 0.1
+--- !u!114 &8233910924918990829
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8823254452205845676}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dc50b88f83e5dee41bde10cb0c157b85, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerServiceUploader
+  _service: {fileID: 0}
+  _searchServiceInGameObjectIfNotFound: 1

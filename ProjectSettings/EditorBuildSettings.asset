@@ -29,5 +29,14 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Kodiak/Scene/MainMenu.unity
     guid: d7f60ba8d9246f143bf6802c33b0ed23
+  - enabled: 1
+    path: Assets/Kodiak/Scene/LevelScenes/Level1.unity
+    guid: b6d0967e48356514ba294ea8c3e2c092
+  - enabled: 1
+    path: Assets/Kodiak/Scene/LevelScenes/Level2.unity
+    guid: cd5d05e161d881143b117450a0948028
+  - enabled: 1
+    path: Assets/Kodiak/Scene/LevelScenes/Level3.unity
+    guid: ee80f8f17907135479447c948cd3e626
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
