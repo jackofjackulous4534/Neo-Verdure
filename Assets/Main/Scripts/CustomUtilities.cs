@@ -1,18 +1,51 @@
 using System;
 using System.Collections.Generic;
+using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.InputSystem;
+using UnityEngine.UIElements;
 
 public static class CustomUtilities
 {
+    public static Vector2 RotateVec2ByDegrees(Vector2 v, float degrees)
+    {
+        return Quaternion.Euler(0, 0, degrees) * v;
+    }
+
+    /// <summary>
+    /// 
+    /// </summary>
+    /// <param name="startPos"></param>
+    /// <param name="targetPos"></param>
+    /// <returns>Returns angle in degrees</returns>
+    [System.Obsolete("DO NOT USE. Use native unity Vector2 and Vector3 funcs instead.")]
     public static float GetAngleOf2DVect(Vector2 startPos, Vector2 targetPos)
     {
         Vector2 directonVect = targetPos - startPos;
         return Mathf.Atan2(directonVect.y, directonVect.x) * Mathf.Rad2Deg;
     }
+
+    /// <summary>
+    /// 
+    /// </summary>
+    /// <param name="distance"></param>
+    /// <param name="angle">Angle in degrees</param>
+    /// <returns></returns>
     public static Vector3 GetVectorByAngleAndDistance(float distance, float angle)
     {
         return new Vector3(Mathf.Cos(angle * Mathf.Deg2Rad) * distance, Mathf.Sin(angle * Mathf.Deg2Rad) * distance, 0);
+    }
+
+    /// <summary>
+    /// 
+    /// </summary>
+    /// <param name="angle">Angle in degrees</param>
+    /// <returns></returns>
+    public static Vector2 AngleToVec2(float angle)
+    {
+        //angle *= Mathf.Deg2Rad;
+        //return new Vector3(Mathf.Cos(angle), Mathf.Sin(angle), 0);
+        return Quaternion.Euler(0, 0, angle) * Vector2.right;
     }
 
     private static Vector2 collisionAverageNormal;
