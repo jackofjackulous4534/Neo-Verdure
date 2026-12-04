@@ -5,14 +5,32 @@ using UnityEngine.InputSystem;
 
 public static class CustomUtilities
 {
-    public static float GetAngleOf2DVect(Vector2 startPos, Vector2 targetPos)
+    public static Vector2 RotateVec2ByDegrees(Vector2 v, float degrees)
     {
-        Vector2 directonVect = targetPos - startPos;
-        return Mathf.Atan2(directonVect.y, directonVect.x) * Mathf.Rad2Deg;
+        return Quaternion.Euler(0, 0, degrees) * v;
     }
+
+    /// <summary>
+    /// 
+    /// </summary>
+    /// <param name="distance"></param>
+    /// <param name="angle">Angle in degrees</param>
+    /// <returns></returns>
     public static Vector3 GetVectorByAngleAndDistance(float distance, float angle)
     {
         return new Vector3(Mathf.Cos(angle * Mathf.Deg2Rad) * distance, Mathf.Sin(angle * Mathf.Deg2Rad) * distance, 0);
+    }
+
+    /// <summary>
+    /// 
+    /// </summary>
+    /// <param name="angle">Angle in degrees</param>
+    /// <returns></returns>
+    public static Vector2 AngleToVec2(float angle)
+    {
+        //angle *= Mathf.Deg2Rad;
+        //return new Vector3(Mathf.Cos(angle), Mathf.Sin(angle), 0);
+        return Quaternion.Euler(0, 0, angle) * Vector2.right;
     }
 
     private static Vector2 collisionAverageNormal;
@@ -47,15 +65,20 @@ public static class CustomUtilities
     public static float Sign(float value)
     {
         if (value == 0)
-            return 0;
+            return 0f;
         else if (value > 0)
-            return 1;
+            return 1f;
         else
-            return -1;
+            return -1f;
     }
 
     public static Vector3 GetMousePos()
     {
+        if (Mouse.current == null)
+        {
+            Debug.LogAssertion("No mouse detected.");
+            return Vector3.zero;
+        }
         Vector3 worldPosition = Camera.main.ScreenToWorldPoint(Mouse.current.position.ReadValue());
         worldPosition.z = 0f;
         return worldPosition;
