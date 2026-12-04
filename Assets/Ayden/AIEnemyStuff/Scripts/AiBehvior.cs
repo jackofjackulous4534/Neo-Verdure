@@ -86,6 +86,7 @@ public class AiBehvior : MonoBehaviour
     {
         CheckState();
         ExecuteState();
+        // Profit();
     }
 
     private void CheckState()
@@ -98,6 +99,7 @@ public class AiBehvior : MonoBehaviour
                 return;
             }
         }
+
         else if (_currentState == state.ChaseDirect)
         {
             if ((_player.transform.position - transform.position).magnitude > _sightRange)
@@ -111,6 +113,7 @@ public class AiBehvior : MonoBehaviour
                 _currentState = state.ChasePathfind;
             }
         }
+
         else if (_currentState == state.ChasePathfind)
         {
             if ((_player.transform.position - transform.position).magnitude > _sightRange)
@@ -132,15 +135,18 @@ public class AiBehvior : MonoBehaviour
         {
             _rb.linearVelocity = Vector2.zero;
         }
+
         else if (_currentState == state.ChaseDirect)
         {
             MoveTowards(_player.transform.position, _runSpeed);
         }
+
         else if (_currentState == state.ChasePathfind)
         {
             List<Vector3> pathPoints = _AStar.GetPath(transform.position, _player.transform.position);
             if (pathPoints == null)
             {
+                _rb.linearVelocity = Vector2.zero;
                 return;
             }
             if ((pathPoints[0] - transform.position).magnitude < 1.1f)

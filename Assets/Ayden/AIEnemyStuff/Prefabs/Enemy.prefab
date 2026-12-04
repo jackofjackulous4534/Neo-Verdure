@@ -121,7 +121,7 @@ Rigidbody2D:
   m_Interpolate: 0
   m_SleepingMode: 1
   m_CollisionDetection: 0
-  m_Constraints: 0
+  m_Constraints: 4
 --- !u!58 &9001317641647629780
 CircleCollider2D:
   m_ObjectHideFlags: 0
@@ -156,7 +156,7 @@ CircleCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0.21133333}
+  m_Offset: {x: 0, y: 0}
   m_Radius: 0.5
 --- !u!114 &6770232920579155236
 MonoBehaviour:
@@ -170,11 +170,18 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 15185f45338bd8943b8eecc1a6ca26e8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AiBehvior
-  walkSpeed: 0
-  runSpeed: 0
-  player: {fileID: 0}
-  _sightRange: 0
+  _player: {fileID: 0}
+  _runSpeed: 4
+  _sightRange: 99
   _groundLayer:
     serializedVersion: 2
-    m_Bits: 0
-  _debug: 1
+    m_Bits: 128
+  _terrainRayChecks:
+  - angle: 20
+    length: 1
+  - angle: 40
+    length: 0.85
+  - angle: 60
+    length: 0.7
+  _drawSightRange: 0
+  _drawTerrainAvoidence: 0
