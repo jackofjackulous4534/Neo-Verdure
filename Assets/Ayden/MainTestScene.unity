@@ -334,10 +334,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9a5f76f8fd11d6a4cae0a99ec203d3a6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HealthTracker
-  MaxHealth: 5
-  Health: 1
-  MaxArmor: 5
-  Armor: 0
+  _hitSound: {fileID: 0}
 --- !u!114 &344118249
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -506,10 +503,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9a5f76f8fd11d6a4cae0a99ec203d3a6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HealthTracker
-  MaxHealth: 5
-  Health: 1
-  MaxArmor: 5
-  Armor: 0
+  _hitSound: {fileID: 0}
 --- !u!212 &413539806
 SpriteRenderer:
   serializedVersion: 3
@@ -926,27 +920,17 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 6770232920579155236, guid: fe857012e38f73745b2c5efbe006ad67, type: 3}
-      propertyPath: _player
-      value: 
+      propertyPath: _drawSightRangeAllways
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 6770232920579155236, guid: fe857012e38f73745b2c5efbe006ad67, type: 3}
-      propertyPath: _sightRange
-      value: 99
-      objectReference: {fileID: 0}
-    - target: {fileID: 6770232920579155236, guid: fe857012e38f73745b2c5efbe006ad67, type: 3}
-      propertyPath: _drawSightRange
+      propertyPath: _drawSightRangeWhileSelected
       value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 2726345577480559550, guid: fe857012e38f73745b2c5efbe006ad67, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 1980743458}
-    - targetCorrespondingSourceObject: {fileID: 2726345577480559550, guid: fe857012e38f73745b2c5efbe006ad67, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 1980743457}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: fe857012e38f73745b2c5efbe006ad67, type: 3}
 --- !u!1 &586580072
 GameObject:
@@ -3666,11 +3650,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &887541484 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 2726345577480559550, guid: fe857012e38f73745b2c5efbe006ad67, type: 3}
-  m_PrefabInstance: {fileID: 553590665}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1 &894863754
 GameObject:
   m_ObjectHideFlags: 0
@@ -3840,10 +3819,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9a5f76f8fd11d6a4cae0a99ec203d3a6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HealthTracker
-  MaxHealth: 5
-  Health: 1
-  MaxArmor: 5
-  Armor: 0
+  _hitSound: {fileID: 0}
 --- !u!114 &906301170
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4672,10 +4648,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9a5f76f8fd11d6a4cae0a99ec203d3a6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HealthTracker
-  MaxHealth: 5
-  Health: 10
-  MaxArmor: 5
-  Armor: 0
+  _hitSound: {fileID: 0}
 --- !u!114 &1605364296
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -5597,36 +5570,6 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 3553713080776402026, guid: fe857012e38f73745b2c5efbe006ad67, type: 3}
   m_PrefabInstance: {fileID: 553590665}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &1980743457
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 887541484}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 3de4f20264ec4564abb9d5ed481aa127, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::HurtBox
-  _playerTeam: 2
-  _healthTracker: {fileID: 1980743458}
---- !u!114 &1980743458
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 887541484}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 9a5f76f8fd11d6a4cae0a99ec203d3a6, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::HealthTracker
-  MaxHealth: 5
-  Health: 5
-  MaxArmor: 0
-  Armor: 0
 --- !u!1 &2018798557
 GameObject:
   m_ObjectHideFlags: 0
@@ -5889,7 +5832,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MeleeAttack
   attackTime: 0.15
   coolDownDuration: 0.2
-  damage: 0
+  damage: 1
   attackBox: {fileID: 5530544125467227327}
 --- !u!114 &3914156293085841043
 MonoBehaviour:
@@ -6060,6 +6003,10 @@ MonoBehaviour:
       m_Calls: []
     m_ActionId: da855e99-f363-4520-b2d7-49701d0d5de4
     m_ActionName: 'Player/Reload[/Keyboard/r]'
+  - m_PersistentCalls:
+      m_Calls: []
+    m_ActionId: ecbb235a-ec5e-4035-9a16-44f92a574b5d
+    m_ActionName: 'Player/Esc[/Keyboard/escape]'
   m_NeverAutoSwitchControlSchemes: 0
   m_DefaultControlScheme: Keyboard&Mouse
   m_DefaultActionMap: Player
@@ -6152,10 +6099,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9a5f76f8fd11d6a4cae0a99ec203d3a6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HealthTracker
-  MaxHealth: 5
-  Health: 10
-  MaxArmor: 5
-  Armor: 0
+  _hitSound: {fileID: 0}
 --- !u!114 &6891714970553163644
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -6170,6 +6114,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::playerAttackInput
   gun: {fileID: 0}
   hasGun: 0
+  _attackSound: {fileID: 0}
 --- !u!4 &7436172962040645026
 Transform:
   m_ObjectHideFlags: 0
