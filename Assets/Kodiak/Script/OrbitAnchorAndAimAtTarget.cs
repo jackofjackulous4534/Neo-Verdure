@@ -4,57 +4,58 @@ using UnityEngine.InputSystem;
 
 public class OrbitAnchorAndAimAtTarget : MonoBehaviour
 {
-    [SerializeField] bool isTargetMouse = false;
+    [Header("Target")]
+    [SerializeField] bool _isTargetMouse = false;
     public Transform targetTransform;
-    [SerializeField] bool rotateTowardsTarget;
-    [SerializeField] float rotationOffset = 0f;
 
+    [Header("Rotating")]
+    [SerializeField] bool _rotateTowardsTarget;
+    [SerializeField] float _rotationOffset = 0f;
+
+    
+    [Header("Orbiting")]
     public Transform orbitAnchorTransform;
-    [SerializeField] bool orbitTowardsTarget;
-    [SerializeField] float orbitDistance = 0.1f;
+    [SerializeField] bool _orbitTowardsTarget;
+    [SerializeField] float _orbitDistance = 0.1f;
 
-    private Transform selfTransform;
-    private Vector2 targetPosition;
+    private Transform _selfTransform;
+    private Vector2 _targetPosition;
 
     private void Awake()
     {
-        selfTransform = GetComponent<Transform>();
+        _selfTransform = GetComponent<Transform>();
     }
 
     private void FixedUpdate()
     {
-        if (!isTargetMouse && targetTransform == null)
+        if (!_isTargetMouse && targetTransform == null)
         {
-            selfTransform.localPosition = Vector3.zero;
+            _selfTransform.localPosition = Vector3.zero;
             return;
         }
 
 
-        if (isTargetMouse)
+        if (_isTargetMouse)
         {
-            if (Mouse.current != null)
-            { //Ai
-                Vector2 screenPosition = Mouse.current.position.ReadValue();
-                Vector3 worldPosition = Camera.main.ScreenToWorldPoint(screenPosition);
-                worldPosition.z = 0f; //Ai
-                targetPosition = worldPosition;
-            }
+            _targetPosition = CustomUtilities.GetMousePos();
         }
         else
         {
-            targetPosition = (Vector2)targetTransform.position;
+            _targetPosition = (Vector2)targetTransform.position;
         }
-        Vector2 selfPos = (Vector2)selfTransform.position;
-        float angleToTarget = CustomUtilities.GetAngleOf2DVect(orbitAnchorTransform.position, targetPosition);
-        angleToTarget += rotationOffset;
-        if (rotateTowardsTarget)
+
+        Vector2 selfPos = (Vector2)_selfTransform.position;
+        float angleToTarget = CustomUtilities.GetAngleOf2DVect(orbitAnchorTransform.position, _targetPosition);
+
+        angleToTarget += _rotationOffset;
+
+        if (_rotateTowardsTarget)
         {
             transform.eulerAngles = new Vector3(0, 0, angleToTarget);
         }
-        if (orbitTowardsTarget)
+        if (_orbitTowardsTarget)
         {
-            selfTransform.position = orbitAnchorTransform.position + CustomUtilities.GetVectorByAngleAndDistance(orbitDistance, angleToTarget);
+            _selfTransform.position = orbitAnchorTransform.position + CustomUtilities.GetVectorByAngleAndDistance(_orbitDistance, angleToTarget);
         }
-
     }
 }

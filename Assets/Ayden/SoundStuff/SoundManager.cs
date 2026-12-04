@@ -40,6 +40,11 @@ public class SoundManager : MonoBehaviour
 
     public void PlaySFX(AudioClip sfx, Vector3 spawnPos, float volume = 1f)
     {
+        if (!sfx)
+        {
+            Debug.LogError("No SFX given");
+            return;
+        }
         AudioSource audioInstance = Instantiate(_SFXObject, spawnPos, Quaternion.identity);
         audioInstance.volume = volume;
         audioInstance.PlayOneShot(sfx);

@@ -80,15 +80,20 @@ public static class CustomUtilities
     public static float Sign(float value)
     {
         if (value == 0)
-            return 0;
+            return 0f;
         else if (value > 0)
-            return 1;
+            return 1f;
         else
-            return -1;
+            return -1f;
     }
 
     public static Vector3 GetMousePos()
     {
+        if (Mouse.current == null)
+        {
+            Debug.LogAssertion("No mouse detected.");
+            return Vector3.zero;
+        }
         Vector3 worldPosition = Camera.main.ScreenToWorldPoint(Mouse.current.position.ReadValue());
         worldPosition.z = 0f;
         return worldPosition;

@@ -184,8 +184,9 @@ MonoBehaviour:
     length: 0.85
   - angle: 60
     length: 0.7
-  _drawSightRange: 1
-  _drawTerrainAvoidence: 0
+  _drawSightRangeAllways: 0
+  _drawSightRangeWhileSelected: 1
+  _drawTerrainAvoidenceWhileRunning: 0
   _player: {fileID: 0}
 --- !u!114 &2056020289127260423
 MonoBehaviour:
@@ -199,10 +200,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9a5f76f8fd11d6a4cae0a99ec203d3a6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HealthTracker
-  MaxHealth: 5
-  Health: 5
-  MaxArmor: 0
-  Armor: 0
+  _hitSound: {fileID: 0}
+  _maxHealth: 5
+  _health: 5
+  _maxArmor: 0
+  _armor: 0
 --- !u!114 &4365437635541743272
 MonoBehaviour:
   m_ObjectHideFlags: 0
