@@ -51,7 +51,7 @@ public class AIMovement : MonoBehaviour
         if (ServiceLocator.GetService(out PlayerServiceUploader player)) _player = player.gameObject;
         else Debug.LogError("No Player found.");
     }
-    private void Update()
+    private void FixedUpdate()
     {
         CheckState();
         ExecuteState();
