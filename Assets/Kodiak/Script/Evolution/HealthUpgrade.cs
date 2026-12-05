@@ -5,6 +5,7 @@ using UnityEngine.UI;
 public class HealthUpgrade : MonoBehaviour
 {
     [SerializeField] UpgradesSpawner Spawner;
+    [SerializeField] GameObject Title;
     [SerializeField] AudioClip _pickUp;
     void Awake()
     {
@@ -24,6 +25,7 @@ public class HealthUpgrade : MonoBehaviour
             if (collision.gameObject.TryGetComponent<HealthTracker>(out HealthTracker HT))
             {
                 SoundManager.Instance.PlaySFX(_pickUp, transform.position);
+                Instantiate(Title, transform.position, transform.rotation);
                 HT.SetHealth(HT.MaxHealth * 2, HT.MaxHealth * 2);
                 Spawner.currentUpgrades -= 1f;
                 Destroy(gameObject);

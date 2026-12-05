@@ -5,6 +5,7 @@ using UnityEngine.UI;
 public class DamageUpgrade : MonoBehaviour
 {
     [SerializeField] UpgradesSpawner Spawner;
+    [SerializeField] GameObject Title;
     [SerializeField] AudioClip _pickUp;
     void Awake()
     {
@@ -24,6 +25,7 @@ public class DamageUpgrade : MonoBehaviour
             if (collision.gameObject.TryGetComponent<MeleeAttack>(out MeleeAttack MA))
             {
                 SoundManager.Instance.PlaySFX(_pickUp, transform.position);
+                Instantiate(Title, transform.position, transform.rotation);
                 MA.damage = MA.damage * 2f;
                 Spawner.currentUpgrades -= 1f;
                 Destroy(gameObject);

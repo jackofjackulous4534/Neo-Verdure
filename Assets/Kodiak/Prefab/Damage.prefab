@@ -307,6 +307,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DamageUpgrade
   Spawner: {fileID: 0}
+  Title: {fileID: 7843286263950736278, guid: d27319962abde0240be0d12fba9a15d7, type: 3}
   _pickUp: {fileID: 8300000, guid: 428cdf65cf7226b46afea06f06b37282, type: 3}
 --- !u!50 &2829240774304362128
 Rigidbody2D:
