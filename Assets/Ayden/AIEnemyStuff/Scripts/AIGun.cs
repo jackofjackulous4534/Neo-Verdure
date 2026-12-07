@@ -23,7 +23,7 @@ public class AIGun : MonoBehaviour
             _canShoot = false;
             _ammo -= 1;
             SoundManager.Instance.PlaySFX(_shootSound, transform.position);
-            Instantiate(_bulletPrefab, _muzzle.transform.position, transform.rotation);
+            Instantiate(_bulletPrefab, _muzzle.transform.position, _muzzle.transform.rotation);
             yield return new WaitForSeconds(_fireRate);
             _canShoot = true;
         }
