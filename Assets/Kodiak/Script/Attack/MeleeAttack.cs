@@ -35,7 +35,6 @@ public class MeleeAttack : MonoBehaviour
     {
         if (CustomUtilities.HasTimeElapsed(startCooldownTime, coolDownDuration) && !isAttacking)
         {
-            Debug.Log(_attackSound);
             SoundManager.Instance.PlaySFX(_attackSound, transform.position);
             StartCoroutine(ActivateHitBox());
         }
