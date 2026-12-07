@@ -24,7 +24,7 @@ public class SaveAndLoad : MonoBehaviour
         meleeA.Save();
         playerM.Save();
     }
-    public void Reset()
+    public void SetDefault()
     {
         healthT.ResetStats();
         meleeA.ResetStats();

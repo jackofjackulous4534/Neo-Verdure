@@ -235,7 +235,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9a5f76f8fd11d6a4cae0a99ec203d3a6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HealthTracker
-  _hitSound: {fileID: 0}
+  _hitSound: {fileID: 8300000, guid: 0e92b271950c95742bbf5c8e222565b4, type: 3}
   _maxHealth: 5
   _health: 5
   _maxArmor: 0
@@ -268,8 +268,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3a3191e8018ee8c4ebafd83a21c9d700, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpawnFXOnDeath
-  _deathParticleVFX: {fileID: 0}
-  _deathSFX: {fileID: 0}
+  _deathParticleVFX: {fileID: 594507531900283072, guid: cbffc83270712044682f5e16a5ffcb32, type: 3}
+  _deathSFX: {fileID: 8300000, guid: 0e92b271950c95742bbf5c8e222565b4, type: 3}
 --- !u!114 &3521745142896599761
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -563,7 +563,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 9
   m_MaskInteraction: 0
   m_Sprite: {fileID: 7482667652216324306, guid: 48e93eef0688c4a259cb0eddcd8661f7, type: 3}
   m_Color: {r: 0.95294124, g: 0.5372549, b: 0.5372549, a: 0.16470589}

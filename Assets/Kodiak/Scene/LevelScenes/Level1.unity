@@ -127,10 +127,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
-    - target: {fileID: 2056020289127260423, guid: fe857012e38f73745b2c5efbe006ad67, type: 3}
-      propertyPath: _hitSound
-      value: 
-      objectReference: {fileID: 8300000, guid: 0e92b271950c95742bbf5c8e222565b4, type: 3}
     - target: {fileID: 2726345577480559550, guid: fe857012e38f73745b2c5efbe006ad67, type: 3}
       propertyPath: m_Name
       value: Enemy
@@ -174,18 +170,6 @@ PrefabInstance:
     - target: {fileID: 3553713080776402026, guid: fe857012e38f73745b2c5efbe006ad67, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 3604358227601896291, guid: fe857012e38f73745b2c5efbe006ad67, type: 3}
-      propertyPath: _deathSFX
-      value: 
-      objectReference: {fileID: 8300000, guid: 0e92b271950c95742bbf5c8e222565b4, type: 3}
-    - target: {fileID: 3604358227601896291, guid: fe857012e38f73745b2c5efbe006ad67, type: 3}
-      propertyPath: _deathParticleVFX
-      value: 
-      objectReference: {fileID: 594507531900283072, guid: cbffc83270712044682f5e16a5ffcb32, type: 3}
-    - target: {fileID: 6770232920579155236, guid: fe857012e38f73745b2c5efbe006ad67, type: 3}
-      propertyPath: _player
-      value: 
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -21256,7 +21240,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1896181837580264010, guid: 1eb10ca4fa7729d43b546666933396f4, type: 3}
       propertyPath: m_Enabled
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1896181837580264010, guid: 1eb10ca4fa7729d43b546666933396f4, type: 3}
       propertyPath: m_SortingOrder
@@ -51053,6 +51037,10 @@ PrefabInstance:
     - target: {fileID: 6687600376572969845, guid: 1eb10ca4fa7729d43b546666933396f4, type: 3}
       propertyPath: m_Name
       value: Walkable
+      objectReference: {fileID: 0}
+    - target: {fileID: 6687600376572969845, guid: 1eb10ca4fa7729d43b546666933396f4, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -116095,11 +116083,11 @@ PrefabInstance:
       objectReference: {fileID: 8300000, guid: c8e05a0bd0ad0ce40a007e0ab7db359e, type: 3}
     - target: {fileID: 6826730084118417187, guid: 3d2acc8fc76d48447bf5be670aa93818, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 3.36
+      value: 30.8
       objectReference: {fileID: 0}
     - target: {fileID: 6826730084118417187, guid: 3d2acc8fc76d48447bf5be670aa93818, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 4.13
+      value: 38.9
       objectReference: {fileID: 0}
     - target: {fileID: 6826730084118417187, guid: 3d2acc8fc76d48447bf5be670aa93818, type: 3}
       propertyPath: m_LocalPosition.z

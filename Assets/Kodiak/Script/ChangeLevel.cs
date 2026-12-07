@@ -21,4 +21,9 @@ public class ChangeLevel : MonoBehaviour
         GameManager.Instance.currentLevel += 1;
         RestartLevel();
     }
+
+    public void SetStatsToDefault()
+    {
+        saveSystem.SetDefault();
+    }
 }
