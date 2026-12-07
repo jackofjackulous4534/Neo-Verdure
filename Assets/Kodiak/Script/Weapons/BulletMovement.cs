@@ -1,3 +1,4 @@
+using UnityEditor.UI;
 using UnityEngine;
 
 public class BulletMovement : MonoBehaviour, IHasTeam
@@ -8,6 +9,7 @@ public class BulletMovement : MonoBehaviour, IHasTeam
     private float _startOfLife;
     public PlayerTeams PlayerTeam { get { return _playerTeam; } }
     [SerializeField] PlayerTeams _playerTeam = PlayerTeams.None;
+
     void Awake()
     {
         _startOfLife = Time.time;
@@ -34,7 +36,11 @@ public class BulletMovement : MonoBehaviour, IHasTeam
                     HB.Damage(_damage);
                 }
             }
-            Destroy(gameObject);
+            if (!hitData.collider.isTrigger)
+            {
+                Destroy(gameObject);
+            }
         }
+        transform.localPosition += transform.right * _bulletLife * Time.fixedDeltaTime;
     }
 }
