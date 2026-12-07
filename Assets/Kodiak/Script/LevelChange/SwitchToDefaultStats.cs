@@ -2,9 +2,9 @@ using UnityEngine;
 
 public class SwitchToDefaultStats : MonoBehaviour
 {
-    [SerializeField] ChangeLevel levelChange;
+    [SerializeField] playerStats playerstats; 
     public void ResetStats()
     {
-        levelChange.SetStatsToDefault();
+        playerStats.SetStatsToDefault();
     }
 }
