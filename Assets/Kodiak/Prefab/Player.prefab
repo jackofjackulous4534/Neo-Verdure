@@ -106,7 +106,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::OrbitAnchorAndAimAtTarget
   _isTargetMouse: 0
-  targetTransform: {fileID: 0}
+  targetTransform: {fileID: 5592111163522659205}
   _rotateTowardsTarget: 0
   _rotationOffset: 0
   orbitAnchorTransform: {fileID: 5592111163522659205}
@@ -137,6 +137,8 @@ GameObject:
   - component: {fileID: 4903952188347895789}
   - component: {fileID: 7909835308836087852}
   - component: {fileID: 8233910924918990829}
+  - component: {fileID: 7401924082269082581}
+  - component: {fileID: 7253688934503984993}
   m_Layer: 0
   m_Name: Player
   m_TagString: Player
@@ -594,7 +596,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d8e5e3681a54b1347b194f1f930c577f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HitBox
-  _playerTeam: 0
+  _playerTeam: 1
 --- !u!114 &7440375645598214259
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -607,7 +609,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3de4f20264ec4564abb9d5ed481aa127, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HurtBox
-  _playerTeam: 0
+  _playerTeam: 1
   _healthTracker: {fileID: 6795269470974198331}
 --- !u!114 &9002945825244386864
 MonoBehaviour:
@@ -712,3 +714,31 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlayerServiceUploader
   _service: {fileID: 0}
   _searchServiceInGameObjectIfNotFound: 1
+--- !u!114 &7401924082269082581
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8823254452205845676}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 930c6e874bfb1214eaef952f755c72b5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ChangeLevel
+  saveSystem: {fileID: 0}
+--- !u!114 &7253688934503984993
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8823254452205845676}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 84ab60b169383de4f83c1f5c3f060cf4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveAndLoad
+  healthT: {fileID: 0}
+  meleeA: {fileID: 0}
+  playerM: {fileID: 0}

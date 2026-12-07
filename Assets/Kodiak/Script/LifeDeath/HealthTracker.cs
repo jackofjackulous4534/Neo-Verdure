@@ -20,12 +20,7 @@ public class HealthTracker : MonoBehaviour//, IHasTeam
     [SerializeField] DefaultStats defaultStats;
     //public PlayerTeams PlayerTeam { get { return _playerTeam; } }
     //[SerializeField] PlayerTeams _playerTeam = PlayerTeams.None;
-    void Awake()
-    {
-        Save();
-        Load();
-    }
-    void ResetStats()
+    public void ResetStats()
     {
         if (defaultStats != null)
         {
@@ -35,7 +30,7 @@ public class HealthTracker : MonoBehaviour//, IHasTeam
             _armor = defaultStats.armor;
         }
     }
-    void Load()
+    public void Load()
     {
         if (playerStats != null)
         {
@@ -45,7 +40,7 @@ public class HealthTracker : MonoBehaviour//, IHasTeam
             _armor = playerStats.armor;
         }
     }
-    void Save()
+    public void Save()
     {
         playerStats.MaxHealth = MaxHealth;
         playerStats.health = Health;
