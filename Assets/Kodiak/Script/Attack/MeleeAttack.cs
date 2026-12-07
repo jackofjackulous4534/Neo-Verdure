@@ -18,21 +18,21 @@ public class MeleeAttack : MonoBehaviour
         Save();
         Load();
     }
-    void ResetStats()
+    public void ResetStats()
     {
         if (defaultStats != null)
         {
             damage = playerStats.damage;
         }
     }
-    void Load()
+    public void Load()
     {
         if (playerStats != null)
         {
             damage = playerStats.damage;
         }
     }
-    void Save()
+    public void Save()
     {
         playerStats.damage = damage;
     }

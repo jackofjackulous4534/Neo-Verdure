@@ -23,25 +23,22 @@ public class PlayerMovement : MonoBehaviour
         sprt = GetComponent<SpriteRenderer>();
         _moveSpeed = _walkSpeed;
         slowed = false;
-
-        Save();
-        Load();
     }
-    void ResetStats()
+    public void ResetStats()
     {
         if (playerStats != null)
         {
             speedMulti = playerStats.speedMulti;
         }
     }
-    void Load()
+    public void Load()
     {
         if (playerStats != null)
         {
             speedMulti = playerStats.speedMulti;
         }
     }
-    void Save()
+    public void Save()
     {
         playerStats.speedMulti = speedMulti;
     }
