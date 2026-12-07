@@ -5,19 +5,48 @@ public class HealthTracker : MonoBehaviour//, IHasTeam
 {
     [SerializeField] AudioClip _hitSound;
     public float MaxHealth { get { return _maxHealth; } }
-    private float _maxHealth = 5f;
+    [SerializeField] float _maxHealth = 5f;
     public float Health { get { return _health; } }
-    private float _health = 5f;
+    [SerializeField] float _health = 5f;
     public float MaxArmor { get { return _maxArmor; } }
-    private float _maxArmor = 5f;
+    [SerializeField] float _maxArmor = 5f;
     public float Armor { get { return _armor; } }
-    private float _armor = 5f;
+    [SerializeField] float _armor = 5f;
     public event Action HealthZero;
     public event Action<float> HealthChanged;
     public event Action<float> ArmorChanged;
+
+    [SerializeField] playerStats playerStats;
+    [SerializeField] DefaultStats defaultStats;
     //public PlayerTeams PlayerTeam { get { return _playerTeam; } }
     //[SerializeField] PlayerTeams _playerTeam = PlayerTeams.None;
-
+    public void ResetStats()
+    {
+        if (defaultStats != null)
+        {
+            _maxArmor = defaultStats.MaxArmor;
+            _maxHealth = defaultStats.MaxHealth;
+            _health = defaultStats.health;
+            _armor = defaultStats.armor;
+        }
+    }
+    public void Load()
+    {
+        if (playerStats != null)
+        {
+            _maxArmor = playerStats.MaxArmor;
+            _maxHealth = playerStats.MaxHealth;
+            _health = playerStats.health;
+            _armor = playerStats.armor;
+        }
+    }
+    public void Save()
+    {
+        playerStats.MaxHealth = MaxHealth;
+        playerStats.health = Health;
+        playerStats.MaxArmor = MaxArmor;
+        playerStats.armor = Armor;
+    }
     public void TakeDamage(float damage)
     {
         SoundManager.Instance.PlaySFX(_hitSound, transform.position);

@@ -10,12 +10,17 @@ public class HealSpot : MonoBehaviour
     [SerializeField] float multi;
     [SerializeField] float multiCurrentTime;
     [SerializeField] float multiMaxTime;
+    [SerializeField] AudioClip healingSound;
+    [SerializeField] AudioClip fullHeathSound;
     void OnTriggerEnter2D(Collider2D collision)
     {
         if (collision.TryGetComponent(out HealthTracker HT))
         {
             healthT = HT;
-            StartCoroutine(Heal());
+            if (healthT.Health < healthT.MaxHealth)
+            {
+                StartCoroutine(Heal());
+            }
         }
     }
     void OnTriggerExit2D(Collider2D collision)
@@ -29,6 +34,7 @@ public class HealSpot : MonoBehaviour
     IEnumerator Heal()
     {
         yield return new WaitForSeconds(StartTime);
+        SoundManager.Instance.PlaySFX(healingSound, transform.position);
         healing = true;
 
     }
@@ -46,6 +52,10 @@ public class HealSpot : MonoBehaviour
                         multi += 0.001f;
                     }
                     healthT.Heal((healAmountPerSecond * multi) * Time.deltaTime);
+                    if (healthT.Health >= healthT.MaxHealth)
+                    {
+                        SoundManager.Instance.PlaySFX(fullHeathSound, transform.position);
+                    }
                 }
             }
             else

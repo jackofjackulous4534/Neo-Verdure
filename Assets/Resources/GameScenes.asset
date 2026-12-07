@@ -16,4 +16,6 @@ MonoBehaviour:
   Credits: Assets/Kodiak/Scene/Credits.unity
   Intermission: 
   Levels:
-  - Assets/Ayden/MainTestScene.unity
+  - Assets/Kodiak/Scene/LevelScenes/Level1.unity
+  - Assets/Kodiak/Scene/LevelScenes/Level2.unity
+  - Assets/Kodiak/Scene/LevelScenes/Level3.unity

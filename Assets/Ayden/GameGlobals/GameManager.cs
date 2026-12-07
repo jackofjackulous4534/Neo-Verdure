@@ -11,7 +11,7 @@ public class GameManager : MonoBehaviour
     {
         new GameObject(MethodBase.GetCurrentMethod().DeclaringType.ToString(), typeof(GameManager));
     }
-
+    
     private void Awake()
     {
         if (!_instance)
@@ -30,4 +30,13 @@ public class GameManager : MonoBehaviour
 
     public int currentLevel = 1;
     public int maxLevelUnlocked = 1;
+
+    public void PauseGame()
+    {
+        Time.timeScale = 0f;
+    }
+    public void PlayGame()
+    {
+        Time.timeScale = 1f;
+    }
 }
