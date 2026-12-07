@@ -14,6 +14,8 @@ public class PlayerMovement : MonoBehaviour
 
     private Rigidbody2D _rb;
     private SpriteRenderer sprt;
+    [SerializeField] playerStats playerStats;
+    [SerializeField] DefaultStats defaultStats;
 
     public void Awake()
     {
@@ -21,8 +23,28 @@ public class PlayerMovement : MonoBehaviour
         sprt = GetComponent<SpriteRenderer>();
         _moveSpeed = _walkSpeed;
         slowed = false;
-    }
 
+        Save();
+        Load();
+    }
+    void ResetStats()
+    {
+        if (playerStats != null)
+        {
+            speedMulti = playerStats.speedMulti;
+        }
+    }
+    void Load()
+    {
+        if (playerStats != null)
+        {
+            speedMulti = playerStats.speedMulti;
+        }
+    }
+    void Save()
+    {
+        playerStats.speedMulti = speedMulti;
+    }
     public void UpdateSpeed()
     {
         // moves the player based on the movement Vector2

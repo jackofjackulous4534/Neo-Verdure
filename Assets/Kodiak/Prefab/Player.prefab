@@ -514,6 +514,8 @@ MonoBehaviour:
   speedMulti: 1
   _slowedEffect: 0.7
   slowed: 0
+  playerStats: {fileID: 11400000, guid: 0173112d7a37acc48b1e640e0667f35d, type: 2}
+  defaultStats: {fileID: 11400000, guid: 285a0ad7058d7644fb6a54cb5d928e56, type: 2}
 --- !u!114 &869282125629029578
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -528,8 +530,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MeleeAttack
   attackTime: 0.15
   coolDownDuration: 0.2
-  damage: 0
+  damage: 1
   attackBox: {fileID: 5530544124788244625}
+  playerStats: {fileID: 11400000, guid: 0173112d7a37acc48b1e640e0667f35d, type: 2}
+  defaultStats: {fileID: 11400000, guid: 285a0ad7058d7644fb6a54cb5d928e56, type: 2}
 --- !u!114 &6891714969875278674
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -562,6 +566,8 @@ MonoBehaviour:
   _health: 5
   _maxArmor: 5
   _armor: 5
+  playerStats: {fileID: 11400000, guid: 0173112d7a37acc48b1e640e0667f35d, type: 2}
+  defaultStats: {fileID: 11400000, guid: 285a0ad7058d7644fb6a54cb5d928e56, type: 2}
 --- !u!114 &1873572867895011157
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -685,9 +691,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0b6608c411538764a8a94b3990961268, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::OrbitAnchorAndAimAtTarget
-  _isTargetMouse: 0
+  _isTargetMouse: 1
   targetTransform: {fileID: 5592111163522659205}
-  _rotateTowardsTarget: 0
+  _rotateTowardsTarget: 1
   _rotationOffset: 0
   orbitAnchorTransform: {fileID: 5592111163522659205}
   _orbitTowardsTarget: 0

@@ -15,9 +15,43 @@ public class HealthTracker : MonoBehaviour//, IHasTeam
     public event Action HealthZero;
     public event Action<float> HealthChanged;
     public event Action<float> ArmorChanged;
+
+    [SerializeField] playerStats playerStats;
+    [SerializeField] DefaultStats defaultStats;
     //public PlayerTeams PlayerTeam { get { return _playerTeam; } }
     //[SerializeField] PlayerTeams _playerTeam = PlayerTeams.None;
-
+    void Awake()
+    {
+        Save();
+        Load();
+    }
+    void ResetStats()
+    {
+        if (defaultStats != null)
+        {
+            _maxArmor = defaultStats.MaxArmor;
+            _maxHealth = defaultStats.MaxHealth;
+            _health = defaultStats.health;
+            _armor = defaultStats.armor;
+        }
+    }
+    void Load()
+    {
+        if (playerStats != null)
+        {
+            _maxArmor = playerStats.MaxArmor;
+            _maxHealth = playerStats.MaxHealth;
+            _health = playerStats.health;
+            _armor = playerStats.armor;
+        }
+    }
+    void Save()
+    {
+        playerStats.MaxHealth = MaxHealth;
+        playerStats.health = Health;
+        playerStats.MaxArmor = MaxArmor;
+        playerStats.armor = Armor;
+    }
     public void TakeDamage(float damage)
     {
         SoundManager.Instance.PlaySFX(_hitSound, transform.position);

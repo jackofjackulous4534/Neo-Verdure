@@ -5,12 +5,37 @@ public class MeleeAttack : MonoBehaviour
 {
     [SerializeField] float attackTime = 0.15f;
     [SerializeField] float coolDownDuration = 0.2f;
-    public float damage;
+    public float damage = 1;
     private float startCooldownTime;
     private bool isAttacking;
 
     [SerializeField] HitBox attackBox;
+    [SerializeField] playerStats playerStats;
+    [SerializeField] DefaultStats defaultStats;
 
+    void Awake()
+    {
+        Save();
+        Load();
+    }
+    void ResetStats()
+    {
+        if (defaultStats != null)
+        {
+            damage = playerStats.damage;
+        }
+    }
+    void Load()
+    {
+        if (playerStats != null)
+        {
+            damage = playerStats.damage;
+        }
+    }
+    void Save()
+    {
+        playerStats.damage = damage;
+    }
     IEnumerator ActivateHitBox()
     {
         isAttacking = true;

@@ -15917,27 +15917,27 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8488699660139541193, guid: b82cefd8f6afd574fa1aa14ff6c6814d, type: 3}
       propertyPath: m_AnchorMax.x
-      value: 0.5
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8488699660139541193, guid: b82cefd8f6afd574fa1aa14ff6c6814d, type: 3}
       propertyPath: m_AnchorMax.y
-      value: 0.5
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8488699660139541193, guid: b82cefd8f6afd574fa1aa14ff6c6814d, type: 3}
       propertyPath: m_AnchorMin.x
-      value: 0.5
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8488699660139541193, guid: b82cefd8f6afd574fa1aa14ff6c6814d, type: 3}
       propertyPath: m_AnchorMin.y
-      value: 0.5
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8488699660139541193, guid: b82cefd8f6afd574fa1aa14ff6c6814d, type: 3}
       propertyPath: m_SizeDelta.x
-      value: 100
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8488699660139541193, guid: b82cefd8f6afd574fa1aa14ff6c6814d, type: 3}
       propertyPath: m_SizeDelta.y
-      value: 100
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8488699660139541193, guid: b82cefd8f6afd574fa1aa14ff6c6814d, type: 3}
       propertyPath: m_LocalPosition.x
@@ -31900,11 +31900,11 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 3761392394720377510, guid: 0fcbf6d415bd910409e7ac5c04dc53c4, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 20.5
+      value: -3.31
       objectReference: {fileID: 0}
     - target: {fileID: 3761392394720377510, guid: 0fcbf6d415bd910409e7ac5c04dc53c4, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 39.2
+      value: 1.37
       objectReference: {fileID: 0}
     - target: {fileID: 3761392394720377510, guid: 0fcbf6d415bd910409e7ac5c04dc53c4, type: 3}
       propertyPath: m_LocalPosition.z
@@ -31949,6 +31949,22 @@ PrefabInstance:
     - target: {fileID: 7838786284367929027, guid: 0fcbf6d415bd910409e7ac5c04dc53c4, type: 3}
       propertyPath: m_Name
       value: OverrideKey
+      objectReference: {fileID: 0}
+    - target: {fileID: 8368175466781778026, guid: 0fcbf6d415bd910409e7ac5c04dc53c4, type: 3}
+      propertyPath: _isTargetMouse
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8368175466781778026, guid: 0fcbf6d415bd910409e7ac5c04dc53c4, type: 3}
+      propertyPath: _orbitDistance
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8368175466781778026, guid: 0fcbf6d415bd910409e7ac5c04dc53c4, type: 3}
+      propertyPath: _orbitTowardsTarget
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8368175466781778026, guid: 0fcbf6d415bd910409e7ac5c04dc53c4, type: 3}
+      propertyPath: _rotateTowardsTarget
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8368175466781778026, guid: 0fcbf6d415bd910409e7ac5c04dc53c4, type: 3}
       propertyPath: orbitAnchorTransform
