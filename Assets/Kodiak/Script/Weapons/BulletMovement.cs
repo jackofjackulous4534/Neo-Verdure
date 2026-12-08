@@ -30,6 +30,7 @@ public class BulletMovement : MonoBehaviour, IHasTeam
                 if (PlayerTeam == HB.PlayerTeam && PlayerTeam != PlayerTeams.None && HB.PlayerTeam != PlayerTeams.None)
                 {
                     //Debug.Log("Skipped");
+                    transform.localPosition += transform.right * _bulletSpeed * Time.fixedDeltaTime;
                     return;
                 } else
                 {
