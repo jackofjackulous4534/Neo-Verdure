@@ -1,3 +1,4 @@
+using System.Linq;
 using Unity.ProjectAuditor.Editor.Core;
 using UnityEngine;
 
@@ -11,18 +12,20 @@ public class UpgradesSpawner : MonoBehaviour
     public float currentUpgrades;
     void Awake()
     {
-        upgradeOne = Random.Range(0, 3);
-        upgradeTwo = Random.Range(0, 3);
+        upgradeOne = Random.Range(0, upgrades.Count());
+        upgradeTwo = Random.Range(0, upgrades.Count());
     }
     void Update()
     {
         if (upgradeOne == upgradeTwo)
         {
-            upgradeOne = Random.Range(0, 3);
-            upgradeTwo = Random.Range(0, 3);
+            Debug.Log("Reroll");
+            upgradeOne = Random.Range(0, upgrades.Count());
+            upgradeTwo = Random.Range(0, upgrades.Count());
         }
         if (upgradeOne != upgradeTwo && currentUpgrades == 0)
         {
+            Debug.Log("SpawnObjects");
             SpawnOne();
             SpawnTwo();
         }

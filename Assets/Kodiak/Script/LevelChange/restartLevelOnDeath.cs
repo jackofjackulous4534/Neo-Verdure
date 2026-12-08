@@ -1,6 +1,6 @@
 using UnityEngine;
 
-public class restartLevel : MonoBehaviour
+public class restartLevelOnDeath : MonoBehaviour
 {
     [SerializeField] HealthTracker health;
     [SerializeField] ChangeLevel changeL;
@@ -9,13 +9,6 @@ public class restartLevel : MonoBehaviour
     {
         health = GetComponent<HealthTracker>();
         changeL = GetComponent<ChangeLevel>();
-    }
-
-    void Update()
-    {
-        if (health.Health <= 0)
-        {
-            changeL.RestartLevel();
-        }
+        health.HealthZero += changeL.RestartLevel;
     }
 }

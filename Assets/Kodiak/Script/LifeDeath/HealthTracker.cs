@@ -15,6 +15,8 @@ public class HealthTracker : MonoBehaviour//, IHasTeam
     public event Action HealthZero;
     public event Action<float> HealthChanged;
     public event Action<float> ArmorChanged;
+    public event Action<float> UpdateMaxHealth;
+    public event Action<float> UpdateMaxArmor;
 
     [SerializeField] playerStats playerStats;
     [SerializeField] DefaultStats defaultStats;
@@ -72,12 +74,14 @@ public class HealthTracker : MonoBehaviour//, IHasTeam
         _maxHealth = MaxHealth;
         _health = Health;
         HealthChanged?.Invoke(_health);
+        UpdateMaxHealth?.Invoke(_maxHealth);
     }
     public void SetArmor(float MaxArmor, float Armor)
     {
         _maxArmor = MaxArmor;
         _armor = Armor;
         ArmorChanged?.Invoke(_armor);
+        UpdateMaxArmor?.Invoke(_maxArmor);
     }
     public void Heal(float healAmount)
     {

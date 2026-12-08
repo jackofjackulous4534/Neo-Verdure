@@ -6,9 +6,6 @@ public class ChangeLevel : MonoBehaviour
     void Awake()
     {
         saveSystem = GetComponent<SaveAndLoad>();
-    }
-    void Start()
-    {
         saveSystem.Load();
     }
     public void RestartLevel()
