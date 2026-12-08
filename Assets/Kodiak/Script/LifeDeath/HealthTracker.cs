@@ -1,8 +1,10 @@
 using System;
+using Unity.VisualScripting;
 using UnityEngine;
 
 public class HealthTracker : MonoBehaviour//, IHasTeam
 {
+    [Header("Stats")]
     [SerializeField] AudioClip _hitSound;
     public float MaxHealth { get { return _maxHealth; } }
     [SerializeField] float _maxHealth = 5f;
@@ -12,6 +14,7 @@ public class HealthTracker : MonoBehaviour//, IHasTeam
     [SerializeField] float _maxArmor = 5f;
     public float Armor { get { return _armor; } }
     [SerializeField] float _armor = 5f;
+
     public event Action HealthZero;
     public event Action<float> HealthChanged;
     public event Action<float> ArmorChanged;

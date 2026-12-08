@@ -51,6 +51,7 @@ GameObject:
   - component: {fileID: 7017548295059546254}
   - component: {fileID: 6889235869985306081}
   - component: {fileID: 3739279571282913642}
+  - component: {fileID: 1862297075881197743}
   m_Layer: 0
   m_Name: EnemyShooter
   m_TagString: Untagged
@@ -238,7 +239,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9a5f76f8fd11d6a4cae0a99ec203d3a6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HealthTracker
-  _hitSound: {fileID: 0}
+  _hitSound: {fileID: 8300000, guid: 0e92b271950c95742bbf5c8e222565b4, type: 3}
   _maxHealth: 3
   _health: 3
   _maxArmor: 0
@@ -272,7 +273,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpawnFXOnDeath
   _deathParticleVFX: {fileID: 0}
-  _deathSFX: {fileID: 0}
+  _deathSFX: {fileID: 8300000, guid: 0e92b271950c95742bbf5c8e222565b4, type: 3}
 --- !u!114 &7100663938156227064
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -350,6 +351,18 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::EnemyAnimator
   _idleAnimationName: Idle
   _walkAnimationName: Walk
+--- !u!114 &1862297075881197743
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4142073360563996732}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e7d5f579ca236744fb46e22314a6452c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FlashOnDamaged
 --- !u!1 &6814191326811195755
 GameObject:
   m_ObjectHideFlags: 0

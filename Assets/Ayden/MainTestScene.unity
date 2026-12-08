@@ -3796,7 +3796,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7552073946923021840, guid: ed87980c1443abf4f86f3ec66660fd41, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 3.96
+      value: 9.06
       objectReference: {fileID: 0}
     - target: {fileID: 7552073946923021840, guid: ed87980c1443abf4f86f3ec66660fd41, type: 3}
       propertyPath: m_LocalPosition.y
@@ -4356,6 +4356,7 @@ GameObject:
   - component: {fileID: 6795269470324602389}
   - component: {fileID: 7440375646261419101}
   - component: {fileID: 9160670700694774670}
+  - component: {fileID: 9160670700694774671}
   m_Layer: 0
   m_Name: Player
   m_TagString: Player
@@ -4558,6 +4559,18 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlayerServiceUploader
   _service: {fileID: 0}
   _searchServiceInGameObjectIfNotFound: 1
+--- !u!114 &9160670700694774671
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8823254451543640194}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e7d5f579ca236744fb46e22314a6452c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FlashOnDamaged
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
