@@ -1,8 +1,10 @@
 using System;
+using Unity.VisualScripting;
 using UnityEngine;
 
 public class HealthTracker : MonoBehaviour//, IHasTeam
 {
+    [Header("Stats")]
     [SerializeField] AudioClip _hitSound;
     public float MaxHealth { get { return _maxHealth; } }
     [SerializeField] float _maxHealth = 5f;
@@ -12,9 +14,12 @@ public class HealthTracker : MonoBehaviour//, IHasTeam
     [SerializeField] float _maxArmor = 5f;
     public float Armor { get { return _armor; } }
     [SerializeField] float _armor = 5f;
+
     public event Action HealthZero;
     public event Action<float> HealthChanged;
     public event Action<float> ArmorChanged;
+    public event Action<float> UpdateMaxHealth;
+    public event Action<float> UpdateMaxArmor;
 
     [SerializeField] playerStats playerStats;
     [SerializeField] DefaultStats defaultStats;
@@ -72,12 +77,14 @@ public class HealthTracker : MonoBehaviour//, IHasTeam
         _maxHealth = MaxHealth;
         _health = Health;
         HealthChanged?.Invoke(_health);
+        UpdateMaxHealth?.Invoke(_maxHealth);
     }
     public void SetArmor(float MaxArmor, float Armor)
     {
         _maxArmor = MaxArmor;
         _armor = Armor;
         ArmorChanged?.Invoke(_armor);
+        UpdateMaxArmor?.Invoke(_maxArmor);
     }
     public void Heal(float healAmount)
     {

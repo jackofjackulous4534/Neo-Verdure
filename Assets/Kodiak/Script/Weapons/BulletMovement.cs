@@ -30,6 +30,7 @@ public class BulletMovement : MonoBehaviour, IHasTeam
                 if (PlayerTeam == HB.PlayerTeam && PlayerTeam != PlayerTeams.None && HB.PlayerTeam != PlayerTeams.None)
                 {
                     //Debug.Log("Skipped");
+                    transform.localPosition += transform.right * _bulletSpeed * Time.fixedDeltaTime;
                     return;
                 } else
                 {
@@ -41,6 +42,6 @@ public class BulletMovement : MonoBehaviour, IHasTeam
                 Destroy(gameObject);
             }
         }
-        transform.localPosition += transform.right * _bulletLife * Time.fixedDeltaTime;
+        transform.localPosition += transform.right * _bulletSpeed * Time.fixedDeltaTime;
     }
 }

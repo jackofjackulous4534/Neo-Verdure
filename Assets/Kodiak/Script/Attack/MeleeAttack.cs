@@ -15,11 +15,6 @@ public class MeleeAttack : MonoBehaviour
     [SerializeField] playerStats playerStats;
     [SerializeField] DefaultStats defaultStats;
 
-    void Awake()
-    {
-        Save();
-        Load();
-    }
     public void ResetStats()
     {
         if (defaultStats != null)

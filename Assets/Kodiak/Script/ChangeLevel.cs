@@ -6,9 +6,6 @@ public class ChangeLevel : MonoBehaviour
     void Awake()
     {
         saveSystem = GetComponent<SaveAndLoad>();
-    }
-    void Start()
-    {
         saveSystem.Load();
     }
     public void RestartLevel()
@@ -20,5 +17,10 @@ public class ChangeLevel : MonoBehaviour
         saveSystem.Save();
         GameManager.Instance.currentLevel += 1;
         RestartLevel();
+    }
+
+    public void SetStatsToDefault()
+    {
+        saveSystem.SetDefault();
     }
 }

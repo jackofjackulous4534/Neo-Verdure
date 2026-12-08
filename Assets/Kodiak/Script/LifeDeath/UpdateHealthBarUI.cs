@@ -17,6 +17,8 @@ public class UpdateHealthBarUI : MonoBehaviour
     {
         _HT.HealthChanged += UpdateHealthBar;
         _HT.ArmorChanged += UpdateArmorBar;
+        _HT.UpdateMaxHealth += UpdateMaxHealthBar;
+        _HT.UpdateMaxArmor += UpdateMaxArmorBar;
 
         if (_healthDisplayObject.TryGetComponent(out IDisplaysValue hvd))
         {
@@ -45,5 +47,13 @@ public class UpdateHealthBarUI : MonoBehaviour
     private void UpdateArmorBar(float newArmor)
     {
         _armorDisplay.SetValue(newArmor);
+    }
+    private void UpdateMaxHealthBar(float newMaxHealth)
+    {
+        _healthDisplay.Setup(_HT.Health, newMaxHealth);
+    }
+    private void UpdateMaxArmorBar(float newMaxArmor)
+    {
+        _healthDisplay.Setup(_HT.Armor, newMaxArmor);
     }
 }

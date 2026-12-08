@@ -21,6 +21,9 @@ public class AIMovement : MonoBehaviour
     [SerializeField] LayerMask _groundLayer;
     [SerializeField] List<RayCastSetup> _terrainRayChecks = new List<RayCastSetup>();
 
+    [Header("Animation")]
+    [SerializeField] EnemyAnimator _enemyAnimator;
+
     [Header("Helper Options")]
     [SerializeField] bool _drawSightRangeAllways = false;
     [SerializeField] bool _drawSightRangeWhileSelected = true;
@@ -42,6 +45,7 @@ public class AIMovement : MonoBehaviour
     private void Awake()
     {
         _rb = GetComponent<Rigidbody2D>();
+        if (TryGetComponent(out EnemyAnimator ea)) _enemyAnimator = ea;
     }
     private void Start()
     {
@@ -101,16 +105,21 @@ public class AIMovement : MonoBehaviour
     {
         if (_currentState == state.Idle)
         {
+            if (_enemyAnimator) _enemyAnimator.PlayAnimation(EnemyAnimator.Animations.Idle);
             _rb.linearVelocity = Vector2.zero;
         }
 
         else if (_currentState == state.ChaseDirect)
         {
+            if (_enemyAnimator) _enemyAnimator.PlayAnimation(EnemyAnimator.Animations.Walk);
+
             MoveTowards(_player.transform.position, _runSpeed);
         }
 
         else if (_currentState == state.ChasePathfind)
         {
+            if (_enemyAnimator) _enemyAnimator.PlayAnimation(EnemyAnimator.Animations.Walk);
+
             List<Vector3> pathPoints = _AStar.GetPath(transform.position, _player.transform.position);
             if (pathPoints == null)
             {

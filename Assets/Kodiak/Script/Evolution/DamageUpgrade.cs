@@ -7,6 +7,7 @@ public class DamageUpgrade : MonoBehaviour
     [SerializeField] UpgradesSpawner Spawner;
     [SerializeField] GameObject Title;
     [SerializeField] AudioClip _pickUp;
+    [SerializeField] UpgradeTracker tracker;
     void Awake()
     {
         Spawner = FindAnyObjectByType<UpgradesSpawner>();
@@ -28,6 +29,7 @@ public class DamageUpgrade : MonoBehaviour
                 Instantiate(Title, transform.position, transform.rotation);
                 MA.damage = MA.damage * 2f;
                 Spawner.currentUpgrades -= 1f;
+                tracker.damage += 1;
                 Destroy(gameObject);
             }
         }
