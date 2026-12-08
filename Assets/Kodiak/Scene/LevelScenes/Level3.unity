@@ -811,6 +811,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 8666831263538186194, guid: b82cefd8f6afd574fa1aa14ff6c6814d, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 1408138869}
+    - target: {fileID: 8666831263538186194, guid: b82cefd8f6afd574fa1aa14ff6c6814d, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: SetOverlay
+      objectReference: {fileID: 0}
     - target: {fileID: 9052372617616003790, guid: b82cefd8f6afd574fa1aa14ff6c6814d, type: 3}
       propertyPath: m_AnchorMax.y
       value: 0
@@ -861,6 +869,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b0bc5f74a217f58458d5c503a09a7486, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PauseMenuToggle
+--- !u!1 &688617766 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6338168522539014332, guid: b82cefd8f6afd574fa1aa14ff6c6814d, type: 3}
+  m_PrefabInstance: {fileID: 688617762}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &752041689
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -16548,6 +16561,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::GameOverlayManager
   overlays:
   - {fileID: 688617764}
+  - {fileID: 688617766}
 --- !u!1 &1448245344 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 657462211826712010, guid: b82cefd8f6afd574fa1aa14ff6c6814d, type: 3}

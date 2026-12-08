@@ -15626,6 +15626,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::GameOverlayManager
   overlays:
   - {fileID: 1102321594}
+  - {fileID: 932610533}
 --- !u!1001 &889594910
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -15722,6 +15723,11 @@ MonoBehaviour:
   m_InstancedGameObject: {fileID: 0}
   m_Flags: 3
   m_ColliderType: 1
+--- !u!1 &932610533 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 7549468837505895157, guid: b82cefd8f6afd574fa1aa14ff6c6814d, type: 3}
+  m_PrefabInstance: {fileID: 1102321591}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &953716431
 PrefabInstance:
   m_ObjectHideFlags: 0
