@@ -49,6 +49,8 @@ GameObject:
   - component: {fileID: 1656210255390451185}
   - component: {fileID: 7100663938156227064}
   - component: {fileID: 7017548295059546254}
+  - component: {fileID: 6889235869985306081}
+  - component: {fileID: 3739279571282913642}
   m_Layer: 0
   m_Name: EnemyShooter
   m_TagString: Untagged
@@ -121,8 +123,8 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 7482667652216324306, guid: 75f5f34dc1b5347e0b8351032682f224, type: 3}
-  m_Color: {r: 1, g: 0, b: 0, a: 1}
+  m_Sprite: {fileID: -348989407063150748, guid: ce5e0fa72c8cfc049a57f3ef5459f806, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
@@ -207,7 +209,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 15185f45338bd8943b8eecc1a6ca26e8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AiBehvior
-  _runSpeed: 4
+  _runSpeed: 1
   _sightRange: 10
   _groundLayer:
     serializedVersion: 2
@@ -219,6 +221,7 @@ MonoBehaviour:
     length: 0.85
   - angle: 60
     length: 0.7
+  _enemyAnimator: {fileID: 0}
   _drawSightRangeAllways: 0
   _drawSightRangeWhileSelected: 1
   _drawTerrainAvoidenceWhileRunning: 0
@@ -240,6 +243,8 @@ MonoBehaviour:
   _health: 5
   _maxArmor: 0
   _armor: 0
+  playerStats: {fileID: 0}
+  defaultStats: {fileID: 0}
 --- !u!114 &712771205152739474
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -300,15 +305,51 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7498dcec59cdafc40b2a700dd6e4e46e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AIGun
-  _maxAmmo: 5
-  _ammo: 5
-  _fireRate: 0.8
-  _reloadSpeed: 2
+  _maxAmmo: 3
+  _ammo: 3
+  _fireRate: 0.7
+  _reloadSpeed: 3
   _canShoot: 1
   _autoReload: 1
   _bulletPrefab: {fileID: 2050664039869276428, guid: 9b1f67e897b1b7441afc37c9d9f0f4ae, type: 3}
   _muzzle: {fileID: 1588695468415006291}
   _shootSound: {fileID: 8300000, guid: 34866732ce7b1fa4cb4059830e4bee6e, type: 3}
+--- !u!95 &6889235869985306081
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4142073360563996732}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 1ee177b071317404bb33d2e3af715548, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &3739279571282913642
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4142073360563996732}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e180cbb400c566643ba9aeb33e86278c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyAnimator
+  _idleAnimationName: Idle
+  _walkAnimationName: Walk
 --- !u!1 &6814191326811195755
 GameObject:
   m_ObjectHideFlags: 0
@@ -409,7 +450,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: -1
   m_MaskInteraction: 0
   m_Sprite: {fileID: 21300000, guid: d6f325b282635424396c853460dd1e26, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}

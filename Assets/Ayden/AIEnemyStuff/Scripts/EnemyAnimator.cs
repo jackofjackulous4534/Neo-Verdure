@@ -1,9 +1,10 @@
 using UnityEngine;
 using System.Collections.Generic;
 
+[RequireComponent(typeof(Animator))]
 public class EnemyAnimator : MonoBehaviour
 {
-    [SerializeField] Animator _animator;
+    private Animator _animator;
     [SerializeField] string _idleAnimationName = "Idle";
     [SerializeField] string _walkAnimationName = "Walk";
     private Animations _currentAnimation = Animations.Idle;
@@ -14,18 +15,20 @@ public class EnemyAnimator : MonoBehaviour
         Walk,
     }
 
-    private Dictionary<Animations, string> jjj = new();
+    private Dictionary<Animations, string> AnimNameMapper = new();
 
     private void Awake()
     {
-        if (!_animator) Debug.LogError("EenemyAnimator requires an animator");
-        jjj.Add(Animations.Idle, _idleAnimationName);
-        jjj.Add(Animations.Walk, _walkAnimationName);
+        _animator = GetComponent<Animator>();
+        AnimNameMapper.Add(Animations.Idle, _idleAnimationName);
+        AnimNameMapper.Add(Animations.Walk, _walkAnimationName);
     }
 
-    public void ChangeAnimation(Animations anim)
+    public void PlayAnimation(Animations anim)
     {
         if (anim == _currentAnimation) return;
-        _animator.Play(jjj[anim]);
+        //Debug.Log($"playing anim:{AnimNameMapper[anim]}");
+        _animator.Play(AnimNameMapper[anim]);
+        _currentAnimation = anim;
     }
 }

@@ -37,7 +37,7 @@ public class ShootPlayer : MonoBehaviour
         float playerDistance = Vector2.Distance(transform.position, _player.position);
         if (playerDistance <= _shootRange)
         {
-            Debug.Log("Shooting player");
+            //Debug.Log("Shooting player");
             if (Physics2D.Linecast(transform.position, _player.position, _terrainLayer)) return;
             StartCoroutine(_gunScript.ShootBullet());
         }
