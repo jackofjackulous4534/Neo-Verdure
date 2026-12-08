@@ -5,6 +5,7 @@ public class ArmorUpgrade : MonoBehaviour
     [SerializeField] UpgradesSpawner Spawner;
     [SerializeField] GameObject Title;
     [SerializeField] AudioClip _pickUp;
+    [SerializeField] UpgradeTracker tracker;
     void Awake()
     {
         Spawner = FindAnyObjectByType<UpgradesSpawner>();
@@ -26,6 +27,7 @@ public class ArmorUpgrade : MonoBehaviour
                 Instantiate(Title, transform.position, transform.rotation);
                 HT.SetArmor(HT.MaxArmor * 2, HT.MaxArmor * 2);
                 Spawner.currentUpgrades -= 1f;
+                tracker.armor += 1;
                 Destroy(gameObject);
             }
         }

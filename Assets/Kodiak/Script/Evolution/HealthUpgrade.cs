@@ -7,6 +7,7 @@ public class HealthUpgrade : MonoBehaviour
     [SerializeField] UpgradesSpawner Spawner;
     [SerializeField] GameObject Title;
     [SerializeField] AudioClip _pickUp;
+    [SerializeField] UpgradeTracker tracker;
     void Awake()
     {
         Spawner = FindAnyObjectByType<UpgradesSpawner>();
@@ -28,6 +29,7 @@ public class HealthUpgrade : MonoBehaviour
                 Instantiate(Title, transform.position, transform.rotation);
                 HT.SetHealth(HT.MaxHealth * 2, HT.MaxHealth * 2);
                 Spawner.currentUpgrades -= 1f;
+                tracker.health += 1;
                 Destroy(gameObject);
             }
         }

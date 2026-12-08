@@ -5,6 +5,7 @@ public class SpeedUpgrade : MonoBehaviour
     [SerializeField] UpgradesSpawner Spawner;
     [SerializeField] GameObject Title;
     [SerializeField] AudioClip _pickUp;
+    [SerializeField] UpgradeTracker tracker;
     void Awake()
     {
         Spawner = FindAnyObjectByType<UpgradesSpawner>();
@@ -24,6 +25,7 @@ public class SpeedUpgrade : MonoBehaviour
             Instantiate(Title, transform.position, transform.rotation);
             PM.speedMulti = PM.speedMulti += 0.5f;
             Spawner.currentUpgrades -= 1f;
+            tracker.speed += 1;
             Destroy(gameObject);
         }
     }

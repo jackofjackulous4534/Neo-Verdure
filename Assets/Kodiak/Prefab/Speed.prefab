@@ -215,6 +215,7 @@ MonoBehaviour:
   Spawner: {fileID: 0}
   Title: {fileID: 2259832200762704131, guid: 1208e6b2d4fe0d341989026ab39fdd6e, type: 3}
   _pickUp: {fileID: 8300000, guid: 428cdf65cf7226b46afea06f06b37282, type: 3}
+  tracker: {fileID: 11400000, guid: 3d28a418b3962a344a07a059b38774b4, type: 2}
 --- !u!61 &724467038506427245
 BoxCollider2D:
   m_ObjectHideFlags: 0
