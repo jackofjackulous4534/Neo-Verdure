@@ -272,7 +272,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3a3191e8018ee8c4ebafd83a21c9d700, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpawnFXOnDeath
-  _deathParticleVFX: {fileID: 0}
+  _deathParticleVFX: {fileID: 594507531900283072, guid: cbffc83270712044682f5e16a5ffcb32, type: 3}
   _deathSFX: {fileID: 8300000, guid: 0e92b271950c95742bbf5c8e222565b4, type: 3}
 --- !u!114 &7100663938156227064
 MonoBehaviour:
