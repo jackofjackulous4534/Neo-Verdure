@@ -41,6 +41,6 @@ public class BulletMovement : MonoBehaviour, IHasTeam
                 Destroy(gameObject);
             }
         }
-        transform.localPosition += transform.right * _bulletLife * Time.fixedDeltaTime;
+        transform.localPosition += transform.right * _bulletSpeed * Time.fixedDeltaTime;
     }
 }

@@ -16,6 +16,8 @@ public class AIGun : MonoBehaviour
     [SerializeField] GameObject _muzzle;
     [SerializeField] AudioClip _shootSound;
 
+    private bool _isReloading = false;
+
     public IEnumerator ShootBullet()
     {
         if (_ammo > 0 && _canShoot)
@@ -35,10 +37,13 @@ public class AIGun : MonoBehaviour
 
     public IEnumerator Reload()
     {
+        if (_isReloading) yield break;
+        _isReloading = true;
         if (_ammo < _maxAmmo)
         {
             yield return new WaitForSeconds(_reloadSpeed);
             _ammo = _maxAmmo;
         }
+        _isReloading = false;
     }
 }

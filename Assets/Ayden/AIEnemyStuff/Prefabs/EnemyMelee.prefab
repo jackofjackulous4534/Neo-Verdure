@@ -49,6 +49,8 @@ GameObject:
   - component: {fileID: 3604358227601896291}
   - component: {fileID: 3521745142896599761}
   - component: {fileID: 2128426500669658142}
+  - component: {fileID: 1533982676302560922}
+  - component: {fileID: 6138517206523401545}
   m_Layer: 0
   m_Name: EnemyMelee
   m_TagString: Untagged
@@ -121,8 +123,8 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 7482667652216324306, guid: 75f5f34dc1b5347e0b8351032682f224, type: 3}
-  m_Color: {r: 1, g: 0, b: 0, a: 1}
+  m_Sprite: {fileID: -348989407063150748, guid: ce5e0fa72c8cfc049a57f3ef5459f806, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
@@ -219,6 +221,7 @@ MonoBehaviour:
     length: 0.85
   - angle: 60
     length: 0.7
+  _enemyAnimator: {fileID: 0}
   _drawSightRangeAllways: 0
   _drawSightRangeWhileSelected: 1
   _drawTerrainAvoidenceWhileRunning: 0
@@ -308,6 +311,42 @@ MonoBehaviour:
   _attackDelay: 0.1
   _playerTeam: 2
   _player: {fileID: 0}
+--- !u!114 &1533982676302560922
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2726345577480559550}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e180cbb400c566643ba9aeb33e86278c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
+  _idleAnimationName: Idle
+  _walkAnimationName: Walk
+--- !u!95 &6138517206523401545
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2726345577480559550}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 1ee177b071317404bb33d2e3af715548, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &3396516814173577965
 GameObject:
   m_ObjectHideFlags: 0

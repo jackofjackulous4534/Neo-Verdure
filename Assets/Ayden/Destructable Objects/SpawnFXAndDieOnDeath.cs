@@ -17,7 +17,7 @@ public class SpawnFXOnDeath : MonoBehaviour
         if (_deathParticleVFX)
         {
             ParticleSystem pfx = Instantiate(_deathParticleVFX, transform.position, Quaternion.identity);
-            Debug.Log(pfx.main.duration);
+            //Debug.Log(pfx.main.duration);
             Destroy(pfx.gameObject, pfx.main.duration);
         }
         Destroy(gameObject);
