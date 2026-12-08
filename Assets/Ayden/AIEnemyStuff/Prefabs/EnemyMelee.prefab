@@ -51,6 +51,7 @@ GameObject:
   - component: {fileID: 2128426500669658142}
   - component: {fileID: 1533982676302560922}
   - component: {fileID: 6138517206523401545}
+  - component: {fileID: 4936576491683962855}
   m_Layer: 0
   m_Name: EnemyMelee
   m_TagString: Untagged
@@ -347,6 +348,18 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &4936576491683962855
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2726345577480559550}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e7d5f579ca236744fb46e22314a6452c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
 --- !u!1 &3396516814173577965
 GameObject:
   m_ObjectHideFlags: 0
