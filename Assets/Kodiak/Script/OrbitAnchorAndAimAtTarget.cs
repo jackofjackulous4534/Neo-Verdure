@@ -24,7 +24,7 @@ public class OrbitAnchorAndAimAtTarget : MonoBehaviour
     {
         if (!_isTargetMouse && targetTransform == null)
         {
-            transform.localPosition = Vector3.zero;
+            //transform.localPosition = Vector3.zero;
             return;
         }
 
@@ -37,7 +37,6 @@ public class OrbitAnchorAndAimAtTarget : MonoBehaviour
             _targetPosition = (Vector2)targetTransform.position;
         }
 
-        Vector2 selfPos = (Vector2)transform.position;
         float angleToTarget = Vector2.SignedAngle(Vector2.right, ((Vector3)_targetPosition - orbitAnchorTransform.position).normalized);
         angleToTarget += _rotationOffset;
 
