@@ -139,6 +139,7 @@ public class AIMovement : MonoBehaviour
         Vector2 direction = targetPosition - transform.position;
         direction = CorrectMoveForTerrain(direction.normalized) * speed;
         _rb.linearVelocity = direction;
+        transform.eulerAngles = new Vector3(0, 0, Vector2.SignedAngle(Vector2.right, direction) + 90f);
     }
     private Vector3 CorrectMoveForTerrain(Vector3 moveTargetPos) // Blue = Left, Green = Right
     {
@@ -178,6 +179,7 @@ public class AIMovement : MonoBehaviour
         return moveTargetPos;
     }
 
+    #region Gizmos
     private void OnDrawGizmos()
     {
         if (_drawSightRangeAllways) DrawSightRange();
@@ -192,4 +194,5 @@ public class AIMovement : MonoBehaviour
         Gizmos.color = Color.rebeccaPurple;
         Gizmos.DrawWireSphere(transform.position, _sightRange);
     }
+    #endregion
 }
