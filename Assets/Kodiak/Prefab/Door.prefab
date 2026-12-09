@@ -192,7 +192,7 @@ MonoBehaviour:
   opened: 0
   locked: 1
   _lockedSound: {fileID: 8300000, guid: f619cee9f428cac4db45a0b3817c5b06, type: 3}
-  _openSound: {fileID: 8300000, guid: a43cc071c8428e549b8d9dc2973e3343, type: 3}
+  _openSound: {fileID: 8300000, guid: 60541ba04be3b994e840f862cc08a3c0, type: 3}
 --- !u!61 &4947590912792808735
 BoxCollider2D:
   m_ObjectHideFlags: 0

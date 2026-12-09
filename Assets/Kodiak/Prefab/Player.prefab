@@ -531,7 +531,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d651b22036dca644da64ae9f5708b23a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MeleeAttack
-  _attackSound: {fileID: 0}
+  _attackSound: {fileID: 8300000, guid: bb7f1825b1d696d428377186fd451625, type: 3}
   _attackVisuals: []
   attackTime: 0.15
   coolDownDuration: 0.2

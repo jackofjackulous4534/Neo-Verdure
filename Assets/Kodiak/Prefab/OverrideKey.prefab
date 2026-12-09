@@ -230,13 +230,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0b6608c411538764a8a94b3990961268, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::OrbitAnchorAndAimAtTarget
-  isTargetMouse: 1
+  _isTargetMouse: 1
   targetTransform: {fileID: 3761392394720377510}
-  rotateTowardsTarget: 1
-  rotationOffset: 0
+  _rotateTowardsTarget: 1
+  _rotationOffset: 0
   orbitAnchorTransform: {fileID: 0}
-  orbitTowardsTarget: 1
-  orbitDistance: 1
+  _orbitTowardsTarget: 1
+  _orbitDistance: -1
 --- !u!61 &3833192232970205656
 BoxCollider2D:
   m_ObjectHideFlags: 0
