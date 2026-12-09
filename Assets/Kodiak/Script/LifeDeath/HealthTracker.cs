@@ -2,7 +2,7 @@ using System;
 using Unity.VisualScripting;
 using UnityEngine;
 
-public class HealthTracker : MonoBehaviour//, IHasTeam
+public class HealthTracker : MonoBehaviour//, IHasTeam 
 {
     [Header("Stats")]
     [SerializeField] AudioClip _hitSound;
