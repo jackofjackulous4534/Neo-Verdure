@@ -11959,7 +11959,7 @@ GameObject:
   - component: {fileID: 995772770}
   - component: {fileID: 995772769}
   - component: {fileID: 995772768}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Level3(Walls)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
