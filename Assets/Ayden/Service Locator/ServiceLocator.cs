@@ -8,6 +8,12 @@ public static class ServiceLocator
 {
     private static HashSet<Object> _services = new HashSet<Object>();
 
+    [InitializeOnLoadMethod]
+    public static void ClearServiceList()
+    {
+        _services = new HashSet<Object>();
+    }
+
     public static void AddService(Object service)
     {
         _services.Add(service);

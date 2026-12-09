@@ -11,5 +11,10 @@ public class ObjectSpawner : MonoBehaviour
     {
         Instantiate(_objectToSpawn, transform.position, transform.rotation);
     }
-
+    private void OnDrawGizmos()
+    {
+        Gizmos.color = Color.brown;
+        float size = 0.25f;
+        Gizmos.DrawWireSphere(transform.position, size);
+    }
 }

@@ -1,7 +1,9 @@
 using UnityEngine;
+using System.Collections.Generic;
 
 public class OverrideKey : MonoBehaviour
 {
+    private bool _pickedUpFirstTime = true;
     [SerializeField] bool pickedUp;
     [SerializeField] OrbitAnchorAndAimAtTarget orbit;
     [SerializeField] PlayerMovement player;
@@ -22,6 +24,15 @@ public class OverrideKey : MonoBehaviour
     {
         if (pickedUp)
         {
+            if (_pickedUpFirstTime)
+            {
+                List<ObjectSpawner> spawners = ServiceLocator.GetAllServices<ObjectSpawner>();
+                foreach (var spawner in spawners)
+                {
+                    spawner.SpawnObject();
+                }
+            }
+            _pickedUpFirstTime = false;
             orbit.enabled = true;
             player.slowed = true;
 
