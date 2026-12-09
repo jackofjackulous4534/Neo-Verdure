@@ -7,10 +7,13 @@ public class ValueBar : MonoBehaviour, IDisplaysValue
     [SerializeField] float currentValue, maxValue, minValue;
     public void Setup(float newCurrent, float newMax, float newMin = 0)
     {
+        Debug.Log("SETTING NEW MAX ARMOR IN BAR");
+        Debug.Log(newMax);
         currentValue = newCurrent;
         maxValue = newMax;
         minValue = newMin;
-
+        Debug.Log("DIS IS DA MAX");
+        Debug.Log(maxValue);
         SetValue(currentValue);
     }
 
