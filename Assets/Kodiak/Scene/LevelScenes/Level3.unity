@@ -707,6 +707,14 @@ PrefabInstance:
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
       value: SetOverlay
       objectReference: {fileID: 0}
+    - target: {fileID: 6046475519911352365, guid: b82cefd8f6afd574fa1aa14ff6c6814d, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 1408138869}
+    - target: {fileID: 6046475519911352365, guid: b82cefd8f6afd574fa1aa14ff6c6814d, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: SetOverlay
+      objectReference: {fileID: 0}
     - target: {fileID: 6081891918500500057, guid: b82cefd8f6afd574fa1aa14ff6c6814d, type: 3}
       propertyPath: m_fontSize
       value: 23.75
