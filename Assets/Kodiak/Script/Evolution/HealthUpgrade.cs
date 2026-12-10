@@ -27,7 +27,7 @@ public class HealthUpgrade : MonoBehaviour
             {
                 SoundManager.Instance.PlaySFX(_pickUp, transform.position);
                 Instantiate(Title, transform.position, transform.rotation);
-                HT.SetHealth(HT.MaxHealth * 2, HT.MaxHealth * 2);
+                HT.SetHealth(HT.MaxHealth * 2, HT.Health);
                 Spawner.currentUpgrades -= 1f;
                 tracker.health += 1;
                 Destroy(gameObject);

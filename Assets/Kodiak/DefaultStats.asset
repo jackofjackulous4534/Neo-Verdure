@@ -15,6 +15,6 @@ MonoBehaviour:
   MaxHealth: 5
   health: 5
   MaxArmor: 5
-  armor: 5
+  armor: 0
   damage: 1
   speedMulti: 1
