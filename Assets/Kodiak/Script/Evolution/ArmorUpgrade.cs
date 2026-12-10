@@ -25,7 +25,7 @@ public class ArmorUpgrade : MonoBehaviour
             {
                 SoundManager.Instance.PlaySFX(_pickUp, transform.position);
                 Instantiate(Title, transform.position, transform.rotation);
-                HT.SetArmor(HT.MaxArmor * 2, HT.MaxArmor * 2);
+                HT.SetArmor(HT.MaxArmor, HT.MaxArmor);
                 Spawner.currentUpgrades -= 1f;
                 tracker.armor += 1;
                 Destroy(gameObject);

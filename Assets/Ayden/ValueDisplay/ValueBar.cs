@@ -10,7 +10,6 @@ public class ValueBar : MonoBehaviour, IDisplaysValue
         currentValue = newCurrent;
         maxValue = newMax;
         minValue = newMin;
-
         SetValue(currentValue);
     }
 

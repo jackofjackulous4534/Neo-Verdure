@@ -54,6 +54,6 @@ public class UpdateHealthBarUI : MonoBehaviour
     }
     private void UpdateMaxArmorBar(float newMaxArmor)
     {
-        _healthDisplay.Setup(_HT.Armor, newMaxArmor);
+        _armorDisplay.Setup(_HT.Armor, newMaxArmor);
     }
 }
