@@ -31,6 +31,7 @@ public static class ServiceLocator
     /// <returns>True if a service was successfully found, else false.</returns>
     public static bool GetService<T>(out T obj)
     {
+        _services.Remove(null);
         obj = (T)_services.FirstOrDefault(x => x is T);
         if (EqualityComparer<T>.Default.Equals(obj, default))
         {
@@ -49,8 +50,9 @@ public static class ServiceLocator
     /// <returns>All services of type T. Returns an empty list if none are found.</returns>
     public static List<T> GetAllServices<T>()
     {
+        _services.Remove(null);
         List<T> objs = new List<T>();
-        foreach (var obj in _services)
+        foreach (var obj in _services.ToArray())
         {
             if (obj is T) 
             {

@@ -41,6 +41,11 @@ public class OverrideKey : MonoBehaviour
             Debug.Log(spawners.Count);
             foreach (var spawner in spawners)
             {
+                if (!spawner)
+                {
+                    Debug.LogAssertion("WTF WHY SPAWNER NULL??");
+                    continue;
+                }
                 spawner.SpawnObject();
             }
 
