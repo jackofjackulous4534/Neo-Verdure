@@ -214,10 +214,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bd9b3a65abb0fcd448bc89a61e805d9f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::OverrideKey
-  pickedUp: 0
-  orbit: {fileID: 8368175466781778026}
-  player: {fileID: 0}
-  door: {fileID: 0}
+  _door: {fileID: 0}
 --- !u!114 &8368175466781778026
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -231,7 +228,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::OrbitAnchorAndAimAtTarget
   _isTargetMouse: 1
-  targetTransform: {fileID: 3761392394720377510}
+  targetTransform: {fileID: 0}
   _rotateTowardsTarget: 1
   _rotationOffset: 0
   orbitAnchorTransform: {fileID: 0}
