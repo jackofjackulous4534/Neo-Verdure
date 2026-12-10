@@ -4,12 +4,12 @@ using System.Collections.Generic;
 public class GServiceUploader<T> : MonoBehaviour where T : MonoBehaviour
 {
     [SerializeField] T _service;
-    [SerializeField] bool _searchServiceInGameObjectIfNotFound = true;
+    [SerializeField] bool _searchServiceInGameObjectIfNotGiven = true;
     private void Awake()
     {
         if (!_service)
         {
-            if (!_searchServiceInGameObjectIfNotFound)
+            if (!_searchServiceInGameObjectIfNotGiven)
             {
                 FailUpload();
                 return;

@@ -509,11 +509,11 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 3761392394720377510, guid: 0fcbf6d415bd910409e7ac5c04dc53c4, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -4.32
+      value: -10.25
       objectReference: {fileID: 0}
     - target: {fileID: 3761392394720377510, guid: 0fcbf6d415bd910409e7ac5c04dc53c4, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -4.01
+      value: -0.82
       objectReference: {fileID: 0}
     - target: {fileID: 3761392394720377510, guid: 0fcbf6d415bd910409e7ac5c04dc53c4, type: 3}
       propertyPath: m_LocalPosition.z
@@ -3428,6 +3428,63 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 580c12c96f4816d41977dc1687fe31f6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ButtonChangeScenes
+--- !u!1001 &1823873231
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 4465664442099077664, guid: f7f966ed064cf5e4ab83bcb45c7fb1aa, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -9.39
+      objectReference: {fileID: 0}
+    - target: {fileID: 4465664442099077664, guid: f7f966ed064cf5e4ab83bcb45c7fb1aa, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -3.9
+      objectReference: {fileID: 0}
+    - target: {fileID: 4465664442099077664, guid: f7f966ed064cf5e4ab83bcb45c7fb1aa, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4465664442099077664, guid: f7f966ed064cf5e4ab83bcb45c7fb1aa, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4465664442099077664, guid: f7f966ed064cf5e4ab83bcb45c7fb1aa, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4465664442099077664, guid: f7f966ed064cf5e4ab83bcb45c7fb1aa, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4465664442099077664, guid: f7f966ed064cf5e4ab83bcb45c7fb1aa, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4465664442099077664, guid: f7f966ed064cf5e4ab83bcb45c7fb1aa, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4465664442099077664, guid: f7f966ed064cf5e4ab83bcb45c7fb1aa, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4465664442099077664, guid: f7f966ed064cf5e4ab83bcb45c7fb1aa, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7431809506793983635, guid: f7f966ed064cf5e4ab83bcb45c7fb1aa, type: 3}
+      propertyPath: m_Name
+      value: Door
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: f7f966ed064cf5e4ab83bcb45c7fb1aa, type: 3}
 --- !u!1 &1830256489
 GameObject:
   m_ObjectHideFlags: 0
@@ -4505,6 +4562,7 @@ GameObject:
   - component: {fileID: 7440375646261419101}
   - component: {fileID: 9160670700694774670}
   - component: {fileID: 9160670700694774671}
+  - component: {fileID: 9160670700694774672}
   m_Layer: 0
   m_Name: Player
   m_TagString: Player
@@ -4691,7 +4749,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerServiceUploader
   _service: {fileID: 0}
-  _searchServiceInGameObjectIfNotFound: 1
+  _searchServiceInGameObjectIfNotGiven: 1
 --- !u!114 &9160670700694774671
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4704,6 +4762,18 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e7d5f579ca236744fb46e22314a6452c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::FlashOnDamaged
+--- !u!114 &9160670700694774672
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8823254451543640194}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5a180d39a9f2b6640bac720caf876dcf, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DoorOpener
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
@@ -4723,3 +4793,4 @@ SceneRoots:
   - {fileID: 312565768}
   - {fileID: 311968175}
   - {fileID: 2107035229}
+  - {fileID: 1823873231}
