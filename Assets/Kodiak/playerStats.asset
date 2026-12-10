@@ -17,4 +17,8 @@ MonoBehaviour:
   MaxArmor: 5
   armor: 0
   damage: 1
+<<<<<<< HEAD
   speedMulti: 1.5
+=======
+  speedMulti: 10
+>>>>>>> c615cab5794cc50b2ba7a58733ec4fa04e651a4a
