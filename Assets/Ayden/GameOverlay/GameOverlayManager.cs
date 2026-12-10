@@ -15,7 +15,7 @@ public class GameOverlayManager : MonoBehaviour
 
     public void SetOverlay(int newOverlay)
     {
-        Debug.Log("Setting overlay: " + newOverlay.ToString());
+        //Debug.Log("Setting overlay: " + newOverlay.ToString());
         //newOverlay += 1;
         if (newOverlay == _currentOverlay) return;
         if (_currentOverlay != 0 ) overlays[_currentOverlay - 1].SetActive(false);
