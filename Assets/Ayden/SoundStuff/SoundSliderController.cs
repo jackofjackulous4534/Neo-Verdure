@@ -13,14 +13,16 @@ public class SoundSliderController : MonoBehaviour
 
     private void Start()
     {
-        if (!_mainVolumeSlider || !_musicVolumeSlider || !_SFXVolumeSlider || !_audioMixer)
-        {
-            Debug.LogError("Missing object(s) in SoundSliderController!");
-        }
-
+        if (!_audioMixer) return;
         _audioMixer.SetFloat("masterVolume", Mathf.Log10(_soundSettings.mainVolume) * 20f);
         _audioMixer.SetFloat("musicVolume", Mathf.Log10(_soundSettings.musicVolume) * 20f);
         _audioMixer.SetFloat("SFXVolume", Mathf.Log10(_soundSettings.SFXVolume) * 20f);
+
+        if (!_mainVolumeSlider || !_musicVolumeSlider || !_SFXVolumeSlider)
+        {
+            //Debug.LogError("Missing object(s) in SoundSliderController!");
+            return;
+        }
 
         _mainVolumeSlider.value = _soundSettings.mainVolume;
         _musicVolumeSlider.value = _soundSettings.musicVolume;
