@@ -722,8 +722,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 65475da69fa900d44b047762664f9077, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SoundSliderController
-  _audioMixer: {fileID: 0}
-  _soundSettings: {fileID: 0}
+  _audioMixer: {fileID: 24100000, guid: 437085dfe7ca6984596329715688e37e, type: 2}
+  _soundSettings: {fileID: 11400000, guid: bc9b2bbd9f1a5d84283f2b284219d3b3, type: 2}
   _mainVolumeSlider: {fileID: 0}
   _musicVolumeSlider: {fileID: 0}
   _SFXVolumeSlider: {fileID: 0}

@@ -13,7 +13,7 @@ public class SoundSliderController : MonoBehaviour
 
     private void Start()
     {
-        if (!_audioMixer) return;
+        if (!_audioMixer || !_soundSettings) return;
         _audioMixer.SetFloat("masterVolume", Mathf.Log10(_soundSettings.mainVolume) * 20f);
         _audioMixer.SetFloat("musicVolume", Mathf.Log10(_soundSettings.musicVolume) * 20f);
         _audioMixer.SetFloat("SFXVolume", Mathf.Log10(_soundSettings.SFXVolume) * 20f);
