@@ -8,7 +8,7 @@ public static class ServiceLocator
 {
     private static HashSet<Object> _services = new HashSet<Object>();
 
-    [InitializeOnLoadMethod]
+    [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.BeforeSceneLoad)]
     public static void ClearServiceList()
     {
         _services = new HashSet<Object>();

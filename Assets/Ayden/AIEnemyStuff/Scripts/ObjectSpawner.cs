@@ -1,14 +1,20 @@
 using UnityEngine;
+using System.Collections.Generic;
 
-public class ObjectSpawner : MonoBehaviour
+public class ObjectSpawner<T> : MonoBehaviour where T : Component
 {
-    [SerializeField] GameObject _objectToSpawn;
+    [SerializeField] T _objectToSpawn;
     private void Awake()
     {
         ServiceLocator.AddService(this);
     }
     public void SpawnObject()
     {
+        if (!_objectToSpawn)
+        {
+            Debug.LogError("No object given to spawn");
+            return;
+        }
         Instantiate(_objectToSpawn, transform.position, transform.rotation);
     }
     private void OnDrawGizmos()

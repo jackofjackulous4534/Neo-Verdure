@@ -1,56 +1,66 @@
 using UnityEngine;
 using System.Collections.Generic;
 
+[RequireComponent(typeof(OrbitAnchorAndAimAtTarget))]
+[RequireComponent(typeof(Collider2D))]
 public class OverrideKey : MonoBehaviour
 {
+    [Header("Optional, see tooltips for details.")]
+    [Tooltip("If left blank the door object needs a DoorServiceUploader attached.")]
+    [SerializeField] DoorScript _door;
+
+    private PlayerMovement _player;
+    private OrbitAnchorAndAimAtTarget _orbit;
     private bool _pickedUpFirstTime = true;
-    [SerializeField] bool pickedUp;
-    [SerializeField] OrbitAnchorAndAimAtTarget orbit;
-    [SerializeField] PlayerMovement player;
-    [SerializeField] DoorScript door;
+    private bool _pickedUp;
+
     void Awake()
     {
-        orbit = GetComponent<OrbitAnchorAndAimAtTarget>();
+        _orbit = GetComponent<OrbitAnchorAndAimAtTarget>();
+        _orbit.enabled = false;
     }
+    private void Start()
+    {
+        if (!_door)
+        {
+            if (ServiceLocator.GetService(out DoorScript door)) _door = door;
+            else Debug.LogError("No Door found or given.");
+        }
+    }
+
     void OnTriggerEnter2D(Collider2D collision)
     {
-        if (collision.CompareTag("Player"))
+        if (!_pickedUpFirstTime) return; // Only do this stuff on first pickup.
+        if (collision.TryGetComponent(out PlayerMovement pm))
         {
-            pickedUp = true;
+            _player = pm;
+            _pickedUp = true;
+            _pickedUpFirstTime = false;
+
+            List<EnemySpawner> spawners = ServiceLocator.GetAllServices<EnemySpawner>();
+            Debug.Log(spawners.Count);
+            foreach (var spawner in spawners)
+            {
+                spawner.SpawnObject();
+            }
+
+            _orbit.orbitAnchorTransform = _player.transform;
+            _orbit.enabled = true;
+            _player.slowed = true;
         }
     }
 
     void Update()
     {
-        if (pickedUp)
+        if (!_pickedUp) return; // Guard statment
+        if (!_door) // Existence Check
         {
-            if (_pickedUpFirstTime)
-            {
-                List<ObjectSpawner> spawners = ServiceLocator.GetAllServices<ObjectSpawner>();
-                foreach (var spawner in spawners)
-                {
-                    spawner.SpawnObject();
-                }
-            }
-            _pickedUpFirstTime = false;
-            orbit.enabled = true;
-            player.slowed = true;
-
-            float playerToDoorDistance = Vector2.Distance(player.transform.position, door.transform.position);
-            if (playerToDoorDistance <= 3f)
-            {
-                door.locked = false;
-                Destroy(gameObject);
-            }
-        } else if (!pickedUp) 
-        {
-            orbit.enabled = false;
-            player.slowed = false;
+            Debug.LogError("No door given to override key.");
+            return;
         }
-    }
-
-    public void Drop()
-    {
-        pickedUp = false;
+        if (!(Vector2.Distance(_player.transform.position, _door.transform.position) <= 3f)) return; // Guard statment
+        
+        _door.locked = false;
+        Destroy(gameObject);
     }
 }
