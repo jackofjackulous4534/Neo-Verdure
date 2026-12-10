@@ -429,6 +429,54 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::SwitchToDefaultStats
   Playerstats: {fileID: 11400000, guid: 0173112d7a37acc48b1e640e0667f35d, type: 2}
   defaultStats: {fileID: 11400000, guid: 285a0ad7058d7644fb6a54cb5d928e56, type: 2}
+  upgrades: {fileID: 0}
+--- !u!1 &429998202
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 429998204}
+  - component: {fileID: 429998203}
+  m_Layer: 0
+  m_Name: PlayMusicTrackOnStart
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &429998203
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 429998202}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 822e2dc51e434384792d17079df4e6cb, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayMusicTrackOnStart
+  _musicTrack: {fileID: 8300000, guid: 1ac13e20b077aea4c96a87d1904c4a00, type: 3}
+  _volume: 1
+  _resetTrackIfSame: 0
+--- !u!4 &429998204
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 429998202}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -46.186672, y: 44.602646, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &451598852
 GameObject:
   m_ObjectHideFlags: 0
@@ -645,6 +693,55 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 551821735}
   m_CullTransparentMesh: 1
+--- !u!1 &818204914
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 818204916}
+  - component: {fileID: 818204915}
+  m_Layer: 0
+  m_Name: SoundSliderController
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &818204915
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 818204914}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 65475da69fa900d44b047762664f9077, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SoundSliderController
+  _audioMixer: {fileID: 24100000, guid: 437085dfe7ca6984596329715688e37e, type: 2}
+  _soundSettings: {fileID: 11400000, guid: bc9b2bbd9f1a5d84283f2b284219d3b3, type: 2}
+  _mainVolumeSlider: {fileID: 0}
+  _musicVolumeSlider: {fileID: 0}
+  _SFXVolumeSlider: {fileID: 0}
+--- !u!4 &818204916
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 818204914}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -142.03293, y: 78.39903, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &927261440
 GameObject:
   m_ObjectHideFlags: 0
@@ -1462,3 +1559,5 @@ SceneRoots:
   - {fileID: 1470997961}
   - {fileID: 976075997}
   - {fileID: 451598855}
+  - {fileID: 429998204}
+  - {fileID: 818204916}

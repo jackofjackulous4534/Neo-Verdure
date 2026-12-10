@@ -83,7 +83,7 @@ RectTransform:
   m_Father: {fileID: 5462948637302840270}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 1}
+  m_AnchorMax: {x: 0.799998, y: 1}
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 10, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
@@ -1697,8 +1697,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 468.7423, y: -33.081497}
-  m_SizeDelta: {x: 179.49692, y: 66.162994}
+  m_AnchoredPosition: {x: 51.86399, y: -6.4816}
+  m_SizeDelta: {x: 12.745596, y: 12.9632}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &8196427962520796772
 CanvasRenderer:
@@ -2335,7 +2335,7 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 105.8
+  m_fontSize: 18
   m_fontSizeBase: 36
   m_fontWeight: 400
   m_enableAutoSizing: 1
@@ -2472,7 +2472,7 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 20.45
+  m_fontSize: 18
   m_fontSizeBase: 36
   m_fontWeight: 400
   m_enableAutoSizing: 1
@@ -2526,6 +2526,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 5423448337172062557}
+  - component: {fileID: 2431918661394445735}
   m_Layer: 5
   m_Name: Sliders
   m_TagString: Untagged
@@ -2555,6 +2556,23 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &2431918661394445735
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3106256400640156079}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 65475da69fa900d44b047762664f9077, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SoundSliderController
+  _audioMixer: {fileID: 24100000, guid: 437085dfe7ca6984596329715688e37e, type: 2}
+  _soundSettings: {fileID: 11400000, guid: bc9b2bbd9f1a5d84283f2b284219d3b3, type: 2}
+  _mainVolumeSlider: {fileID: 458748077501197825}
+  _musicVolumeSlider: {fileID: 2208693230091176640}
+  _SFXVolumeSlider: {fileID: 8949826500970548360}
 --- !u!1 &3383870679957448429
 GameObject:
   m_ObjectHideFlags: 0
@@ -2799,8 +2817,8 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 8232426923135370145}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 1}
+  m_AnchorMin: {x: 0.799998, y: 0}
+  m_AnchorMax: {x: 0.799998, y: 1}
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 20, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
@@ -3272,8 +3290,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 89.74846, y: -33.081497}
-  m_SizeDelta: {x: 179.49692, y: 66.162994}
+  m_AnchoredPosition: {x: 6.372798, y: -6.4816}
+  m_SizeDelta: {x: 12.745596, y: 12.9632}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &7675212152181277035
 CanvasRenderer:
@@ -3687,7 +3705,7 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 20.15
+  m_fontSize: 18
   m_fontSizeBase: 36
   m_fontWeight: 400
   m_enableAutoSizing: 1
@@ -4622,7 +4640,7 @@ RectTransform:
   m_Father: {fileID: 4421838066836847603}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 1}
+  m_AnchorMax: {x: 0.799998, y: 1}
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 10, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
@@ -4911,8 +4929,8 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 7186908922415741304}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 1}
+  m_AnchorMin: {x: 0.799998, y: 0}
+  m_AnchorMax: {x: 0.799998, y: 1}
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 20, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
@@ -5444,7 +5462,7 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 20.55
+  m_fontSize: 18
   m_fontSizeBase: 36
   m_fontWeight: 400
   m_enableAutoSizing: 1
@@ -6582,7 +6600,7 @@ GameObject:
   - component: {fileID: 7592486782677690782}
   - component: {fileID: 458748077501197825}
   m_Layer: 5
-  m_Name: Slider
+  m_Name: SliderMain
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -6654,10 +6672,10 @@ MonoBehaviour:
   m_FillRect: {fileID: 4584829252427248205}
   m_HandleRect: {fileID: 3409074518988289332}
   m_Direction: 0
-  m_MinValue: 0
+  m_MinValue: 0.00001
   m_MaxValue: 1
   m_WholeNumbers: 0
-  m_Value: 0
+  m_Value: 0.8
   m_OnValueChanged:
     m_PersistentCalls:
       m_Calls: []
@@ -6694,7 +6712,7 @@ RectTransform:
   m_Father: {fileID: 3027992078668775334}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 1}
+  m_AnchorMax: {x: 0.799998, y: 1}
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 10, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
@@ -7122,8 +7140,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 279.24536, y: -33.081497}
-  m_SizeDelta: {x: 179.49692, y: 66.162994}
+  m_AnchoredPosition: {x: 29.118393, y: -6.4816}
+  m_SizeDelta: {x: 12.745596, y: 12.9632}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &4638461999063667548
 CanvasRenderer:
@@ -7649,7 +7667,7 @@ GameObject:
   - component: {fileID: 357411131186757155}
   - component: {fileID: 8949826500970548360}
   m_Layer: 5
-  m_Name: Slider
+  m_Name: SliderSFX
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -7721,10 +7739,10 @@ MonoBehaviour:
   m_FillRect: {fileID: 1281023119583924192}
   m_HandleRect: {fileID: 5572865448267979801}
   m_Direction: 0
-  m_MinValue: 0
+  m_MinValue: 0.00001
   m_MaxValue: 1
   m_WholeNumbers: 0
-  m_Value: 0
+  m_Value: 0.8
   m_OnValueChanged:
     m_PersistentCalls:
       m_Calls: []
@@ -7760,8 +7778,8 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 8079390585642353576}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 1}
+  m_AnchorMin: {x: 0.799998, y: 0}
+  m_AnchorMax: {x: 0.799998, y: 1}
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 20, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
@@ -8576,7 +8594,7 @@ GameObject:
   - component: {fileID: 3217323915260343443}
   - component: {fileID: 2208693230091176640}
   m_Layer: 5
-  m_Name: Slider
+  m_Name: SliderMusic
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -8648,10 +8666,10 @@ MonoBehaviour:
   m_FillRect: {fileID: 3077878812230158855}
   m_HandleRect: {fileID: 5866888295113431997}
   m_Direction: 0
-  m_MinValue: 0
+  m_MinValue: 0.00001
   m_MaxValue: 1
   m_WholeNumbers: 0
-  m_Value: 0
+  m_Value: 0.8
   m_OnValueChanged:
     m_PersistentCalls:
       m_Calls: []
