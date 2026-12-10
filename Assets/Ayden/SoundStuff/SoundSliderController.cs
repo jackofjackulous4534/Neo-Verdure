@@ -22,6 +22,10 @@ public class SoundSliderController : MonoBehaviour
         _audioMixer.SetFloat("musicVolume", Mathf.Log10(_soundSettings.musicVolume) * 20f);
         _audioMixer.SetFloat("SFXVolume", Mathf.Log10(_soundSettings.SFXVolume) * 20f);
 
+        _mainVolumeSlider.value = _soundSettings.mainVolume;
+        _musicVolumeSlider.value = _soundSettings.musicVolume;
+        _SFXVolumeSlider.value = _soundSettings.SFXVolume;
+
         _mainVolumeSlider.onValueChanged.AddListener((float v) => { ChangeSetting(Settings.Main, v); });
         _musicVolumeSlider.onValueChanged.AddListener((float v) => { ChangeSetting(Settings.Music, v); });
         _SFXVolumeSlider.onValueChanged.AddListener((float v) => { ChangeSetting(Settings.SFX, v); });
