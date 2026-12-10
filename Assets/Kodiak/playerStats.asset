@@ -12,9 +12,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c1a3829d71bd5ad42af4d79ef2d6ee2a, type: 3}
   m_Name: playerStats
   m_EditorClassIdentifier: Assembly-CSharp::playerStats
-  MaxHealth: 5
-  health: 5
-  MaxArmor: 5
-  armor: 5
+  MaxHealth: 74.33
+  health: 430.99
+  MaxArmor: 1e+25
+  armor: 32720
   damage: 1
-  speedMulti: 10
+  speedMulti: 2.43

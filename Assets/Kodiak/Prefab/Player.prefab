@@ -201,6 +201,7 @@ GameObject:
   - component: {fileID: 7401924082269082581}
   - component: {fileID: 7253688934503984993}
   - component: {fileID: 8135819062407064038}
+  - component: {fileID: 5611934869250985889}
   m_Layer: 0
   m_Name: Player
   m_TagString: Player
@@ -493,6 +494,22 @@ MonoBehaviour:
         m_CallState: 2
     m_ActionId: ecbb235a-ec5e-4035-9a16-44f92a574b5d
     m_ActionName: 'Player/Esc[/Keyboard/escape]'
+  - m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 5611934869250985889}
+        m_TargetAssemblyTypeName: ShowCheatMenu, Assembly-CSharp
+        m_MethodName: ToggleActive
+        m_Mode: 0
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+    m_ActionId: 9c65cefa-2b40-4859-9e46-2653bfedee8c
+    m_ActionName: Player/CheatMenu
   m_NeverAutoSwitchControlSchemes: 0
   m_DefaultControlScheme: 
   m_DefaultActionMap: 
@@ -592,7 +609,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d651b22036dca644da64ae9f5708b23a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MeleeAttack
-  _attackSound: {fileID: 0}
+  _attackSound: {fileID: 8300000, guid: bb7f1825b1d696d428377186fd451625, type: 3}
   _attackVisuals:
   - {fileID: 5917673299738533407}
   attackTime: 0.15
@@ -820,3 +837,17 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::restartLevel
   health: {fileID: 0}
   changeL: {fileID: 0}
+--- !u!114 &5611934869250985889
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8823254452205845676}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d391023d737660a478c8ecbaa2de63ef, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ShowCheatMenu
+  cheatScreen: {fileID: 0}
+  isActive: 0
