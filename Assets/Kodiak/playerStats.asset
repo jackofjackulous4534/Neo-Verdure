@@ -17,4 +17,4 @@ MonoBehaviour:
   MaxArmor: 5
   armor: 0
   damage: 1
-  speedMulti: 10
+  speedMulti: 1

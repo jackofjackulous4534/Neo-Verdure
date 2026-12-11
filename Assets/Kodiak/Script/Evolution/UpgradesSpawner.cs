@@ -19,13 +19,13 @@ public class UpgradesSpawner : MonoBehaviour
     {
         if (upgradeOne == upgradeTwo)
         {
-            Debug.Log("Reroll");
+            //Debug.Log("Reroll");
             upgradeOne = Random.Range(0, upgrades.Count());
             upgradeTwo = Random.Range(0, upgrades.Count());
         }
         if (upgradeOne != upgradeTwo && currentUpgrades == 0)
         {
-            Debug.Log("SpawnObjects");
+            //Debug.Log("SpawnObjects");
             SpawnOne();
             SpawnTwo();
         }
