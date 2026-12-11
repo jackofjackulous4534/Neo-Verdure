@@ -16,9 +16,11 @@ public class PlayerMovement : MonoBehaviour
     private SpriteRenderer sprt;
     [SerializeField] playerStats playerStats;
     [SerializeField] DefaultStats defaultStats;
+    [SerializeField] Animator anim;
 
     public void Awake()
     {
+        anim = GetComponent<Animator>();
         _rb = GetComponent<Rigidbody2D>();
         sprt = GetComponent<SpriteRenderer>();
         _moveSpeed = _walkSpeed;
@@ -62,6 +64,13 @@ public class PlayerMovement : MonoBehaviour
     {
         // updates movement vector based on WASD
         _movement = ctx.ReadValue<Vector2>();
+        if (_movement != Vector2.zero)
+        {
+            anim.SetFloat("Speed", _moveSpeed);
+        } else
+        {
+            anim.SetFloat("Speed", 0);
+        }
         // Debug.Log(movement);
     }
     public void Run(InputAction.CallbackContext ctx)
