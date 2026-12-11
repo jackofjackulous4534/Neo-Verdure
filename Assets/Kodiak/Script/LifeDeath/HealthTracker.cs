@@ -57,7 +57,7 @@ public class HealthTracker : MonoBehaviour//, IHasTeam
         SoundManager.Instance.PlaySFX(_hitSound, transform.position);
         if (Armor > 0)
         {
-            damage = damage * 0.7f;
+            //damage = damage * 0.7f;
             _armor = Mathf.Clamp(_armor - damage, 0, _maxArmor);
             ArmorChanged?.Invoke(_armor);
         }
