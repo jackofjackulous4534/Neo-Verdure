@@ -53,7 +53,7 @@ public class SoundManager : MonoBehaviour
 
     public void PlayMusic(AudioClip musicTrack, float volume = 1f, bool resetTrackIfSame = false)
     {
-        Debug.Log("playing music:" + musicTrack.name);
+        //Debug.Log("playing music:" + musicTrack.name);
         if (musicTrack == _musicInstance.clip && !resetTrackIfSame) return;
         _musicInstance.volume = volume;
         _musicInstance.clip = musicTrack;
