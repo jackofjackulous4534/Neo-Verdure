@@ -197,7 +197,7 @@ CircleCollider2D:
   m_CompositeOperation: 0
   m_CompositeOrder: 0
   m_Offset: {x: 0, y: 0}
-  m_Radius: 0.5
+  m_Radius: 0.45
 --- !u!114 &6770232920579155236
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -290,8 +290,8 @@ MonoBehaviour:
   _attackVisuals:
   - {fileID: 3179388685182906398}
   attackTime: 0.15
-  coolDownDuration: 1.2
-  damage: 5
+  coolDownDuration: 1.1
+  damage: 1.8
   attackBox: {fileID: 3167871740269754725}
   playerStats: {fileID: 0}
   defaultStats: {fileID: 0}

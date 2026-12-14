@@ -52,6 +52,7 @@ GameObject:
   - component: {fileID: 6889235869985306081}
   - component: {fileID: 3739279571282913642}
   - component: {fileID: 1862297075881197743}
+  - component: {fileID: 9136259467517933685}
   m_Layer: 0
   m_Name: EnemyShooter
   m_TagString: Untagged
@@ -197,7 +198,7 @@ CircleCollider2D:
   m_CompositeOperation: 0
   m_CompositeOrder: 0
   m_Offset: {x: 0, y: 0}
-  m_Radius: 0.5
+  m_Radius: 0.45
 --- !u!114 &4045336225729051037
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -289,7 +290,7 @@ MonoBehaviour:
   _terrainLayer:
     serializedVersion: 2
     m_Bits: 128
-  _shootRange: 9.5
+  _shootRange: 10
   _gunMuzzle: {fileID: 3571892007371130323}
   _player: {fileID: 0}
   _drawShootRangeAlways: 0
@@ -308,8 +309,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::AIGun
   _maxAmmo: 3
   _ammo: 3
-  _fireRate: 0.7
-  _reloadSpeed: 3
+  _fireRate: 0.4
+  _reloadSpeed: 2.5
   _canShoot: 1
   _autoReload: 1
   _bulletPrefab: {fileID: 2050664039869276428, guid: 9b1f67e897b1b7441afc37c9d9f0f4ae, type: 3}
@@ -363,6 +364,22 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e7d5f579ca236744fb46e22314a6452c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::FlashOnDamaged
+--- !u!114 &9136259467517933685
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4142073360563996732}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 466ce8b1163444b419637ba2e585c898, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerTargetTurnProvider
+  _orbiters:
+  - {fileID: 3571892007371130323}
+  _range: 10
+  _player: {fileID: 0}
 --- !u!1 &6814191326811195755
 GameObject:
   m_ObjectHideFlags: 0
