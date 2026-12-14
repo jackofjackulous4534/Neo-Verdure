@@ -1182,7 +1182,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3521745142896599761, guid: fe857012e38f73745b2c5efbe006ad67, type: 3}
       propertyPath: damage
-      value: 2
+      value: 1.8
+      objectReference: {fileID: 0}
+    - target: {fileID: 3521745142896599761, guid: fe857012e38f73745b2c5efbe006ad67, type: 3}
+      propertyPath: coolDownDuration
+      value: 1.1
       objectReference: {fileID: 0}
     - target: {fileID: 3553713080776402026, guid: fe857012e38f73745b2c5efbe006ad67, type: 3}
       propertyPath: m_LocalPosition.x
@@ -1223,6 +1227,10 @@ PrefabInstance:
     - target: {fileID: 3553713080776402026, guid: fe857012e38f73745b2c5efbe006ad67, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9001317641647629780, guid: fe857012e38f73745b2c5efbe006ad67, type: 3}
+      propertyPath: m_Radius
+      value: 0.45
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -2701,6 +2709,10 @@ PrefabInstance:
     - target: {fileID: 662914932007498002, guid: b82cefd8f6afd574fa1aa14ff6c6814d, type: 3}
       propertyPath: m_Name
       value: Menus
+      objectReference: {fileID: 0}
+    - target: {fileID: 6383816236158353654, guid: b82cefd8f6afd574fa1aa14ff6c6814d, type: 3}
+      propertyPath: m_Enabled
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8488699660139541193, guid: b82cefd8f6afd574fa1aa14ff6c6814d, type: 3}
       propertyPath: m_Pivot.x
@@ -12323,6 +12335,22 @@ PrefabInstance:
       propertyPath: m_Name
       value: EnemyShooter
       objectReference: {fileID: 0}
+    - target: {fileID: 5750327047083063954, guid: ed87980c1443abf4f86f3ec66660fd41, type: 3}
+      propertyPath: m_Radius
+      value: 0.45
+      objectReference: {fileID: 0}
+    - target: {fileID: 7017548295059546254, guid: ed87980c1443abf4f86f3ec66660fd41, type: 3}
+      propertyPath: _fireRate
+      value: 0.4
+      objectReference: {fileID: 0}
+    - target: {fileID: 7017548295059546254, guid: ed87980c1443abf4f86f3ec66660fd41, type: 3}
+      propertyPath: _reloadSpeed
+      value: 2.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 7100663938156227064, guid: ed87980c1443abf4f86f3ec66660fd41, type: 3}
+      propertyPath: _shootRange
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 7552073946923021840, guid: ed87980c1443abf4f86f3ec66660fd41, type: 3}
       propertyPath: m_LocalPosition.x
       value: 7.74
@@ -12379,14 +12407,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
-    - target: {fileID: 1069468264211292189, guid: 9b1f67e897b1b7441afc37c9d9f0f4ae, type: 3}
-      propertyPath: _damage
-      value: 2.5
-      objectReference: {fileID: 0}
-    - target: {fileID: 1069468264211292189, guid: 9b1f67e897b1b7441afc37c9d9f0f4ae, type: 3}
-      propertyPath: _bulletSpeed
-      value: 9
-      objectReference: {fileID: 0}
     - target: {fileID: 2050664039869276428, guid: 9b1f67e897b1b7441afc37c9d9f0f4ae, type: 3}
       propertyPath: m_Name
       value: TESTEnemyBullet
