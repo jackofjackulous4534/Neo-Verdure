@@ -11,7 +11,7 @@ public class OverrideKey : MonoBehaviour
 
     private PlayerMovement _player;
     private OrbitAnchorAndAimAtTarget _orbit;
-    private bool _pickedUpFirstTime = true;
+    public bool _pickedUpFirstTime = true;
     private bool _pickedUp;
 
     void Awake()
