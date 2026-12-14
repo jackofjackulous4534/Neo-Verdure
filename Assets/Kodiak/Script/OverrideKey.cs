@@ -11,7 +11,7 @@ public class OverrideKey : MonoBehaviour
 
     private PlayerMovement _player;
     private OrbitAnchorAndAimAtTarget _orbit;
-    public bool _pickedUpFirstTime = true;
+    public bool pickedUpFirstTime = true;
     private bool _pickedUp;
 
     void Awake()
@@ -30,12 +30,12 @@ public class OverrideKey : MonoBehaviour
 
     void OnTriggerEnter2D(Collider2D collision)
     {
-        if (!_pickedUpFirstTime) return; // Only do this stuff on first pickup.
+        if (!pickedUpFirstTime) return; // Only do this stuff on first pickup.
         if (collision.TryGetComponent(out PlayerMovement pm))
         {
             _player = pm;
             _pickedUp = true;
-            _pickedUpFirstTime = false;
+            pickedUpFirstTime = false;
 
             List<EnemySpawner> spawners = ServiceLocator.GetAllServices<EnemySpawner>();
             Debug.Log(spawners.Count);

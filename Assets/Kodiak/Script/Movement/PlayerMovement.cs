@@ -20,6 +20,7 @@ public class PlayerMovement : MonoBehaviour
 
     public void Awake()
     {
+        Time.timeScale = 1f;
         anim = GetComponent<Animator>();
         _rb = GetComponent<Rigidbody2D>();
         sprt = GetComponent<SpriteRenderer>();

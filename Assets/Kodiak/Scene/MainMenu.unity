@@ -341,18 +341,6 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 271675754}
-        m_TargetAssemblyTypeName: ButtonChangeScenes, Assembly-CSharp
-        m_MethodName: SwapToLevel
-        m_Mode: 3
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 1
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
       - m_Target: {fileID: 271675755}
         m_TargetAssemblyTypeName: SwitchToDefaultStats, Assembly-CSharp
         m_MethodName: ResetStats
@@ -361,6 +349,30 @@ MonoBehaviour:
           m_ObjectArgument: {fileID: 0}
           m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
           m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+      - m_Target: {fileID: 976075998}
+        m_TargetAssemblyTypeName: PauseMenuToggle, Assembly-CSharp
+        m_MethodName: Resume
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+      - m_Target: {fileID: 271675754}
+        m_TargetAssemblyTypeName: ButtonChangeScenes, Assembly-CSharp
+        m_MethodName: SwapToLevel
+        m_Mode: 3
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 1
           m_FloatArgument: 0
           m_StringArgument: 
           m_BoolArgument: 0
@@ -429,7 +441,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::SwitchToDefaultStats
   Playerstats: {fileID: 11400000, guid: 0173112d7a37acc48b1e640e0667f35d, type: 2}
   defaultStats: {fileID: 11400000, guid: 285a0ad7058d7644fb6a54cb5d928e56, type: 2}
-  upgrades: {fileID: 0}
+  upgrades: {fileID: 11400000, guid: 3d28a418b3962a344a07a059b38774b4, type: 2}
 --- !u!1 &429998202
 GameObject:
   m_ObjectHideFlags: 0
@@ -900,6 +912,7 @@ GameObject:
   - component: {fileID: 976075996}
   - component: {fileID: 976075995}
   - component: {fileID: 976075994}
+  - component: {fileID: 976075998}
   m_Layer: 5
   m_Name: Canvas
   m_TagString: Untagged
@@ -992,6 +1005,19 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0, y: 0}
+--- !u!114 &976075998
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 976075993}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b0bc5f74a217f58458d5c503a09a7486, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PauseMenuToggle
+  Toggled: 0
 --- !u!1 &1470997958
 GameObject:
   m_ObjectHideFlags: 0

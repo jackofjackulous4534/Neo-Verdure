@@ -10,7 +10,7 @@ public class ActivateLight : MonoBehaviour
     }
     void Update()
     {
-        if (key._pickedUpFirstTime == false)
+        if (key.pickedUpFirstTime == false)
         {
             ActivateFlash();
         }

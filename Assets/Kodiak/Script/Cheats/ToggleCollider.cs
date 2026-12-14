@@ -3,7 +3,7 @@ using UnityEngine;
 
 public class ToggleCollider : MonoBehaviour
 {
-    [SerializeField] TextMeshProUGUI text;
+    [SerializeField] TextMeshProUGUI _text;
     [Header("Optional, see tooltip for details.")]
     [Tooltip("If left blank the player object needs a PlayerServiceUploader attached.")]
     [SerializeField] BoxCollider2D playerCollider;
@@ -21,13 +21,6 @@ public class ToggleCollider : MonoBehaviour
 
     public void ToggleActive()
     {
-        if (playerCollider.enabled)
-        {
-            text.text = "Active";
-        } else
-        {
-            text.text = "InActive";
-        }
         playerCollider.enabled = !playerCollider.enabled;
     }
 }
