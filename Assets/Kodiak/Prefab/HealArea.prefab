@@ -82,14 +82,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 592a89dc9f93cea4da674a1e5c298222, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HealSpot
-  healing: 0
-  StartTime: 1
+  StartTime: 0.5
   healAmountPerSecond: 1
   multi: 0
   multiCurrentTime: 0
   multiMaxTime: 15
-  healingSound: {fileID: 0}
-  fullHeathSound: {fileID: 0}
+  healingSound: {fileID: 8300000, guid: cda5c638729ca5f4a8d1c608c840b9c4, type: 3}
+  fullHeathSound: {fileID: 8300000, guid: c8e05a0bd0ad0ce40a007e0ab7db359e, type: 3}
 --- !u!114 &7910032608056759372
 MonoBehaviour:
   m_ObjectHideFlags: 0

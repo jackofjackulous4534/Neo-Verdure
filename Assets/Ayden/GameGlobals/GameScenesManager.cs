@@ -65,6 +65,7 @@ public class GameScenesManager : MonoBehaviour
             //    break;
             case GameScreens.Level:
                 SceneManager.LoadScene(_gameScenes.Levels[level - 1]);
+                GameManager.Instance.currentLevel = level;
                 break;
             default:
                 Debug.LogError("Not a valid scnee selected");
