@@ -6,6 +6,6 @@ public class NewMonoBehaviourScript : MonoBehaviour
     private bool gameWorks;
     void Awake()
     {
-        gameWorks = false;
+        gameWorks = true;
     }
 }
