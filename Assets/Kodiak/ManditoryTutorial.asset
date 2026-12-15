@@ -12,4 +12,4 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5d78b3f204a571844b6fced46cad2fab, type: 3}
   m_Name: ManditoryTutorial
   m_EditorClassIdentifier: Assembly-CSharp::ManditoryTutorial
-  TutorialDone: 0
+  TutorialDone: 1

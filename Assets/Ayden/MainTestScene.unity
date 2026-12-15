@@ -432,7 +432,7 @@ MonoBehaviour:
     rid: 7568205937543479379
   m_FalloffIntensity: 0.5
   m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_Intensity: 1
+  m_Intensity: 0.65
   m_LightVolumeIntensity: 1
   m_LightVolumeEnabled: 0
   m_ApplyToSortingLayers: 000000001167d80a
@@ -1179,6 +1179,10 @@ PrefabInstance:
     - target: {fileID: 2726345577480559550, guid: fe857012e38f73745b2c5efbe006ad67, type: 3}
       propertyPath: m_Name
       value: EnemyMelee
+      objectReference: {fileID: 0}
+    - target: {fileID: 3521745142896599761, guid: fe857012e38f73745b2c5efbe006ad67, type: 3}
+      propertyPath: damage
+      value: 1.65
       objectReference: {fileID: 0}
     - target: {fileID: 3553713080776402026, guid: fe857012e38f73745b2c5efbe006ad67, type: 3}
       propertyPath: m_LocalPosition.x
@@ -12344,17 +12348,25 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 1069468264211292189, guid: 9b1f67e897b1b7441afc37c9d9f0f4ae, type: 3}
+      propertyPath: _damage
+      value: 1.9
+      objectReference: {fileID: 0}
+    - target: {fileID: 1069468264211292189, guid: 9b1f67e897b1b7441afc37c9d9f0f4ae, type: 3}
+      propertyPath: _bulletSpeed
+      value: 11.5
+      objectReference: {fileID: 0}
     - target: {fileID: 2050664039869276428, guid: 9b1f67e897b1b7441afc37c9d9f0f4ae, type: 3}
       propertyPath: m_Name
       value: TESTEnemyBullet
       objectReference: {fileID: 0}
     - target: {fileID: 8815633069100607256, guid: 9b1f67e897b1b7441afc37c9d9f0f4ae, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 1.8000001
+      value: -9.06
       objectReference: {fileID: 0}
     - target: {fileID: 8815633069100607256, guid: 9b1f67e897b1b7441afc37c9d9f0f4ae, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -8.22
+      value: -5.62
       objectReference: {fileID: 0}
     - target: {fileID: 8815633069100607256, guid: 9b1f67e897b1b7441afc37c9d9f0f4ae, type: 3}
       propertyPath: m_LocalPosition.z
