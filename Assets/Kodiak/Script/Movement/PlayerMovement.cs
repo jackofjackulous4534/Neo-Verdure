@@ -1,3 +1,4 @@
+using System;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -11,8 +12,12 @@ public class PlayerMovement : MonoBehaviour
     [Header("Sprint")]
     [Tooltip("1 stamina = 1 second of sprinting")]
     [SerializeField] float _maxStamina = 10f;
-    [Tooltip("stamina regen per second")]
+    [SerializeField] float _minStaminaToStartSprinting = 0.5f;
+    [Tooltip("Stamina regen per second.")]
     [SerializeField] float _staminaRegen = 1f;
+    [Tooltip("Time in seconds.")]
+    [SerializeField] float _staminaRegenDelay = 0.5f;
+    private float _staminaRegenStart;
 
     [Header("Movement Effects")]
     public float speedMulti = 1f;
@@ -21,8 +26,9 @@ public class PlayerMovement : MonoBehaviour
 
     private bool _sprinting = false;
     private float _staminaCurrent;
-    public float StaminaCurrent { get => _staminaCurrent; }
-    public float StaminaMax { get => _maxStamina; }
+
+    public event Action<float> StaminaChanged;
+    public event Action<float, float> StaminaMaxChanged;
 
     private float _MoveSpeed { get { if (_sprinting) return _runSpeed; else return _walkSpeed; } }
     private Vector2 _movement;
@@ -39,7 +45,10 @@ public class PlayerMovement : MonoBehaviour
         _rb = GetComponent<Rigidbody2D>();
         slowed = false;
         _staminaCurrent = _maxStamina;
+        StaminaMaxChanged?.Invoke(_staminaCurrent, _maxStamina);
     }
+
+    #region Stat saving and loading.
     public void ResetStats()
     {
         if (_playerStats != null)
@@ -58,6 +67,8 @@ public class PlayerMovement : MonoBehaviour
     {
         _playerStats.speedMulti = speedMulti;
     }
+    #endregion
+
     public void UpdateSpeed()
     {
         // moves the player based on the movement Vector2
@@ -70,23 +81,41 @@ public class PlayerMovement : MonoBehaviour
             _rb.linearVelocity = _movement * _MoveSpeed * speedMulti;
         }
     }
+
+    private void StartSprinting()
+    {
+        if (!(_staminaCurrent > _minStaminaToStartSprinting)) return;
+        _sprinting = true;
+    }
+    private void StopSprinting()
+    {
+        _sprinting = false;
+        _staminaRegenStart = Time.time;
+    }
+
     private void FixedUpdate()
     {
         if (_sprinting)
         {
-            _staminaCurrent = _staminaCurrent - Time.fixedDeltaTime;
+            _staminaCurrent = Mathf.Max(_staminaCurrent - Time.fixedDeltaTime, 0f);
         }
         else
         {
-            _staminaCurrent = Mathf.Min(_staminaCurrent + _staminaRegen * Time.fixedDeltaTime, _maxStamina);
+            if (CustomUtilities.HasTimeElapsed(_staminaRegenStart, _staminaRegenDelay))
+            {
+                _staminaCurrent = Mathf.Min(_staminaCurrent + _staminaRegen * Time.fixedDeltaTime, _maxStamina);
+            }
         }
-
-        if (_staminaCurrent <= 0f)
+        StaminaChanged?.Invoke(_staminaCurrent);
+        if (_staminaCurrent <= 0f && _sprinting)
         {
-            _sprinting = false;
+            StopSprinting();
         }
 
         UpdateSpeed();
+        Debug.Log("#########################");
+        Debug.Log(_sprinting);
+        Debug.Log(CustomUtilities.HasTimeElapsed(_staminaRegenStart, _staminaRegenDelay));
     }
     public void Move(InputAction.CallbackContext ctx)
     {
@@ -106,10 +135,10 @@ public class PlayerMovement : MonoBehaviour
         // Checks when shift is pressed and unpressed
         if (ctx.started)
         {
-            _sprinting = true;
+            StartSprinting();
         } else if (ctx.canceled)
         {
-            _sprinting = false;
+            StopSprinting();
         }
     }
 }

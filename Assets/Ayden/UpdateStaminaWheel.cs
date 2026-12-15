@@ -8,10 +8,7 @@ public class UpdateStaminaWheel : MonoBehaviour
     private void Awake()
     {
         _pm = GetComponent<PlayerMovement>();
-        _staminaWheel.Setup(_pm.StaminaCurrent, _pm.StaminaMax);
-    }
-    private void Update()
-    {
-        _staminaWheel.SetValue(_pm.StaminaCurrent);
+        _pm.StaminaMaxChanged += (float current,float newMax) => { _staminaWheel.Setup(current, newMax); };
+        _pm.StaminaChanged += _staminaWheel.SetValue;
     }
 }
