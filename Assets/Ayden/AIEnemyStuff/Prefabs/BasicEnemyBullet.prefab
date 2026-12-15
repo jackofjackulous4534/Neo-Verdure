@@ -223,6 +223,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BulletMovement
   _damage: 1.9
-  _bulletSpeed: 11.5
+  _bulletSpeed: 11.1
   _bulletLife: 5
   _playerTeam: 2

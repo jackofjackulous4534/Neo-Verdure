@@ -212,7 +212,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AiBehvior
   _runSpeed: 1
-  _sightRange: 10
+  _sightRange: 12
   _groundLayer:
     serializedVersion: 2
     m_Bits: 128
@@ -290,7 +290,7 @@ MonoBehaviour:
   _terrainLayer:
     serializedVersion: 2
     m_Bits: 128
-  _shootRange: 10
+  _shootRange: 11.8
   _gunMuzzle: {fileID: 3571892007371130323}
   _player: {fileID: 0}
   _drawShootRangeAlways: 0

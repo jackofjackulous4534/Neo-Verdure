@@ -556,9 +556,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerMovement
   _runSpeed: 8
-  _walkSpeed: 5
+  _walkSpeed: 4.5
   _maxStamina: 2
-  _minStaminaToStartSprinting: 0.1
+  _minStaminaToStartSprinting: 0.15
   _staminaRegen: 0.5
   _staminaRegenDelay: 0.55
   speedMulti: 1

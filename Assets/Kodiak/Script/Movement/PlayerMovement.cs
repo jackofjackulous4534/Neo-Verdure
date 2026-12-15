@@ -84,11 +84,12 @@ public class PlayerMovement : MonoBehaviour
 
     private void StartSprinting()
     {
-        if (!(_staminaCurrent > _minStaminaToStartSprinting)) return;
+        if (!(_staminaCurrent > _minStaminaToStartSprinting) || _sprinting) return;
         _sprinting = true;
     }
     private void StopSprinting()
     {
+        if (!_sprinting) return;
         _sprinting = false;
         _staminaRegenStart = Time.time;
     }
@@ -113,10 +114,8 @@ public class PlayerMovement : MonoBehaviour
         }
 
         UpdateSpeed();
-        Debug.Log("#########################");
-        Debug.Log(_sprinting);
-        Debug.Log(CustomUtilities.HasTimeElapsed(_staminaRegenStart, _staminaRegenDelay));
     }
+
     public void Move(InputAction.CallbackContext ctx)
     {
         // updates movement vector based on WASD
@@ -128,7 +127,6 @@ public class PlayerMovement : MonoBehaviour
         {
             _anim.SetFloat("Speed", 0);
         }
-        // Debug.Log(movement);
     }
     public void Run(InputAction.CallbackContext ctx)
     {
