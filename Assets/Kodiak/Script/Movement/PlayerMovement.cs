@@ -1,64 +1,91 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
 
+[RequireComponent(typeof(Rigidbody2D))]
 public class PlayerMovement : MonoBehaviour
 {
-    [Header("Movement Variables")]
+    [Header("Main Movement")]
     [SerializeField] float _runSpeed = 8;
     [SerializeField] float _walkSpeed = 5;
+
+    [Header("Sprint")]
+    [Tooltip("1 stamina = 1 second of sprinting")]
+    [SerializeField] float _maxStamina = 10f;
+    [Tooltip("stamina regen per second")]
+    [SerializeField] float _staminaRegen = 1f;
+
+    [Header("Movement Effects")]
     public float speedMulti = 1f;
     [SerializeField] float _slowedEffect = 0.7f;
     public bool slowed;
-    private float _moveSpeed;
+
+    private bool _sprinting = false;
+    private float _staminaCurrent;
+    public float StaminaCurrent { get => _staminaCurrent; }
+    public float StaminaMax { get => _maxStamina; }
+
+    private float _MoveSpeed { get { if (_sprinting) return _runSpeed; else return _walkSpeed; } }
     private Vector2 _movement;
 
     private Rigidbody2D _rb;
-    private SpriteRenderer sprt;
-    [SerializeField] playerStats playerStats;
-    [SerializeField] DefaultStats defaultStats;
-    [SerializeField] Animator anim;
+    [SerializeField] playerStats _playerStats;
+    [SerializeField] DefaultStats _defaultStats;
+    [SerializeField] Animator _anim;
 
     public void Awake()
     {
         Time.timeScale = 1f;
-        anim = GetComponent<Animator>();
+        _anim = GetComponent<Animator>();
         _rb = GetComponent<Rigidbody2D>();
-        sprt = GetComponent<SpriteRenderer>();
-        _moveSpeed = _walkSpeed;
         slowed = false;
+        _staminaCurrent = _maxStamina;
     }
     public void ResetStats()
     {
-        if (playerStats != null)
+        if (_playerStats != null)
         {
-            speedMulti = playerStats.speedMulti;
+            speedMulti = _playerStats.speedMulti;
         }
     }
     public void Load()
     {
-        if (playerStats != null)
+        if (_playerStats != null)
         {
-            speedMulti = playerStats.speedMulti;
+            speedMulti = _playerStats.speedMulti;
         }
     }
     public void Save()
     {
-        playerStats.speedMulti = speedMulti;
+        _playerStats.speedMulti = speedMulti;
     }
     public void UpdateSpeed()
     {
         // moves the player based on the movement Vector2
         if (slowed)
         {
-            _rb.linearVelocity = _movement * _moveSpeed * _slowedEffect * speedMulti;
+            _rb.linearVelocity = _movement * _MoveSpeed * _slowedEffect * speedMulti;
         }
         else if (!slowed)
         {
-            _rb.linearVelocity = _movement * _moveSpeed * speedMulti;
+            _rb.linearVelocity = _movement * _MoveSpeed * speedMulti;
         }
     }
     private void FixedUpdate()
     {
+        if (_sprinting)
+        {
+            _staminaCurrent = _staminaCurrent - Time.fixedDeltaTime;
+        }
+        else
+        {
+            _staminaCurrent = Mathf.Min(_staminaCurrent + _staminaRegen * Time.fixedDeltaTime, _maxStamina);
+        }
+
+        if (_staminaCurrent <= 0f)
+        {
+            _sprinting = false;
+        }
+
         UpdateSpeed();
     }
     public void Move(InputAction.CallbackContext ctx)
@@ -67,10 +94,10 @@ public class PlayerMovement : MonoBehaviour
         _movement = ctx.ReadValue<Vector2>();
         if (_movement != Vector2.zero)
         {
-            anim.SetFloat("Speed", _moveSpeed);
+            _anim.SetFloat("Speed", _MoveSpeed);
         } else
         {
-            anim.SetFloat("Speed", 0);
+            _anim.SetFloat("Speed", 0);
         }
         // Debug.Log(movement);
     }
@@ -79,10 +106,10 @@ public class PlayerMovement : MonoBehaviour
         // Checks when shift is pressed and unpressed
         if (ctx.started)
         {
-            _moveSpeed = _runSpeed;
+            _sprinting = true;
         } else if (ctx.canceled)
         {
-            _moveSpeed = _walkSpeed;
+            _sprinting = false;
         }
     }
 }
