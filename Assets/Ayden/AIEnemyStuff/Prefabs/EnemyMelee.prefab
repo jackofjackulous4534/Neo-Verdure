@@ -211,7 +211,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AiBehvior
   _runSpeed: 4
-  _sightRange: 10
+  _sightRange: 12
   _groundLayer:
     serializedVersion: 2
     m_Bits: 128
@@ -291,7 +291,7 @@ MonoBehaviour:
   - {fileID: 3179388685182906398}
   attackTime: 0.15
   coolDownDuration: 1.1
-  damage: 1.8
+  damage: 1.65
   attackBox: {fileID: 3167871740269754725}
   playerStats: {fileID: 0}
   defaultStats: {fileID: 0}

@@ -201,6 +201,7 @@ GameObject:
   - component: {fileID: 8135819062407064038}
   - component: {fileID: 5611934869250985889}
   - component: {fileID: 2285009594993588796}
+  - component: {fileID: 8673614719540232870}
   m_Layer: 0
   m_Name: Player
   m_TagString: Player
@@ -555,13 +556,17 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerMovement
   _runSpeed: 8
-  _walkSpeed: 5
+  _walkSpeed: 4.5
+  _maxStamina: 2
+  _minStaminaToStartSprinting: 0.15
+  _staminaRegen: 0.5
+  _staminaRegenDelay: 0.55
   speedMulti: 1
   _slowedEffect: 0.7
   slowed: 0
-  playerStats: {fileID: 11400000, guid: 0173112d7a37acc48b1e640e0667f35d, type: 2}
-  defaultStats: {fileID: 11400000, guid: 285a0ad7058d7644fb6a54cb5d928e56, type: 2}
-  anim: {fileID: 0}
+  _playerStats: {fileID: 0}
+  _defaultStats: {fileID: 0}
+  _anim: {fileID: 0}
 --- !u!114 &869282125629029578
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -826,6 +831,19 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &8673614719540232870
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8823254452205845676}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3f21a1ed664b382479ac91d7edc65b0d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
+  _staminaWheel: {fileID: 0}
 --- !u!1001 &8433553165077448312
 PrefabInstance:
   m_ObjectHideFlags: 0
