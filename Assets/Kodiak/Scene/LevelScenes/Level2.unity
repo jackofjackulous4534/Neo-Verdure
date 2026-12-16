@@ -16771,6 +16771,17 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 5195920150029703903, guid: b82cefd8f6afd574fa1aa14ff6c6814d, type: 3}
   m_PrefabInstance: {fileID: 1102321591}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1102321596 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 2986378923370677302, guid: b82cefd8f6afd574fa1aa14ff6c6814d, type: 3}
+  m_PrefabInstance: {fileID: 1102321591}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 556ba213cbc33e74f99fbe7c9f109463, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ValueBar
 --- !u!1 &1140451185
 GameObject:
   m_ObjectHideFlags: 0
@@ -18228,6 +18239,18 @@ PrefabInstance:
       propertyPath: cheatScreen
       value: 
       objectReference: {fileID: 381514801}
+    - target: {fileID: 7641696311318233439, guid: 91a1019c54ae39845b13047c1251abf8, type: 3}
+      propertyPath: _playerStats
+      value: 
+      objectReference: {fileID: 11400000, guid: 0173112d7a37acc48b1e640e0667f35d, type: 2}
+    - target: {fileID: 7641696311318233439, guid: 91a1019c54ae39845b13047c1251abf8, type: 3}
+      propertyPath: _defaultStats
+      value: 
+      objectReference: {fileID: 11400000, guid: 285a0ad7058d7644fb6a54cb5d928e56, type: 2}
+    - target: {fileID: 8673614719540232870, guid: 91a1019c54ae39845b13047c1251abf8, type: 3}
+      propertyPath: _staminaWheel
+      value: 
+      objectReference: {fileID: 1102321596}
     - target: {fileID: 8823254452205845676, guid: 91a1019c54ae39845b13047c1251abf8, type: 3}
       propertyPath: m_Name
       value: Player

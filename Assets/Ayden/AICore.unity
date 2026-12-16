@@ -293,7 +293,6 @@ GameObject:
   - component: {fileID: 837839747}
   - component: {fileID: 837839746}
   - component: {fileID: 837839744}
-  - component: {fileID: 837839745}
   m_Layer: 5
   m_Name: Canvas
   m_TagString: Untagged
@@ -338,20 +337,6 @@ MonoBehaviour:
   - {fileID: 1430583064}
   - {fileID: 1836726846}
   - {fileID: 2001945563}
---- !u!114 &837839745
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 837839742}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: af198f43e99caa24ab85f63ec39105cd, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ActiveateTutorial
-  tutorial: {fileID: 11400000, guid: 941812f4abd9ba4479d4c802210a4463, type: 2}
-  tutorialScreen: {fileID: 0}
 --- !u!114 &837839746
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -941,6 +926,10 @@ PrefabInstance:
     - target: {fileID: 4279989012938336311, guid: b82cefd8f6afd574fa1aa14ff6c6814d, type: 3}
       propertyPath: m_fontSize
       value: 21.6
+      objectReference: {fileID: 0}
+    - target: {fileID: 4330378635072797660, guid: b82cefd8f6afd574fa1aa14ff6c6814d, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4545171647224128306, guid: b82cefd8f6afd574fa1aa14ff6c6814d, type: 3}
       propertyPath: m_AnchorMax.y
@@ -2640,6 +2629,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 8300000, guid: bb7f1825b1d696d428377186fd451625, type: 3}
     - target: {fileID: 1873572867895011157, guid: 91a1019c54ae39845b13047c1251abf8, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1873572867895011157, guid: 91a1019c54ae39845b13047c1251abf8, type: 3}
       propertyPath: _armorDisplayObject
       value: 
       objectReference: {fileID: 796883610}
@@ -2695,11 +2688,17 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 8673614719540232870, guid: 91a1019c54ae39845b13047c1251abf8, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 8823254452205845676, guid: 91a1019c54ae39845b13047c1251abf8, type: 3}
       propertyPath: m_Name
       value: Player
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 8673614719540232870, guid: 91a1019c54ae39845b13047c1251abf8, type: 3}
+    - {fileID: 1873572867895011157, guid: 91a1019c54ae39845b13047c1251abf8, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
