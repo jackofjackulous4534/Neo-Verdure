@@ -5,7 +5,6 @@ using TMPro;
 public class StatDisplay : MonoBehaviour
 {
     public playerStats stats;
-    public TextMeshProUGUI MHealth;
     public TextMeshProUGUI Health;
     public TextMeshProUGUI Attack;
     public TextMeshProUGUI Armor;
@@ -20,7 +19,6 @@ public class StatDisplay : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        MHealth.text = "" + stats.MaxHealth;
         Health.text = "" + stats.health;
         Attack.text = "" + stats.damage;
         Armor.text = "" + stats.armor;
