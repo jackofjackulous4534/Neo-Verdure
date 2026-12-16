@@ -186,7 +186,7 @@ MonoBehaviour:
   m_FallbackScreenDPI: 96
   m_DefaultSpriteDPI: 96
   m_DynamicPixelsPerUnit: 1
-  m_PresetInfoIsWorld: 1
+  m_PresetInfoIsWorld: 0
 --- !u!114 &3053864213105762397
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -216,13 +216,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 556ba213cbc33e74f99fbe7c9f109463, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ValueBar
-  barBase: {fileID: 3658941040202389836}
   barDisplay: {fileID: 6014838811005215135}
-  currentValue: 7
-  maxValue: 10
-  minValue: 0
-  hideIfMax: 1
-  hideIfMin: 1
+  _currentValue: 0
+  _maxValue: 0
+  _minValue: 0
 --- !u!1 &5437331045257619068
 GameObject:
   m_ObjectHideFlags: 0
