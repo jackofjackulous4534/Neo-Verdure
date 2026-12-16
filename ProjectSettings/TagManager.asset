@@ -41,7 +41,7 @@ TagManager:
   - name: Default
     uniqueID: 0
     locked: 0
-  - name: 
+  - name: OverLight
     uniqueID: 181954321
     locked: 0
   m_RenderingLayers:

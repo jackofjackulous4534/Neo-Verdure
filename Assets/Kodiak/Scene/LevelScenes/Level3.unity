@@ -166,91 +166,6 @@ Transform:
   - {fileID: 136150592}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1001 &43945507
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 912537248}
-    m_Modifications:
-    - target: {fileID: 2386418837671156556, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
-      propertyPath: m_Name
-      value: Wall Light (7)
-      objectReference: {fileID: 0}
-    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
-      propertyPath: m_FalloffIntensity
-      value: 0.446
-      objectReference: {fileID: 0}
-    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
-      propertyPath: m_PointLightInnerRadius
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
-      propertyPath: m_PointLightOuterRadius
-      value: 4.6227636
-      objectReference: {fileID: 0}
-    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: -2.3243914
-      objectReference: {fileID: 0}
-    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 14.337494
-      objectReference: {fileID: 0}
-    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 0.006275246
-      objectReference: {fileID: 0}
-    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: 0.99998033
-      objectReference: {fileID: 0}
-    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 180
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
---- !u!4 &43945508 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
-  m_PrefabInstance: {fileID: 43945507}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &43945509 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
-  m_PrefabInstance: {fileID: 43945507}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 073797afb82c5a1438f328866b10b3f0, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.2D.Runtime::UnityEngine.Rendering.Universal.Light2D
 --- !u!1 &94062739
 GameObject:
   m_ObjectHideFlags: 0
@@ -287,6 +202,99 @@ Transform:
   - {fileID: 570916492}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &110412327
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 912537248}
+    m_Modifications:
+    - target: {fileID: 2386418837671156556, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_Name
+      value: Wall Light (01)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_FalloffIntensity
+      value: 0.446
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LightVolumeEnabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_PointLightInnerAngle
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_PointLightInnerRadius
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_PointLightOuterRadius
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 18.308
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -17.496
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0.00012199421
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+--- !u!114 &110412328 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+  m_PrefabInstance: {fileID: 110412327}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 073797afb82c5a1438f328866b10b3f0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.2D.Runtime::UnityEngine.Rendering.Universal.Light2D
+--- !u!4 &110412329 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+  m_PrefabInstance: {fileID: 110412327}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &136150591
 GameObject:
   m_ObjectHideFlags: 0
@@ -11379,7 +11387,7 @@ MonoBehaviour:
     rid: 8334921625260261376
   m_FalloffIntensity: 0.5
   m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_Intensity: 0.1
+  m_Intensity: 0.04
   m_LightVolumeIntensity: 1
   m_LightVolumeEnabled: 0
   m_ApplyToSortingLayers: 000000001167d80a
@@ -11503,6 +11511,192 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: ed87980c1443abf4f86f3ec66660fd41, type: 3}
+--- !u!1001 &416451724
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 912537248}
+    m_Modifications:
+    - target: {fileID: 2386418837671156556, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_Name
+      value: Wall Light (2)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_FalloffIntensity
+      value: 0.446
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LightVolumeEnabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_PointLightInnerAngle
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_PointLightInnerRadius
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_PointLightOuterRadius
+      value: 3.643848
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -14.7
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -5.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+--- !u!114 &416451725 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+  m_PrefabInstance: {fileID: 416451724}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 073797afb82c5a1438f328866b10b3f0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.2D.Runtime::UnityEngine.Rendering.Universal.Light2D
+--- !u!4 &416451726 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+  m_PrefabInstance: {fileID: 416451724}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &417687006
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 912537248}
+    m_Modifications:
+    - target: {fileID: 2386418837671156556, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_Name
+      value: Wall Light (28)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_FalloffIntensity
+      value: 0.446
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LightVolumeEnabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_PointLightInnerAngle
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_PointLightInnerRadius
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_PointLightOuterRadius
+      value: 3.93301
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 10.305926
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 12.499672
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7117738
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0.70240873
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 90
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+--- !u!114 &417687007 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+  m_PrefabInstance: {fileID: 417687006}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 073797afb82c5a1438f328866b10b3f0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.2D.Runtime::UnityEngine.Rendering.Universal.Light2D
+--- !u!4 &417687008 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+  m_PrefabInstance: {fileID: 417687006}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &429358467
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -11711,91 +11905,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1001 &477962372
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 912537248}
-    m_Modifications:
-    - target: {fileID: 2386418837671156556, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
-      propertyPath: m_Name
-      value: Wall Light (10)
-      objectReference: {fileID: 0}
-    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
-      propertyPath: m_FalloffIntensity
-      value: 0.446
-      objectReference: {fileID: 0}
-    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
-      propertyPath: m_PointLightInnerRadius
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
-      propertyPath: m_PointLightOuterRadius
-      value: 4.0360446
-      objectReference: {fileID: 0}
-    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: 27.234207
-      objectReference: {fileID: 0}
-    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 5.1706047
-      objectReference: {fileID: 0}
-    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 0.7071068
-      objectReference: {fileID: 0}
-    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: 0.7071068
-      objectReference: {fileID: 0}
-    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 90
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
---- !u!4 &477962373 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
-  m_PrefabInstance: {fileID: 477962372}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &477962374 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
-  m_PrefabInstance: {fileID: 477962372}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 073797afb82c5a1438f328866b10b3f0, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.2D.Runtime::UnityEngine.Rendering.Universal.Light2D
 --- !u!1001 &481076865
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -11857,6 +11966,103 @@ PrefabInstance:
 Transform:
   m_CorrespondingSourceObject: {fileID: 6826730084118417187, guid: 3d2acc8fc76d48447bf5be670aa93818, type: 3}
   m_PrefabInstance: {fileID: 481076865}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &495322544
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 912537248}
+    m_Modifications:
+    - target: {fileID: 2386418837671156556, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_Name
+      value: Wall Light (14)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_FalloffIntensity
+      value: 0.446
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LightVolumeEnabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_PointLightInnerAngle
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_PointLightInnerRadius
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_PointLightOuterRadius
+      value: 4.7438602
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_ApplyToSortingLayers.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -7.206
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 26.268997
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 180
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+--- !u!114 &495322545 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+  m_PrefabInstance: {fileID: 495322544}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 073797afb82c5a1438f328866b10b3f0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.2D.Runtime::UnityEngine.Rendering.Universal.Light2D
+--- !u!4 &495322546 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+  m_PrefabInstance: {fileID: 495322544}
   m_PrefabAsset: {fileID: 0}
 --- !u!1 &520428259
 GameObject:
@@ -16281,7 +16487,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemySpawner
   _objectToSpawn: {fileID: 3553713080776402026, guid: fe857012e38f73745b2c5efbe006ad67, type: 3}
---- !u!1001 &648453821
+--- !u!1001 &649183719
 PrefabInstance:
   m_ObjectHideFlags: 0
   serializedVersion: 2
@@ -16291,11 +16497,19 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 2386418837671156556, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
       propertyPath: m_Name
-      value: Wall Light (5)
+      value: Wall Light (22)
       objectReference: {fileID: 0}
     - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
       propertyPath: m_FalloffIntensity
       value: 0.446
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LightVolumeEnabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_PointLightInnerAngle
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
       propertyPath: m_PointLightInnerRadius
@@ -16303,15 +16517,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
       propertyPath: m_PointLightOuterRadius
-      value: 7.3944926
+      value: 4.913431
       objectReference: {fileID: 0}
     - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -18.708834
+      value: 20.791
       objectReference: {fileID: 0}
     - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 2.313343
+      value: 25.260101
       objectReference: {fileID: 0}
     - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
       propertyPath: m_LocalPosition.z
@@ -16319,7 +16533,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
       propertyPath: m_LocalRotation.w
-      value: 0.7098079
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
       propertyPath: m_LocalRotation.x
@@ -16331,7 +16545,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
       propertyPath: m_LocalRotation.z
-      value: -0.7043954
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -16343,22 +16557,17 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
-      value: -90
+      value: 180
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
---- !u!4 &648453822 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
-  m_PrefabInstance: {fileID: 648453821}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &648453823 stripped
+--- !u!114 &649183720 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
-  m_PrefabInstance: {fileID: 648453821}
+  m_PrefabInstance: {fileID: 649183719}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 0}
   m_Enabled: 1
@@ -16366,6 +16575,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 073797afb82c5a1438f328866b10b3f0, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Unity.RenderPipelines.Universal.2D.Runtime::UnityEngine.Rendering.Universal.Light2D
+--- !u!4 &649183721 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+  m_PrefabInstance: {fileID: 649183719}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &667568757
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -16428,91 +16642,6 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 3553713080776402026, guid: fe857012e38f73745b2c5efbe006ad67, type: 3}
   m_PrefabInstance: {fileID: 667568757}
   m_PrefabAsset: {fileID: 0}
---- !u!1001 &675265758
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 912537248}
-    m_Modifications:
-    - target: {fileID: 2386418837671156556, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
-      propertyPath: m_Name
-      value: Wall Light (3)
-      objectReference: {fileID: 0}
-    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
-      propertyPath: m_FalloffIntensity
-      value: 0.446
-      objectReference: {fileID: 0}
-    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
-      propertyPath: m_PointLightInnerRadius
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
-      propertyPath: m_PointLightOuterRadius
-      value: 4.7411785
-      objectReference: {fileID: 0}
-    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: 3.4249306
-      objectReference: {fileID: 0}
-    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 9.3761635
-      objectReference: {fileID: 0}
-    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 0.7071049
-      objectReference: {fileID: 0}
-    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: 0.7071087
-      objectReference: {fileID: 0}
-    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 90
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
---- !u!4 &675265759 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
-  m_PrefabInstance: {fileID: 675265758}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &675265760 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
-  m_PrefabInstance: {fileID: 675265758}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 073797afb82c5a1438f328866b10b3f0, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.2D.Runtime::UnityEngine.Rendering.Universal.Light2D
 --- !u!1001 &688617762
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -16761,6 +16890,99 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 5195920150029703903, guid: b82cefd8f6afd574fa1aa14ff6c6814d, type: 3}
   m_PrefabInstance: {fileID: 688617762}
   m_PrefabAsset: {fileID: 0}
+--- !u!1001 &728377648
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 912537248}
+    m_Modifications:
+    - target: {fileID: 2386418837671156556, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_Name
+      value: Wall Light (12)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_FalloffIntensity
+      value: 0.446
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LightVolumeEnabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_PointLightInnerAngle
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_PointLightInnerRadius
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_PointLightOuterRadius
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -17.214
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 14.258999
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 180
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+--- !u!114 &728377649 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+  m_PrefabInstance: {fileID: 728377648}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 073797afb82c5a1438f328866b10b3f0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.2D.Runtime::UnityEngine.Rendering.Universal.Light2D
+--- !u!4 &728377650 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+  m_PrefabInstance: {fileID: 728377648}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &752041689
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -16885,6 +17107,99 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 3553713080776402026, guid: fe857012e38f73745b2c5efbe006ad67, type: 3}
   m_PrefabInstance: {fileID: 784032122}
   m_PrefabAsset: {fileID: 0}
+--- !u!1001 &803159348
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 912537248}
+    m_Modifications:
+    - target: {fileID: 2386418837671156556, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_Name
+      value: Wall Light (3)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_FalloffIntensity
+      value: 0.446
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LightVolumeEnabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_PointLightInnerAngle
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_PointLightInnerRadius
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_PointLightOuterRadius
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 3.3000002
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.47999954
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 90
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+--- !u!114 &803159349 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+  m_PrefabInstance: {fileID: 803159348}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 073797afb82c5a1438f328866b10b3f0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.2D.Runtime::UnityEngine.Rendering.Universal.Light2D
+--- !u!4 &803159350 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+  m_PrefabInstance: {fileID: 803159348}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &812227651
 GameObject:
   m_ObjectHideFlags: 0
@@ -16930,7 +17245,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemySpawner
   _objectToSpawn: {fileID: 3553713080776402026, guid: fe857012e38f73745b2c5efbe006ad67, type: 3}
---- !u!1001 &819806895
+--- !u!1001 &812855772
 PrefabInstance:
   m_ObjectHideFlags: 0
   serializedVersion: 2
@@ -16940,11 +17255,19 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 2386418837671156556, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
       propertyPath: m_Name
-      value: Wall Light (2)
+      value: Wall Light (08)
       objectReference: {fileID: 0}
     - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
       propertyPath: m_FalloffIntensity
       value: 0.446
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LightVolumeEnabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_PointLightInnerAngle
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
       propertyPath: m_PointLightInnerRadius
@@ -16952,15 +17275,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
       propertyPath: m_PointLightOuterRadius
-      value: 6.126838
+      value: 4
       objectReference: {fileID: 0}
     - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 3.4249306
+      value: -5.211
       objectReference: {fileID: 0}
     - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 1.0116901
+      value: 14.258999
       objectReference: {fileID: 0}
     - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
       propertyPath: m_LocalPosition.z
@@ -16968,7 +17291,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
       propertyPath: m_LocalRotation.w
-      value: 0.7038917
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
       propertyPath: m_LocalRotation.x
@@ -16980,7 +17303,100 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
       propertyPath: m_LocalRotation.z
-      value: 0.7103073
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 180
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+--- !u!114 &812855773 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+  m_PrefabInstance: {fileID: 812855772}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 073797afb82c5a1438f328866b10b3f0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.2D.Runtime::UnityEngine.Rendering.Universal.Light2D
+--- !u!4 &812855774 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+  m_PrefabInstance: {fileID: 812855772}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &882486169
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 912537248}
+    m_Modifications:
+    - target: {fileID: 2386418837671156556, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_Name
+      value: Wall Light (4)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_FalloffIntensity
+      value: 0.446
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LightVolumeEnabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_PointLightInnerAngle
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_PointLightInnerRadius
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_PointLightOuterRadius
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 3.3000002
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 8.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0.7071068
       objectReference: {fileID: 0}
     - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -16999,15 +17415,10 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
---- !u!4 &819806896 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
-  m_PrefabInstance: {fileID: 819806895}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &819806897 stripped
+--- !u!114 &882486170 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
-  m_PrefabInstance: {fileID: 819806895}
+  m_PrefabInstance: {fileID: 882486169}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 0}
   m_Enabled: 1
@@ -17015,176 +17426,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 073797afb82c5a1438f328866b10b3f0, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Unity.RenderPipelines.Universal.2D.Runtime::UnityEngine.Rendering.Universal.Light2D
---- !u!1001 &839881495
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 912537248}
-    m_Modifications:
-    - target: {fileID: 2386418837671156556, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
-      propertyPath: m_Name
-      value: Wall Light (1)
-      objectReference: {fileID: 0}
-    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
-      propertyPath: m_FalloffIntensity
-      value: 0.446
-      objectReference: {fileID: 0}
-    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
-      propertyPath: m_PointLightInnerRadius
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
-      propertyPath: m_PointLightOuterRadius
-      value: 3.643848
-      objectReference: {fileID: 0}
-    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: -14.89507
-      objectReference: {fileID: 0}
-    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: -5.49854
-      objectReference: {fileID: 0}
-    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 0.9999714
-      objectReference: {fileID: 0}
-    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: -0.0075664287
-      objectReference: {fileID: 0}
-    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
---- !u!4 &839881496 stripped
+--- !u!4 &882486171 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
-  m_PrefabInstance: {fileID: 839881495}
+  m_PrefabInstance: {fileID: 882486169}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &839881497 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
-  m_PrefabInstance: {fileID: 839881495}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 073797afb82c5a1438f328866b10b3f0, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.2D.Runtime::UnityEngine.Rendering.Universal.Light2D
---- !u!1001 &841050899
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 912537248}
-    m_Modifications:
-    - target: {fileID: 2386418837671156556, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
-      propertyPath: m_Name
-      value: Wall Light (11)
-      objectReference: {fileID: 0}
-    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
-      propertyPath: m_FalloffIntensity
-      value: 0.446
-      objectReference: {fileID: 0}
-    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
-      propertyPath: m_PointLightInnerRadius
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
-      propertyPath: m_PointLightOuterRadius
-      value: 3.93301
-      objectReference: {fileID: 0}
-    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: 10.305926
-      objectReference: {fileID: 0}
-    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 12.499672
-      objectReference: {fileID: 0}
-    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 0.7117738
-      objectReference: {fileID: 0}
-    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: 0.70240873
-      objectReference: {fileID: 0}
-    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 90
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
---- !u!4 &841050900 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
-  m_PrefabInstance: {fileID: 841050899}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &841050901 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
-  m_PrefabInstance: {fileID: 841050899}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 073797afb82c5a1438f328866b10b3f0, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.2D.Runtime::UnityEngine.Rendering.Universal.Light2D
 --- !u!1 &912537246
 GameObject:
   m_ObjectHideFlags: 0
@@ -17215,20 +17461,36 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::FlashLightColor
   Lights:
-  - {fileID: 2054401280}
-  - {fileID: 1278129643}
-  - {fileID: 839881497}
-  - {fileID: 819806897}
-  - {fileID: 675265760}
-  - {fileID: 1831738004}
-  - {fileID: 648453823}
-  - {fileID: 1997731830}
-  - {fileID: 43945509}
-  - {fileID: 996021162}
-  - {fileID: 1932810811}
-  - {fileID: 477962374}
-  - {fileID: 841050901}
-  - {fileID: 1631556882}
+  - {fileID: 1947404393}
+  - {fileID: 1292184665}
+  - {fileID: 2112747884}
+  - {fileID: 495322545}
+  - {fileID: 1631257219}
+  - {fileID: 2001265165}
+  - {fileID: 946543632}
+  - {fileID: 1104650960}
+  - {fileID: 1169849341}
+  - {fileID: 1233182092}
+  - {fileID: 882486170}
+  - {fileID: 1109968941}
+  - {fileID: 1811736927}
+  - {fileID: 1485089798}
+  - {fileID: 2015481053}
+  - {fileID: 812855773}
+  - {fileID: 417687007}
+  - {fileID: 110412328}
+  - {fileID: 1616185856}
+  - {fileID: 649183720}
+  - {fileID: 1550336244}
+  - {fileID: 1973575843}
+  - {fileID: 2035809969}
+  - {fileID: 728377649}
+  - {fileID: 2106232105}
+  - {fileID: 1941960897}
+  - {fileID: 2131078465}
+  - {fileID: 803159349}
+  - {fileID: 1677572320}
+  - {fileID: 416451725}
   canFlash: 0
   FlashTime: 0
   offColor: {r: 1, g: 0, b: 0, a: 1}
@@ -17246,23 +17508,39 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
-  - {fileID: 2054401279}
-  - {fileID: 1278129642}
-  - {fileID: 839881496}
-  - {fileID: 819806896}
-  - {fileID: 675265759}
-  - {fileID: 1831738003}
-  - {fileID: 648453822}
-  - {fileID: 1997731829}
-  - {fileID: 43945508}
-  - {fileID: 996021161}
-  - {fileID: 1932810810}
-  - {fileID: 477962373}
-  - {fileID: 841050900}
-  - {fileID: 1631556881}
+  - {fileID: 1947404394}
+  - {fileID: 1292184666}
+  - {fileID: 2112747885}
+  - {fileID: 495322546}
+  - {fileID: 1631257220}
+  - {fileID: 2001265166}
+  - {fileID: 946543633}
+  - {fileID: 1104650961}
+  - {fileID: 1169849342}
+  - {fileID: 1233182093}
+  - {fileID: 882486171}
+  - {fileID: 1109968942}
+  - {fileID: 1811736928}
+  - {fileID: 1485089799}
+  - {fileID: 2015481054}
+  - {fileID: 812855774}
+  - {fileID: 417687008}
+  - {fileID: 110412329}
+  - {fileID: 1616185857}
+  - {fileID: 649183721}
+  - {fileID: 1550336245}
+  - {fileID: 1973575844}
+  - {fileID: 2035809970}
+  - {fileID: 728377650}
+  - {fileID: 2106232106}
+  - {fileID: 1941960898}
+  - {fileID: 2131078466}
+  - {fileID: 803159350}
+  - {fileID: 1677572321}
+  - {fileID: 416451726}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1001 &996021160
+--- !u!1001 &946543631
 PrefabInstance:
   m_ObjectHideFlags: 0
   serializedVersion: 2
@@ -17272,11 +17550,19 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 2386418837671156556, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
       propertyPath: m_Name
-      value: Wall Light (8)
+      value: Wall Light (10)
       objectReference: {fileID: 0}
     - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
       propertyPath: m_FalloffIntensity
       value: 0.446
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LightVolumeEnabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_PointLightInnerAngle
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
       propertyPath: m_PointLightInnerRadius
@@ -17284,15 +17570,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
       propertyPath: m_PointLightOuterRadius
-      value: 4.7438602
+      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0.20560932
+      value: -5.211
       objectReference: {fileID: 0}
     - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 23.346764
+      value: -12.737
       objectReference: {fileID: 0}
     - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
       propertyPath: m_LocalPosition.z
@@ -17300,7 +17586,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
       propertyPath: m_LocalRotation.w
-      value: 0.011780181
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
       propertyPath: m_LocalRotation.x
@@ -17312,7 +17598,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
       propertyPath: m_LocalRotation.z
-      value: -0.9999306
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -17331,15 +17617,10 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
---- !u!4 &996021161 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
-  m_PrefabInstance: {fileID: 996021160}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &996021162 stripped
+--- !u!114 &946543632 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
-  m_PrefabInstance: {fileID: 996021160}
+  m_PrefabInstance: {fileID: 946543631}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 0}
   m_Enabled: 1
@@ -17347,6 +17628,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 073797afb82c5a1438f328866b10b3f0, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Unity.RenderPipelines.Universal.2D.Runtime::UnityEngine.Rendering.Universal.Light2D
+--- !u!4 &946543633 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+  m_PrefabInstance: {fileID: 946543631}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1074268759
 GameObject:
   m_ObjectHideFlags: 0
@@ -17487,6 +17773,196 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 3553713080776402026, guid: fe857012e38f73745b2c5efbe006ad67, type: 3}
   m_PrefabInstance: {fileID: 1090727225}
   m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1104650959
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 912537248}
+    m_Modifications:
+    - target: {fileID: 2386418837671156556, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_Name
+      value: Wall Light (16)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_FalloffIntensity
+      value: 0.446
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LightVolumeEnabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_PointLightInnerAngle
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_PointLightInnerRadius
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_PointLightOuterRadius
+      value: 4.7438602
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_ApplyToSortingLayers.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -13.7
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 20.989998
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: -0.7071065
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0.7071071
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 270
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+--- !u!114 &1104650960 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+  m_PrefabInstance: {fileID: 1104650959}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 073797afb82c5a1438f328866b10b3f0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.2D.Runtime::UnityEngine.Rendering.Universal.Light2D
+--- !u!4 &1104650961 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+  m_PrefabInstance: {fileID: 1104650959}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1109968940
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 912537248}
+    m_Modifications:
+    - target: {fileID: 2386418837671156556, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_Name
+      value: Wall Light (19)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_FalloffIntensity
+      value: 0.446
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LightVolumeEnabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_PointLightInnerAngle
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_PointLightInnerRadius
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_PointLightOuterRadius
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 7.793
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 23.265
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 180
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+--- !u!114 &1109968941 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+  m_PrefabInstance: {fileID: 1109968940}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 073797afb82c5a1438f328866b10b3f0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.2D.Runtime::UnityEngine.Rendering.Universal.Light2D
+--- !u!4 &1109968942 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+  m_PrefabInstance: {fileID: 1109968940}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1125727019
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -17549,6 +18025,99 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 3553713080776402026, guid: fe857012e38f73745b2c5efbe006ad67, type: 3}
   m_PrefabInstance: {fileID: 1125727019}
   m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1169849340
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 912537248}
+    m_Modifications:
+    - target: {fileID: 2386418837671156556, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_Name
+      value: Wall Light (26)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_FalloffIntensity
+      value: 0.446
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LightVolumeEnabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_PointLightInnerAngle
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_PointLightInnerRadius
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_PointLightOuterRadius
+      value: 4.913431
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 21.3
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.4619999
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: -1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0.00000056624407
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 360
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+--- !u!114 &1169849341 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+  m_PrefabInstance: {fileID: 1169849340}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 073797afb82c5a1438f328866b10b3f0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.2D.Runtime::UnityEngine.Rendering.Universal.Light2D
+--- !u!4 &1169849342 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+  m_PrefabInstance: {fileID: 1169849340}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1189771746
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -17606,7 +18175,7 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 3d2acc8fc76d48447bf5be670aa93818, type: 3}
---- !u!1001 &1278129641
+--- !u!1001 &1233182091
 PrefabInstance:
   m_ObjectHideFlags: 0
   serializedVersion: 2
@@ -17616,11 +18185,19 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 2386418837671156556, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
       propertyPath: m_Name
-      value: Wall Light (13)
+      value: Wall Light (21)
       objectReference: {fileID: 0}
     - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
       propertyPath: m_FalloffIntensity
       value: 0.446
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LightVolumeEnabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_PointLightInnerAngle
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
       propertyPath: m_PointLightInnerRadius
@@ -17628,15 +18205,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
       propertyPath: m_PointLightOuterRadius
-      value: 3.2105148
+      value: 4.913431
       objectReference: {fileID: 0}
     - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 18.354946
+      value: 15.788399
       objectReference: {fileID: 0}
     - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -17.495815
+      value: 25.260101
       objectReference: {fileID: 0}
     - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
       propertyPath: m_LocalPosition.z
@@ -17644,7 +18221,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
       propertyPath: m_LocalRotation.w
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
       propertyPath: m_LocalRotation.x
@@ -17656,7 +18233,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
       propertyPath: m_LocalRotation.z
-      value: -0.00012199421
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -17668,22 +18245,17 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
+      value: 180
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
---- !u!4 &1278129642 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
-  m_PrefabInstance: {fileID: 1278129641}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &1278129643 stripped
+--- !u!114 &1233182092 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
-  m_PrefabInstance: {fileID: 1278129641}
+  m_PrefabInstance: {fileID: 1233182091}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 0}
   m_Enabled: 1
@@ -17691,6 +18263,104 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 073797afb82c5a1438f328866b10b3f0, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Unity.RenderPipelines.Universal.2D.Runtime::UnityEngine.Rendering.Universal.Light2D
+--- !u!4 &1233182093 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+  m_PrefabInstance: {fileID: 1233182091}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1292184664
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 912537248}
+    m_Modifications:
+    - target: {fileID: 2386418837671156556, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_Name
+      value: Wall Light (09)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_FalloffIntensity
+      value: 0.446
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LightVolumeEnabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_PointLightInnerAngle
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_PointLightInnerRadius
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_PointLightOuterRadius
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -12.209
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -12.737
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 180
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+--- !u!114 &1292184665 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+  m_PrefabInstance: {fileID: 1292184664}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 073797afb82c5a1438f328866b10b3f0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.2D.Runtime::UnityEngine.Rendering.Universal.Light2D
+--- !u!4 &1292184666 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+  m_PrefabInstance: {fileID: 1292184664}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1335996216
 GameObject:
   m_ObjectHideFlags: 0
@@ -33624,6 +34294,99 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 4845345118152473175, guid: 1eb10ca4fa7729d43b546666933396f4, type: 3}
   m_PrefabInstance: {fileID: 1449695632}
   m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1485089797
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 912537248}
+    m_Modifications:
+    - target: {fileID: 2386418837671156556, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_Name
+      value: Wall Light
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_FalloffIntensity
+      value: 0.446
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LightVolumeEnabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_PointLightInnerAngle
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_PointLightInnerRadius
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_PointLightOuterRadius
+      value: 4.221205
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -1.71
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -5.49
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+--- !u!114 &1485089798 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+  m_PrefabInstance: {fileID: 1485089797}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 073797afb82c5a1438f328866b10b3f0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.2D.Runtime::UnityEngine.Rendering.Universal.Light2D
+--- !u!4 &1485089799 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+  m_PrefabInstance: {fileID: 1485089797}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1489696611
 GameObject:
   m_ObjectHideFlags: 0
@@ -33763,6 +34526,99 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ActivateLight
   lights: {fileID: 912537247}
   key: {fileID: 0}
+--- !u!1001 &1550336243
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 912537248}
+    m_Modifications:
+    - target: {fileID: 2386418837671156556, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_Name
+      value: Wall Light (25)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_FalloffIntensity
+      value: 0.446
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LightVolumeEnabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_PointLightInnerAngle
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_PointLightInnerRadius
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_PointLightOuterRadius
+      value: 4.913431
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 11.790001
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 7.264
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 180
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+--- !u!114 &1550336244 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+  m_PrefabInstance: {fileID: 1550336243}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 073797afb82c5a1438f328866b10b3f0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.2D.Runtime::UnityEngine.Rendering.Universal.Light2D
+--- !u!4 &1550336245 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+  m_PrefabInstance: {fileID: 1550336243}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1579665645
 GameObject:
   m_ObjectHideFlags: 0
@@ -33796,6 +34652,99 @@ Transform:
   - {fileID: 1335996217}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &1616185855
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 912537248}
+    m_Modifications:
+    - target: {fileID: 2386418837671156556, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_Name
+      value: Wall Light (18)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_FalloffIntensity
+      value: 0.446
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LightVolumeEnabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_PointLightInnerAngle
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_PointLightInnerRadius
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_PointLightOuterRadius
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 5.79
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 23.265
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 180
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+--- !u!114 &1616185856 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+  m_PrefabInstance: {fileID: 1616185855}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 073797afb82c5a1438f328866b10b3f0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.2D.Runtime::UnityEngine.Rendering.Universal.Light2D
+--- !u!4 &1616185857 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+  m_PrefabInstance: {fileID: 1616185855}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1619581863
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -33864,7 +34813,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 154b5a926083726478a923d3efd8824e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DoorScript
---- !u!1001 &1631556880
+--- !u!1001 &1631257218
 PrefabInstance:
   m_ObjectHideFlags: 0
   serializedVersion: 2
@@ -33874,11 +34823,19 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 2386418837671156556, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
       propertyPath: m_Name
-      value: Wall Light (12)
+      value: Wall Light (27)
       objectReference: {fileID: 0}
     - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
       propertyPath: m_FalloffIntensity
       value: 0.446
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LightVolumeEnabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_PointLightInnerAngle
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
       propertyPath: m_PointLightInnerRadius
@@ -33886,15 +34843,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
       propertyPath: m_PointLightOuterRadius
-      value: 4.163872
+      value: 4.0360446
       objectReference: {fileID: 0}
     - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 22.302307
+      value: 27.234207
       objectReference: {fileID: 0}
     - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 20.832726
+      value: 5.1706047
       objectReference: {fileID: 0}
     - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
       propertyPath: m_LocalPosition.z
@@ -33902,7 +34859,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
       propertyPath: m_LocalRotation.w
-      value: 0.7070337
+      value: 0.7071068
       objectReference: {fileID: 0}
     - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
       propertyPath: m_LocalRotation.x
@@ -33914,7 +34871,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
       propertyPath: m_LocalRotation.z
-      value: 0.70717984
+      value: 0.7071068
       objectReference: {fileID: 0}
     - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -33933,15 +34890,10 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
---- !u!4 &1631556881 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
-  m_PrefabInstance: {fileID: 1631556880}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &1631556882 stripped
+--- !u!114 &1631257219 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
-  m_PrefabInstance: {fileID: 1631556880}
+  m_PrefabInstance: {fileID: 1631257218}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 0}
   m_Enabled: 1
@@ -33949,6 +34901,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 073797afb82c5a1438f328866b10b3f0, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Unity.RenderPipelines.Universal.2D.Runtime::UnityEngine.Rendering.Universal.Light2D
+--- !u!4 &1631257220 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+  m_PrefabInstance: {fileID: 1631257218}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1645375821
 GameObject:
   m_ObjectHideFlags: 0
@@ -34095,6 +35052,99 @@ PrefabInstance:
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 4063306517913174944, guid: 5b6ad080bb08be24a991b4c0ca90a45b, type: 3}
   m_PrefabInstance: {fileID: 1671571228}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1677572319
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 912537248}
+    m_Modifications:
+    - target: {fileID: 2386418837671156556, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_Name
+      value: Wall Light (5)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_FalloffIntensity
+      value: 0.446
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LightVolumeEnabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_PointLightInnerAngle
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_PointLightInnerRadius
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_PointLightOuterRadius
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -18.71
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -0.48999977
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: -90
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+--- !u!114 &1677572320 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+  m_PrefabInstance: {fileID: 1677572319}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 073797afb82c5a1438f328866b10b3f0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.2D.Runtime::UnityEngine.Rendering.Universal.Light2D
+--- !u!4 &1677572321 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+  m_PrefabInstance: {fileID: 1677572319}
   m_PrefabAsset: {fileID: 0}
 --- !u!114 &1729138452 stripped
 MonoBehaviour:
@@ -34314,7 +35364,7 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1342374898}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1001 &1831738002
+--- !u!1001 &1811736926
 PrefabInstance:
   m_ObjectHideFlags: 0
   serializedVersion: 2
@@ -34324,11 +35374,19 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 2386418837671156556, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
       propertyPath: m_Name
-      value: Wall Light (4)
+      value: Wall Light (29)
       objectReference: {fileID: 0}
     - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
       propertyPath: m_FalloffIntensity
       value: 0.446
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LightVolumeEnabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_PointLightInnerAngle
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
       propertyPath: m_PointLightInnerRadius
@@ -34336,15 +35394,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
       propertyPath: m_PointLightOuterRadius
-      value: 4.7406616
+      value: 4.163872
       objectReference: {fileID: 0}
     - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -18.708834
+      value: 22.3
       objectReference: {fileID: 0}
     - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 9.3761635
+      value: 19.5
       objectReference: {fileID: 0}
     - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
       propertyPath: m_LocalPosition.z
@@ -34352,7 +35410,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
       propertyPath: m_LocalRotation.w
-      value: 0.71119833
+      value: 0.7070337
       objectReference: {fileID: 0}
     - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
       propertyPath: m_LocalRotation.x
@@ -34364,7 +35422,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
       propertyPath: m_LocalRotation.z
-      value: -0.7029914
+      value: 0.70717984
       objectReference: {fileID: 0}
     - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -34376,22 +35434,17 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
-      value: -90
+      value: 90
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
---- !u!4 &1831738003 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
-  m_PrefabInstance: {fileID: 1831738002}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &1831738004 stripped
+--- !u!114 &1811736927 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
-  m_PrefabInstance: {fileID: 1831738002}
+  m_PrefabInstance: {fileID: 1811736926}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 0}
   m_Enabled: 1
@@ -34399,6 +35452,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 073797afb82c5a1438f328866b10b3f0, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Unity.RenderPipelines.Universal.2D.Runtime::UnityEngine.Rendering.Universal.Light2D
+--- !u!4 &1811736928 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+  m_PrefabInstance: {fileID: 1811736926}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1877579021
 GameObject:
   m_ObjectHideFlags: 0
@@ -34592,7 +35650,7 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1001 &1932810809
+--- !u!1001 &1941960896
 PrefabInstance:
   m_ObjectHideFlags: 0
   serializedVersion: 2
@@ -34602,11 +35660,19 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 2386418837671156556, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
       propertyPath: m_Name
-      value: Wall Light (9)
+      value: Wall Light (17)
       objectReference: {fileID: 0}
     - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
       propertyPath: m_FalloffIntensity
       value: 0.446
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LightVolumeEnabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_PointLightInnerAngle
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
       propertyPath: m_PointLightInnerRadius
@@ -34614,15 +35680,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
       propertyPath: m_PointLightOuterRadius
-      value: 4.913431
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 9.770247
+      value: 3.7889996
       objectReference: {fileID: 0}
     - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 23.346764
+      value: 23.265
       objectReference: {fileID: 0}
     - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
       propertyPath: m_LocalPosition.z
@@ -34661,15 +35727,10 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
---- !u!4 &1932810810 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
-  m_PrefabInstance: {fileID: 1932810809}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &1932810811 stripped
+--- !u!114 &1941960897 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
-  m_PrefabInstance: {fileID: 1932810809}
+  m_PrefabInstance: {fileID: 1941960896}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 0}
   m_Enabled: 1
@@ -34677,6 +35738,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 073797afb82c5a1438f328866b10b3f0, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Unity.RenderPipelines.Universal.2D.Runtime::UnityEngine.Rendering.Universal.Light2D
+--- !u!4 &1941960898 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+  m_PrefabInstance: {fileID: 1941960896}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1944194036
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -34739,6 +35805,99 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 3553713080776402026, guid: fe857012e38f73745b2c5efbe006ad67, type: 3}
   m_PrefabInstance: {fileID: 1944194036}
   m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1947404392
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 912537248}
+    m_Modifications:
+    - target: {fileID: 2386418837671156556, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_Name
+      value: Wall Light (24)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_FalloffIntensity
+      value: 0.446
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LightVolumeEnabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_PointLightInnerAngle
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_PointLightInnerRadius
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_PointLightOuterRadius
+      value: 4.913431
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 15.790001
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 9.265999
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 180
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+--- !u!114 &1947404393 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+  m_PrefabInstance: {fileID: 1947404392}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 073797afb82c5a1438f328866b10b3f0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.2D.Runtime::UnityEngine.Rendering.Universal.Light2D
+--- !u!4 &1947404394 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+  m_PrefabInstance: {fileID: 1947404392}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1962067801
 GameObject:
   m_ObjectHideFlags: 0
@@ -34784,6 +35943,103 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemySpawner
   _objectToSpawn: {fileID: 7552073946923021840, guid: ed87980c1443abf4f86f3ec66660fd41, type: 3}
+--- !u!1001 &1973575842
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 912537248}
+    m_Modifications:
+    - target: {fileID: 2386418837671156556, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_Name
+      value: Wall Light (13)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_FalloffIntensity
+      value: 0.446
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LightVolumeEnabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_PointLightInnerAngle
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_PointLightInnerRadius
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_PointLightOuterRadius
+      value: 4.7438602
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_ApplyToSortingLayers.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -2.213
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 23.265
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 180
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+--- !u!114 &1973575843 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+  m_PrefabInstance: {fileID: 1973575842}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 073797afb82c5a1438f328866b10b3f0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.2D.Runtime::UnityEngine.Rendering.Universal.Light2D
+--- !u!4 &1973575844 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+  m_PrefabInstance: {fileID: 1973575842}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1979927901
 GameObject:
   m_ObjectHideFlags: 0
@@ -34891,7 +36147,7 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 3553713080776402026, guid: fe857012e38f73745b2c5efbe006ad67, type: 3}
   m_PrefabInstance: {fileID: 1980362855}
   m_PrefabAsset: {fileID: 0}
---- !u!1001 &1997731828
+--- !u!1001 &2001265164
 PrefabInstance:
   m_ObjectHideFlags: 0
   serializedVersion: 2
@@ -34901,11 +36157,19 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 2386418837671156556, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
       propertyPath: m_Name
-      value: Wall Light (6)
+      value: Wall Light (23)
       objectReference: {fileID: 0}
     - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
       propertyPath: m_FalloffIntensity
       value: 0.446
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LightVolumeEnabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_PointLightInnerAngle
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
       propertyPath: m_PointLightInnerRadius
@@ -34913,15 +36177,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
       propertyPath: m_PointLightOuterRadius
-      value: 4.9141364
+      value: 4.913431
       objectReference: {fileID: 0}
     - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -13.266576
+      value: 25.791
       objectReference: {fileID: 0}
     - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 14.337494
+      value: 9.265999
       objectReference: {fileID: 0}
     - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
       propertyPath: m_LocalPosition.z
@@ -34929,7 +36193,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
       propertyPath: m_LocalRotation.w
-      value: 0.011307102
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
       propertyPath: m_LocalRotation.x
@@ -34941,7 +36205,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
       propertyPath: m_LocalRotation.z
-      value: -0.9999361
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -34960,15 +36224,10 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
---- !u!4 &1997731829 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
-  m_PrefabInstance: {fileID: 1997731828}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &1997731830 stripped
+--- !u!114 &2001265165 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
-  m_PrefabInstance: {fileID: 1997731828}
+  m_PrefabInstance: {fileID: 2001265164}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 0}
   m_Enabled: 1
@@ -34976,6 +36235,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 073797afb82c5a1438f328866b10b3f0, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Unity.RenderPipelines.Universal.2D.Runtime::UnityEngine.Rendering.Universal.Light2D
+--- !u!4 &2001265166 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+  m_PrefabInstance: {fileID: 2001265164}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &2001417454
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -35078,6 +36342,103 @@ RectTransform:
   m_CorrespondingSourceObject: {fileID: 9199605918373804494, guid: 61008eadb22d619429815cb7d9b39849, type: 3}
   m_PrefabInstance: {fileID: 2001417454}
   m_PrefabAsset: {fileID: 0}
+--- !u!1001 &2015481052
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 912537248}
+    m_Modifications:
+    - target: {fileID: 2386418837671156556, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_Name
+      value: Wall Light (15)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_FalloffIntensity
+      value: 0.446
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LightVolumeEnabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_PointLightInnerAngle
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_PointLightInnerRadius
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_PointLightOuterRadius
+      value: 4.7438602
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_ApplyToSortingLayers.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -10.213
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 26.265
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 180
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+--- !u!114 &2015481053 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+  m_PrefabInstance: {fileID: 2015481052}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 073797afb82c5a1438f328866b10b3f0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.2D.Runtime::UnityEngine.Rendering.Universal.Light2D
+--- !u!4 &2015481054 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+  m_PrefabInstance: {fileID: 2015481052}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &2024078873
 GameObject:
   m_ObjectHideFlags: 0
@@ -35117,7 +36478,7 @@ Transform:
   - {fileID: 752041690}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1001 &2054401278
+--- !u!1001 &2035809968
 PrefabInstance:
   m_ObjectHideFlags: 0
   serializedVersion: 2
@@ -35127,11 +36488,19 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 2386418837671156556, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
       propertyPath: m_Name
-      value: Wall Light
+      value: Wall Light (11)
       objectReference: {fileID: 0}
     - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
       propertyPath: m_FalloffIntensity
       value: 0.446
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LightVolumeEnabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_PointLightInnerAngle
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
       propertyPath: m_PointLightInnerRadius
@@ -35139,15 +36508,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
       propertyPath: m_PointLightOuterRadius
-      value: 4.221205
+      value: 4
       objectReference: {fileID: 0}
     - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -1.1882534
+      value: -12.206
       objectReference: {fileID: 0}
     - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -5.49854
+      value: 14.258999
       objectReference: {fileID: 0}
     - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
       propertyPath: m_LocalPosition.z
@@ -35155,7 +36524,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
       propertyPath: m_LocalRotation.w
-      value: 0.99998003
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
       propertyPath: m_LocalRotation.x
@@ -35167,7 +36536,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
       propertyPath: m_LocalRotation.z
-      value: -0.0063255983
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -35179,22 +36548,17 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
+      value: 180
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
---- !u!4 &2054401279 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
-  m_PrefabInstance: {fileID: 2054401278}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &2054401280 stripped
+--- !u!114 &2035809969 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
-  m_PrefabInstance: {fileID: 2054401278}
+  m_PrefabInstance: {fileID: 2035809968}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 0}
   m_Enabled: 1
@@ -35202,10 +36566,294 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 073797afb82c5a1438f328866b10b3f0, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Unity.RenderPipelines.Universal.2D.Runtime::UnityEngine.Rendering.Universal.Light2D
+--- !u!4 &2035809970 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+  m_PrefabInstance: {fileID: 2035809968}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &2079318975 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 4991544836651125999, guid: b82cefd8f6afd574fa1aa14ff6c6814d, type: 3}
   m_PrefabInstance: {fileID: 688617762}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &2106232104
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 912537248}
+    m_Modifications:
+    - target: {fileID: 2386418837671156556, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_Name
+      value: Wall Light (07)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_FalloffIntensity
+      value: 0.446
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LightVolumeEnabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_PointLightInnerAngle
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_PointLightInnerRadius
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_PointLightOuterRadius
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 1.7909999
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 14.257
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 180
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+--- !u!114 &2106232105 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+  m_PrefabInstance: {fileID: 2106232104}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 073797afb82c5a1438f328866b10b3f0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.2D.Runtime::UnityEngine.Rendering.Universal.Light2D
+--- !u!4 &2106232106 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+  m_PrefabInstance: {fileID: 2106232104}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &2112747883
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 912537248}
+    m_Modifications:
+    - target: {fileID: 2386418837671156556, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_Name
+      value: Wall Light (6)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_FalloffIntensity
+      value: 0.446
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LightVolumeEnabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_PointLightInnerAngle
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_PointLightInnerRadius
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_PointLightOuterRadius
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -18.71
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 7.5300007
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: -90
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+--- !u!114 &2112747884 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+  m_PrefabInstance: {fileID: 2112747883}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 073797afb82c5a1438f328866b10b3f0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.2D.Runtime::UnityEngine.Rendering.Universal.Light2D
+--- !u!4 &2112747885 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+  m_PrefabInstance: {fileID: 2112747883}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &2131078464
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 912537248}
+    m_Modifications:
+    - target: {fileID: 2386418837671156556, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_Name
+      value: Wall Light (20)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_FalloffIntensity
+      value: 0.446
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LightVolumeEnabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_PointLightInnerAngle
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_PointLightInnerRadius
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_PointLightOuterRadius
+      value: 4.913431
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 12.791
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 23.265
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 180
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+--- !u!114 &2131078465 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 4939575713501183190, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+  m_PrefabInstance: {fileID: 2131078464}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 073797afb82c5a1438f328866b10b3f0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.2D.Runtime::UnityEngine.Rendering.Universal.Light2D
+--- !u!4 &2131078466 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 8153852432395006034, guid: 8624f30fa4b99d2468b0e2e625827813, type: 3}
+  m_PrefabInstance: {fileID: 2131078464}
   m_PrefabAsset: {fileID: 0}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
