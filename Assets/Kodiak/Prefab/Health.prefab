@@ -179,7 +179,7 @@ SpriteRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 21300000, guid: 2b948b0c6602b58448b493fcca2505be, type: 3}
-  m_Color: {r: 0.11015415, g: 0.6886792, b: 0.016242431, a: 1}
+  m_Color: {r: 0.87843144, g: 0.16470589, b: 0, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
@@ -209,7 +209,7 @@ MonoBehaviour:
   m_SelectionSources:
     rid: 8334921670433701890
   m_FalloffIntensity: 0.5
-  m_Color: {r: 0.07450981, g: 0.8352942, b: 0.03137255, a: 1}
+  m_Color: {r: 0.87843144, g: 0.16470589, b: 0, a: 1}
   m_Intensity: 2
   m_LightVolumeIntensity: 1
   m_LightVolumeEnabled: 0
