@@ -564,8 +564,8 @@ MonoBehaviour:
   speedMulti: 1
   _slowedEffect: 0.7
   slowed: 0
-  _playerStats: {fileID: 0}
-  _defaultStats: {fileID: 0}
+  _playerStats: {fileID: 11400000, guid: 0173112d7a37acc48b1e640e0667f35d, type: 2}
+  _defaultStats: {fileID: 11400000, guid: 285a0ad7058d7644fb6a54cb5d928e56, type: 2}
   _anim: {fileID: 0}
 --- !u!114 &869282125629029578
 MonoBehaviour:
