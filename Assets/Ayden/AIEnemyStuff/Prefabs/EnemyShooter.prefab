@@ -378,7 +378,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlayerTargetTurnProvider
   _orbiters:
   - {fileID: 3571892007371130323}
-  _range: 10
+  _range: 12
   _player: {fileID: 0}
 --- !u!1 &6814191326811195755
 GameObject:
