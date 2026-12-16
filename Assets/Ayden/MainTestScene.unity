@@ -2717,6 +2717,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Menus
       objectReference: {fileID: 0}
+    - target: {fileID: 4330378635072797660, guid: b82cefd8f6afd574fa1aa14ff6c6814d, type: 3}
+      propertyPath: m_Name
+      value: StatsBackDrop
+      objectReference: {fileID: 0}
     - target: {fileID: 8488699660139541193, guid: b82cefd8f6afd574fa1aa14ff6c6814d, type: 3}
       propertyPath: m_Pivot.x
       value: 0.5
@@ -4123,9 +4127,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ValueBar
   barDisplay: {fileID: 2135252513}
-  currentValue: 5
-  maxValue: 10
-  minValue: 0
+  _currentValue: 0
+  _maxValue: 0
+  _minValue: 0
 --- !u!114 &2135252513
 MonoBehaviour:
   m_ObjectHideFlags: 0
