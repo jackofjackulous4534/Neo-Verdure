@@ -5,6 +5,7 @@ public class SaveAndLoad : MonoBehaviour
     [SerializeField] HealthTracker healthT;
     [SerializeField] MeleeAttack meleeA;
     [SerializeField] PlayerMovement playerM;
+    [SerializeField] UpgradeSaver upgradeS;
 
     void Awake()
     {
