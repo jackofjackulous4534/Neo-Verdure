@@ -7,7 +7,10 @@ public class ValueBar : MonoBehaviour, IDisplaysValue
     [SerializeField] Image barDisplay;
     [SerializeField] float _currentValue, _maxValue, _minValue;
     public float CurrentValue { get => _currentValue; }
-    public event Action<float, float> ValueBarChanged;
+    public float MaxValue { get => _maxValue; }
+    public float MinValue { get => _minValue; }
+    public event Action<float> ValueBarChanged;
+    public event Action<float, float, float> ValueBarSetUp;
 
     public void Setup(float newCurrent, float newMax, float newMin = 0)
     {
@@ -15,6 +18,7 @@ public class ValueBar : MonoBehaviour, IDisplaysValue
         _maxValue = newMax;
         _minValue = newMin;
         SetValue(_currentValue);
+        ValueBarSetUp?.Invoke(_currentValue, _maxValue, _minValue);
     }
 
     public void SetValue(float newValue)
@@ -26,9 +30,10 @@ public class ValueBar : MonoBehaviour, IDisplaysValue
             Debug.LogError("VALUE BAR INCORRECTLY SET UP");
             return;
         }
-        barDisplay.fillAmount = Mathf.Clamp((_currentValue - _minValue) / (_maxValue - _minValue), 0f, 1f);
-        ValueBarChanged?.Invoke(_currentValue, _maxValue);
-        Debug.Log("Setting value");
+        if (_maxValue - _minValue == 0f) barDisplay.fillAmount = 0f; // Avoid dividing by zero.
+        else barDisplay.fillAmount = Mathf.Clamp((_currentValue - _minValue) / (_maxValue - _minValue), 0f, 1f);
+        ValueBarChanged?.Invoke(_currentValue);
+        //Debug.Log("Setting value");
     }
 
     private void Awake()
