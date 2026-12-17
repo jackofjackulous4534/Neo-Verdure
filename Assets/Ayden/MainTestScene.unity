@@ -2717,13 +2717,9 @@ PrefabInstance:
       propertyPath: m_Name
       value: Menus
       objectReference: {fileID: 0}
-    - target: {fileID: 4084079635295057540, guid: b82cefd8f6afd574fa1aa14ff6c6814d, type: 3}
-      propertyPath: m_IsActive
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4330378635072797660, guid: b82cefd8f6afd574fa1aa14ff6c6814d, type: 3}
-      propertyPath: m_Name
-      value: StatsBackDrop
+    - target: {fileID: 7821490845471736907, guid: b82cefd8f6afd574fa1aa14ff6c6814d, type: 3}
+      propertyPath: m_FillAmount
+      value: 0.198
       objectReference: {fileID: 0}
     - target: {fileID: 8488699660139541193, guid: b82cefd8f6afd574fa1aa14ff6c6814d, type: 3}
       propertyPath: m_Pivot.x
@@ -2805,9 +2801,7 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents:
-    - {fileID: 1212476316923417766, guid: b82cefd8f6afd574fa1aa14ff6c6814d, type: 3}
-    - {fileID: 9031078406830598191, guid: b82cefd8f6afd574fa1aa14ff6c6814d, type: 3}
+    m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []

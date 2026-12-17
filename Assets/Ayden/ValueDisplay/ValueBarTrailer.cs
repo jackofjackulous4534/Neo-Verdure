@@ -24,12 +24,10 @@ public class ValueBarTrailer : MonoBehaviour
         {
             _trackingStartTime = Time.time;
         }
-        Debug.Log($"Bar changed, current: {_vb.CurrentValue} | prev: {_previousCurrent}");
         _previousCurrent = _trackedBar.CurrentValue;
     }
     private void SetupBar(float newCurrent, float newMax, float newMin)
     {
-        Debug.Log($"Setting up, newCurrent:{newCurrent}");
         _previousCurrent = newCurrent;
         _vb.Setup(_vb.CurrentValue, newMax, newMin);
     }

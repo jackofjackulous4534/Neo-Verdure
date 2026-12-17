@@ -33,12 +33,5 @@ public class ValueBar : MonoBehaviour, IDisplaysValue
         if (_maxValue - _minValue == 0f) barDisplay.fillAmount = 0f; // Avoid dividing by zero.
         else barDisplay.fillAmount = Mathf.Clamp((_currentValue - _minValue) / (_maxValue - _minValue), 0f, 1f);
         ValueBarChanged?.Invoke(_currentValue);
-        //Debug.Log("Setting value");
-    }
-
-    private void Awake()
-    {
-        //Debug.Log("WHAT THE FUCK");
-        //SetValue(_currentValue);
     }
 }

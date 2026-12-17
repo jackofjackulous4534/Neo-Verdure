@@ -14,4 +14,8 @@ public class VBSetupTest : MonoBehaviour
     {
         _vb.SetValue(_vb.CurrentValue + amount);
     }
+    public void ChangeMax(float amount)
+    {
+        _vb.Setup(_vb.CurrentValue, _vb.MaxValue + amount, _vb.MinValue);
+    }
 }

@@ -781,10 +781,10 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 1252867314844515961}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.28365797, y: 0.37800002}
-  m_AnchorMax: {x: 0.8708551, y: 0.6745042}
-  m_AnchoredPosition: {x: -21.775085, y: -1.6813354}
-  m_SizeDelta: {x: 116.3504, y: 45.05533}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 1, y: 1}
+  m_AnchoredPosition: {x: -0.0000076293945, y: 0}
+  m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &4287736575444775205
 CanvasRenderer:
@@ -2165,7 +2165,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0.25}
   m_AnchorMax: {x: 1, y: 0.75}
-  m_AnchoredPosition: {x: -5, y: 0}
+  m_AnchoredPosition: {x: -4.9999695, y: 0}
   m_SizeDelta: {x: -20, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &2482751913669568026
@@ -3236,7 +3236,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &7253936107033734819
 RectTransform:
   m_ObjectHideFlags: 0
@@ -3503,7 +3503,7 @@ GameObject:
   - component: {fileID: 6769812939991791404}
   - component: {fileID: 5252702200034960370}
   - component: {fileID: 5820000803128771260}
-  - component: {fileID: 1212476316923417766}
+  - component: {fileID: 8270803261193646717}
   m_Layer: 5
   m_Name: LossHealthBar
   m_TagString: Untagged
@@ -3525,10 +3525,10 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 1252867314844515961}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.28365797, y: 0.37800002}
-  m_AnchorMax: {x: 0.8708551, y: 0.6745042}
-  m_AnchoredPosition: {x: -21.775085, y: -1.6813354}
-  m_SizeDelta: {x: 116.3504, y: 45.05533}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 1, y: 1}
+  m_AnchoredPosition: {x: -0.0000076293945, y: 0}
+  m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &6769812939991791404
 CanvasRenderer:
@@ -3563,7 +3563,7 @@ MonoBehaviour:
   m_PreserveAspect: 0
   m_FillCenter: 1
   m_FillMethod: 0
-  m_FillAmount: 0.646
+  m_FillAmount: 0.481
   m_FillClockwise: 1
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
@@ -3584,7 +3584,7 @@ MonoBehaviour:
   _currentValue: 0
   _maxValue: 0
   _minValue: 0
---- !u!114 &1212476316923417766
+--- !u!114 &8270803261193646717
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -3593,12 +3593,12 @@ MonoBehaviour:
   m_GameObject: {fileID: 4084079635295057540}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: b514a019a793b2f41be2bf70778a8212, type: 3}
+  m_Script: {fileID: 11500000, guid: afc6182eb36ba474ab8c5c4b6eb541bb, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ValueBarDelayTrace
-  _changePercentRatePerSecond: 0.1
-  _changeDelay: 1
-  _vbToTrack: {fileID: 579444641429363113}
+  m_EditorClassIdentifier: Assembly-CSharp::ValueBarTrailer
+  _fallbackRate: 0.5
+  _trackingDelay: 0.2
+  _trackedBar: {fileID: 579444641429363113}
 --- !u!1 &4297846999333870736
 GameObject:
   m_ObjectHideFlags: 0
@@ -3748,7 +3748,7 @@ GameObject:
   - component: {fileID: 2662639687883337065}
   - component: {fileID: 7538434798139862783}
   m_Layer: 5
-  m_Name: HealthBackDrop
+  m_Name: StatsBackDrop
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -4106,7 +4106,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &1874089482378583816
 RectTransform:
   m_ObjectHideFlags: 0
@@ -4704,7 +4704,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &8763571266219278569
 RectTransform:
   m_ObjectHideFlags: 0
@@ -5588,7 +5588,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0.25}
   m_AnchorMax: {x: 1, y: 0.75}
-  m_AnchoredPosition: {x: -5, y: 0}
+  m_AnchoredPosition: {x: -4.9999695, y: 0}
   m_SizeDelta: {x: -20, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &5804143052062603138
@@ -6972,14 +6972,14 @@ GameObject:
   - component: {fileID: 2550700624434347987}
   - component: {fileID: 8126025241322044067}
   - component: {fileID: 956113708245807603}
-  - component: {fileID: 9031078406830598191}
+  - component: {fileID: 1902355999109446726}
   m_Layer: 5
   m_Name: GainHealthBar
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &2841216470677131966
 RectTransform:
   m_ObjectHideFlags: 0
@@ -6994,10 +6994,10 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 1252867314844515961}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.28365797, y: 0.37800002}
-  m_AnchorMax: {x: 0.8708551, y: 0.6745042}
-  m_AnchoredPosition: {x: -21.775085, y: -1.6813354}
-  m_SizeDelta: {x: 116.3504, y: 45.05533}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 1, y: 1}
+  m_AnchoredPosition: {x: -0.0000076293945, y: 0}
+  m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &2550700624434347987
 CanvasRenderer:
@@ -7053,7 +7053,7 @@ MonoBehaviour:
   _currentValue: 0
   _maxValue: 0
   _minValue: 0
---- !u!114 &9031078406830598191
+--- !u!114 &1902355999109446726
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -7062,12 +7062,12 @@ MonoBehaviour:
   m_GameObject: {fileID: 7191126173806763119}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: b514a019a793b2f41be2bf70778a8212, type: 3}
+  m_Script: {fileID: 11500000, guid: e20408d6feb655e44aeeb140d6ffcdc1, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: '::'
-  _changePercentRatePerSecond: 0.1
-  _changeDelay: 1
-  _vbToTrack: {fileID: 579444641429363113}
+  m_EditorClassIdentifier: Assembly-CSharp::ValueBarMaxTrailer
+  _fallbackRate: 1
+  _trackingDelay: 1
+  _trackedBar: {fileID: 579444641429363113}
 --- !u!1 &7259018617872106467
 GameObject:
   m_ObjectHideFlags: 0
@@ -9337,6 +9337,6 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0.25}
   m_AnchorMax: {x: 1, y: 0.75}
-  m_AnchoredPosition: {x: -5, y: 0}
+  m_AnchoredPosition: {x: -4.9999695, y: 0}
   m_SizeDelta: {x: -20, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
