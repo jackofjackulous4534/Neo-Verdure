@@ -11,7 +11,7 @@ public class HealthTracker : MonoBehaviour//, IHasTeam
     public float Health { get { return _health; } }
     [SerializeField] float _health = 5f;
     public float MaxArmor { get { return _maxArmor; } }
-    [SerializeField] float _maxArmor = 5f;
+    [SerializeField] float _maxArmor = 8f;
     public float Armor { get { return _armor; } }
     [SerializeField] float _armor = 5f;
 
