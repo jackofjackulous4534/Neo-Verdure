@@ -17,8 +17,8 @@ public class ValueBar : MonoBehaviour, IDisplaysValue
         _currentValue = newCurrent;
         _maxValue = newMax;
         _minValue = newMin;
-        SetValue(_currentValue);
         ValueBarSetUp?.Invoke(_currentValue, _maxValue, _minValue);
+        SetValue(_currentValue);
     }
 
     public void SetValue(float newValue)
@@ -39,6 +39,6 @@ public class ValueBar : MonoBehaviour, IDisplaysValue
     private void Awake()
     {
         //Debug.Log("WHAT THE FUCK");
-        SetValue(_currentValue);
+        //SetValue(_currentValue);
     }
 }

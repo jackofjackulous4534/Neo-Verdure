@@ -5,9 +5,8 @@ public class ValueBarTrailer : MonoBehaviour
 {
     [SerializeField] float _fallbackRate = 0.5f;
     [SerializeField] float _trackingDelay = 1f;
-    private float _trackingStartTime;
+    private float _trackingStartTime = float.NegativeInfinity;
 
-    [SerializeField] bool _trackAnti = false;
     [SerializeField] ValueBar _trackedBar;
     private ValueBar _vb;
 
@@ -21,29 +20,30 @@ public class ValueBarTrailer : MonoBehaviour
     }
     private void BarChanged()
     {
-        _trackingStartTime = Time.time;
+        if (_trackedBar.CurrentValue < _previousCurrent)
+        {
+            _trackingStartTime = Time.time;
+        }
+        Debug.Log($"Bar changed, current: {_vb.CurrentValue} | prev: {_previousCurrent}");
+        _previousCurrent = _trackedBar.CurrentValue;
     }
     private void SetupBar(float newCurrent, float newMax, float newMin)
     {
-        _vb.Setup(newCurrent, newMax, newMin);
+        Debug.Log($"Setting up, newCurrent:{newCurrent}");
+        _previousCurrent = newCurrent;
+        _vb.Setup(_vb.CurrentValue, newMax, newMin);
     }
 
     private void Update()
     {
         if (_vb.CurrentValue == _trackedBar.CurrentValue) return;
-        if (_trackAnti)
+        if (_vb.CurrentValue < _trackedBar.CurrentValue)
         {
-            Debug.LogWarning("TRACKANTI NOT IMPLIMENTED");
-        } else
-        {
-            if (_vb.CurrentValue < _trackedBar.CurrentValue)
-            {
-                _vb.SetValue(_trackedBar.CurrentValue);
-                return;
-            }
-            if (!CustomUtilities.HasTimeElapsed(_trackingStartTime, _trackingDelay)) return;
-            float newCurrent = Mathf.Clamp(_vb.CurrentValue - _fallbackRate * _trackedBar.MaxValue * Time.deltaTime, _trackedBar.MinValue, _trackedBar.MaxValue);
-            _vb.SetValue(newCurrent);
+            _vb.SetValue(_trackedBar.CurrentValue);
+            return;
         }
+        if (!CustomUtilities.HasTimeElapsed(_trackingStartTime, _trackingDelay)) return;
+        float newCurrent = Mathf.Clamp(_vb.CurrentValue - _fallbackRate * _trackedBar.MaxValue * Time.deltaTime, _trackedBar.MinValue, _trackedBar.MaxValue);
+        _vb.SetValue(newCurrent);
     }
 }
