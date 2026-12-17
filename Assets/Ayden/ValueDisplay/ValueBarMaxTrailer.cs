@@ -17,11 +17,13 @@ public class ValueBarMaxTrailer : MonoBehaviour
         _vb = GetComponent<ValueBar>();
         _vb.Setup(0f, 0f, 0f);
         _trackedBar.ValueBarSetUp += SetupBar;
+        SetupBar(_trackedBar.CurrentValue, _trackedBar.MaxValue, _trackedBar.MinValue);
     }
     private void SetupBar(float newCurrent, float newMax, float newMin)
     {
         if (_firstSetup)
         {
+            Debug.Log("First setup down");
             _vb.Setup(0f, newMax, newMin);
             _previousMax = newMax;
             _firstSetup = false;
