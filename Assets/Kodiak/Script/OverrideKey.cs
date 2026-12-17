@@ -43,7 +43,7 @@ public class OverrideKey : MonoBehaviour
             {
                 if (!spawner)
                 {
-                    Debug.LogAssertion("WTF WHY SPAWNER NULL??");
+                    //Debug.LogAssertion("WTF WHY SPAWNER NULL??");
                     continue;
                 }
                 spawner.SpawnObject();
