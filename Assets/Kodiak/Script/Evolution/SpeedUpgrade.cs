@@ -23,7 +23,7 @@ public class SpeedUpgrade : MonoBehaviour
         {
             SoundManager.Instance.PlaySFX(_pickUp, transform.position);
             Instantiate(Title, transform.position, transform.rotation);
-            PM.speedMulti = PM.speedMulti += 0.5f;
+            PM.MaxStamina *= 2;
             Spawner.currentUpgrades -= 1f;
             tracker.speed += 1;
             Destroy(gameObject);

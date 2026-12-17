@@ -12,6 +12,15 @@ public class PlayerMovement : MonoBehaviour
     [Header("Sprint")]
     [Tooltip("1 stamina = 1 second of sprinting")]
     [SerializeField] float _maxStamina = 10f;
+    public float MaxStamina
+    {
+        get => _maxStamina;
+        set
+        {
+            _maxStamina = value;
+            StaminaMaxChanged?.Invoke(_staminaCurrent, _maxStamina);
+        }
+    }
     [SerializeField] float _minStaminaToStartSprinting = 0.5f;
     [Tooltip("Stamina regen per second.")]
     [SerializeField] float _staminaRegen = 1f;
