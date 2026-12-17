@@ -1,32 +1,37 @@
+using System;
 using UnityEngine;
 using UnityEngine.UI;
 
 public class ValueBar : MonoBehaviour, IDisplaysValue
 {
     [SerializeField] Image barDisplay;
-    [SerializeField] float currentValue, maxValue, minValue;
+    [SerializeField] float _currentValue, _maxValue, _minValue;
+    public float CurrentValue { get => _currentValue; }
+    public float MaxValue { get => _maxValue; }
+    public float MinValue { get => _minValue; }
+    public event Action<float> ValueBarChanged;
+    public event Action<float, float, float> ValueBarSetUp;
+
     public void Setup(float newCurrent, float newMax, float newMin = 0)
     {
-        currentValue = newCurrent;
-        maxValue = newMax;
-        minValue = newMin;
-        SetValue(currentValue);
+        _currentValue = newCurrent;
+        _maxValue = newMax;
+        _minValue = newMin;
+        ValueBarSetUp?.Invoke(_currentValue, _maxValue, _minValue);
+        SetValue(_currentValue);
     }
 
     public void SetValue(float newValue)
     {
-        currentValue = Mathf.Clamp(newValue, minValue, maxValue);
+        _currentValue = Mathf.Clamp(newValue, _minValue, _maxValue);
 
         if (barDisplay == null)
         {
             Debug.LogError("VALUE BAR INCORRECTLY SET UP");
             return;
         }
-        barDisplay.fillAmount = Mathf.Clamp((currentValue - minValue) / (maxValue - minValue), 0f, 1f);
-    }
-
-    private void Awake()
-    {
-        //SetValue(currentValue);
+        if (_maxValue - _minValue == 0f) barDisplay.fillAmount = 0f; // Avoid dividing by zero.
+        else barDisplay.fillAmount = Mathf.Clamp((_currentValue - _minValue) / (_maxValue - _minValue), 0f, 1f);
+        ValueBarChanged?.Invoke(_currentValue);
     }
 }
