@@ -96139,6 +96139,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 1521383375}
     - target: {fileID: 3914156293761643197, guid: 91a1019c54ae39845b13047c1251abf8, type: 3}
+      propertyPath: m_ActionEvents.Array.data[0].m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 2002314157}
+    - target: {fileID: 3914156293761643197, guid: 91a1019c54ae39845b13047c1251abf8, type: 3}
       propertyPath: m_ActionEvents.Array.data[21].m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
       objectReference: {fileID: 1998967063}
@@ -96146,6 +96150,10 @@ PrefabInstance:
       propertyPath: m_ActionEvents.Array.data[21].m_PersistentCalls.m_Calls.Array.data[1].m_Target
       value: 
       objectReference: {fileID: 1168878708}
+    - target: {fileID: 3914156293761643197, guid: 91a1019c54ae39845b13047c1251abf8, type: 3}
+      propertyPath: m_ActionEvents.Array.data[0].m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: 
+      objectReference: {fileID: 0}
     - target: {fileID: 5592111163522659205, guid: 91a1019c54ae39845b13047c1251abf8, type: 3}
       propertyPath: m_LocalPosition.x
       value: -0.1081
@@ -96190,6 +96198,14 @@ PrefabInstance:
       propertyPath: cheatScreen
       value: 
       objectReference: {fileID: 2048233116}
+    - target: {fileID: 7253688934503984993, guid: 91a1019c54ae39845b13047c1251abf8, type: 3}
+      propertyPath: playerM
+      value: 
+      objectReference: {fileID: 2002314173}
+    - target: {fileID: 7253688934503984993, guid: 91a1019c54ae39845b13047c1251abf8, type: 3}
+      propertyPath: upgradeS
+      value: 
+      objectReference: {fileID: 2002314177}
     - target: {fileID: 8673614719540232870, guid: 91a1019c54ae39845b13047c1251abf8, type: 3}
       propertyPath: _staminaWheel
       value: 
@@ -96201,7 +96217,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 8823254452205845676, guid: 91a1019c54ae39845b13047c1251abf8, type: 3}
+      insertIndex: 17
+      addedObject: {fileID: 2002314177}
   m_SourcePrefab: {fileID: 100100000, guid: 91a1019c54ae39845b13047c1251abf8, type: 3}
 --- !u!61 &1216846661 stripped
 BoxCollider2D:
@@ -152027,6 +152046,36 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ActiveateTutorial
   tutorial: {fileID: 11400000, guid: 941812f4abd9ba4479d4c802210a4463, type: 2}
   tutorialScreen: {fileID: 1279644329}
+--- !u!1 &2002314157 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 8823254452205845676, guid: 91a1019c54ae39845b13047c1251abf8, type: 3}
+  m_PrefabInstance: {fileID: 1216846660}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &2002314173 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 7641696311318233439, guid: 91a1019c54ae39845b13047c1251abf8, type: 3}
+  m_PrefabInstance: {fileID: 1216846660}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2002314157}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 0}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerMovement
+--- !u!114 &2002314177
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2002314157}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 201a453585ce571469ad207a8a3d8e0e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UpgradeSaver
+  Upgrades: {fileID: 11400000, guid: 3d28a418b3962a344a07a059b38774b4, type: 2}
+  startUpgrades: {fileID: 11400000, guid: 8aaa2bff8b1840a4ea53ebf3453a47cb, type: 2}
 --- !u!1 &2048233116 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 4836289251051239079, guid: 5b6ad080bb08be24a991b4c0ca90a45b, type: 3}
