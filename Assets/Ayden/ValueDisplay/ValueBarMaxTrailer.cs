@@ -23,7 +23,7 @@ public class ValueBarMaxTrailer : MonoBehaviour
     {
         if (_firstSetup)
         {
-            Debug.Log("First setup down");
+            //Debug.Log("First setup down");
             _vb.Setup(0f, newMax, newMin);
             _previousMax = newMax;
             _firstSetup = false;

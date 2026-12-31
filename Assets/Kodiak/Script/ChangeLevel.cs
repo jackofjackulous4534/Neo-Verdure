@@ -1,5 +1,8 @@
 using UnityEngine;
+using UnityEngine.Scripting;
 
+[RequireComponent(typeof(SaveAndLoad))]
+[RequireComponent(typeof(UpgradeSaver))]
 public class ChangeLevel : MonoBehaviour
 {
     [SerializeField] SaveAndLoad saveSystem;
@@ -8,6 +11,7 @@ public class ChangeLevel : MonoBehaviour
     {
         saveSystem = GetComponent<SaveAndLoad>();
         saveSystem.Load();
+        saver = GetComponent<UpgradeSaver>();
     }
     public void RestartLevel()
     {

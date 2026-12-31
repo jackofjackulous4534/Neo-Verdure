@@ -1,7 +1,9 @@
 using NUnit.Framework;
 using System.Collections.Generic;
 using System.Linq;
+using Unity.VisualScripting;
 using UnityEngine;
+using UnityEngine.Profiling;
 using UnityEngine.Rendering.Universal;
 using UnityEngine.Tilemaps;
 
@@ -96,7 +98,6 @@ public class AStarManager : MonoBehaviour
                 return null;
             }
         }
-
         // Path found, make it into a list of points to be returned.
         currentIteration = 0;
         bool madePath = false;

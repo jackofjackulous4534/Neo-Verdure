@@ -38,7 +38,7 @@ public class OverrideKey : MonoBehaviour
             pickedUpFirstTime = false;
 
             List<EnemySpawner> spawners = ServiceLocator.GetAllServices<EnemySpawner>();
-            Debug.Log(spawners.Count);
+            //Debug.Log(spawners.Count);
             foreach (var spawner in spawners)
             {
                 if (!spawner)

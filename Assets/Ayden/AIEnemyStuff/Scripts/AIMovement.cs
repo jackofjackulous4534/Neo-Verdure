@@ -1,6 +1,7 @@
 using System;
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.Profiling;
 
 [RequireComponent(typeof(Rigidbody2D))]
 public class AIMovement : MonoBehaviour
@@ -100,7 +101,9 @@ public class AIMovement : MonoBehaviour
             }
         }
     }
-
+    private List<Vector3> _yeOldPath = new();
+    private int _framesSinceLastCheck;
+    private int _framesBetweenChecks = 30;
     private void ExecuteState()
     {
         if (_currentState == state.Idle)
@@ -108,19 +111,29 @@ public class AIMovement : MonoBehaviour
             if (_enemyAnimator) _enemyAnimator.PlayAnimation(EnemyAnimator.Animations.Idle);
             _rb.linearVelocity = Vector2.zero;
         }
-
         else if (_currentState == state.ChaseDirect)
         {
             if (_enemyAnimator) _enemyAnimator.PlayAnimation(EnemyAnimator.Animations.Walk);
 
             MoveTowards(_player.transform.position, _runSpeed);
         }
-
         else if (_currentState == state.ChasePathfind)
         {
             if (_enemyAnimator) _enemyAnimator.PlayAnimation(EnemyAnimator.Animations.Walk);
 
-            List<Vector3> pathPoints = _AStar.GetPath(transform.position, _player.transform.position);
+            List<Vector3> pathPoints = new();
+
+            if (_yeOldPath.Count < 1 || _framesSinceLastCheck >= _framesBetweenChecks)
+            {
+                pathPoints = _AStar.GetPath(transform.position, _player.transform.position);
+                _yeOldPath = pathPoints;
+                _framesSinceLastCheck = 0;
+            }
+            else
+            {
+                pathPoints = _yeOldPath;
+                _framesSinceLastCheck++;
+            }
             if (pathPoints == null)
             {
                 _rb.linearVelocity = Vector2.zero;
