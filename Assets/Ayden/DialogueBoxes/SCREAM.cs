@@ -1,13 +1,25 @@
 using UnityEngine;
+using UnityEngine.InputSystem;
 
 public class SCREAM : MonoBehaviour
 {
-    public static void Yell()
+    [SerializeField] InputActionAsset _impu;
+
+    //[RuntimeInitializeOnLoadMethod]
+    void Start()
     {
-        Debug.LogAssertion("WHYYYYYYYYYYYYYYY?????");
+        if (_impu != null)
+        {
+            _impu.Enable();
+        }
     }
-    public void InstanceYell()
+
+    public static void Yell(string statement)
     {
-        Yell();
+        Debug.Log(statement);
+    }
+    public void InstanceYell(string statement)
+    {
+        Yell(statement);
     }
 }
