@@ -10,13 +10,13 @@ public class HitBox : MonoBehaviour, IHasTeam
     [SerializeField] PlayerTeams _playerTeam = PlayerTeams.None;
 
     private float _damage = 1f;
-    private HashSet<HurtBox> _hurtBoxesInField = new HashSet<HurtBox>();
-    private HashSet<HurtBox> _hurtBoxesHit = new HashSet<HurtBox>();
+    private HashSet<IHurtBox> _hurtBoxesInField = new HashSet<IHurtBox>();
+    private HashSet<IHurtBox> _hurtBoxesHit = new HashSet<IHurtBox>();
     private bool _isAttacking = false;
 
     void HandleCollisionEnter(Collider2D otherCollider)
     {
-        if (otherCollider.TryGetComponent<HurtBox>(out HurtBox hb))
+        if (otherCollider.TryGetComponent<IHurtBox>(out IHurtBox hb))
         {
             _hurtBoxesInField.Add(hb);
             if (_isAttacking && !_hurtBoxesHit.Contains(hb)) 
@@ -40,7 +40,7 @@ public class HitBox : MonoBehaviour, IHasTeam
     public void StartAttack(float damage)
     {
         _damage = damage;
-        foreach (HurtBox hb in _hurtBoxesInField.ToList()) //BANDAID FIX LOL
+        foreach (IHurtBox hb in _hurtBoxesInField.ToList()) //BANDAID FIX LOL
         {
             DamageHurtBox(hb);
         }
@@ -52,13 +52,16 @@ public class HitBox : MonoBehaviour, IHasTeam
         _isAttacking = false;
     }
 
-    private void DamageHurtBox(HurtBox hurtBox)
+    private void DamageHurtBox(IHurtBox hurtBox)
     {
-        if (PlayerTeam == hurtBox.PlayerTeam && PlayerTeam != PlayerTeams.None && hurtBox.PlayerTeam != PlayerTeams.None) 
-        { 
-            //Debug.Log("Skipped");  
-            return; 
+        if (hurtBox is IHasTeam hbt)
+        {
+            if (PlayerTeam == hbt.PlayerTeam && PlayerTeam != PlayerTeams.None && hbt.PlayerTeam != PlayerTeams.None)
+            {
+                return;
+            }
         }
+        
         hurtBox.Damage(_damage);
         _hurtBoxesHit.Add(hurtBox);
     }
