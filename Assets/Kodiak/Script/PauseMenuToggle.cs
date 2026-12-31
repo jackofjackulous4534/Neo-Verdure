@@ -20,4 +20,17 @@ public class PauseMenuToggle : MonoBehaviour
             GameManager.Instance.PauseGame();
         }
     }
+    public void Toggle()
+    {
+        if (Toggled)
+        {
+            Toggled = false;
+            GameManager.Instance.PlayGame();
+        }
+        else
+        {
+            Toggled = true;
+            GameManager.Instance.PauseGame();
+        }
+    }
 }

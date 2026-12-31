@@ -47,16 +47,6 @@
                     "priority": 0
                 },
                 {
-                    "name": "Escape",
-                    "type": "Button",
-                    "id": "ebfde4fe-8831-409a-885b-a069877dbcef",
-                    "expectedControlType": "",
-                    "processors": "",
-                    "interactions": "",
-                    "initialStateCheck": false,
-                    "priority": 0
-                },
-                {
                     "name": "CheatMenu",
                     "type": "Button",
                     "id": "412e89e0-5349-44f9-ad3e-d1aa4c2f1242",
@@ -202,23 +192,41 @@
                 },
                 {
                     "name": "",
-                    "id": "166b6881-06e7-41e7-a164-0c000f4dc1c6",
-                    "path": "<Keyboard>/escape",
-                    "interactions": "",
-                    "processors": "",
-                    "groups": ";KBM",
-                    "action": "Escape",
-                    "isComposite": false,
-                    "isPartOfComposite": false
-                },
-                {
-                    "name": "",
                     "id": "fbfe9e0a-1186-41cd-9a43-c81dfdc37986",
                     "path": "<Keyboard>/backquote",
                     "interactions": "",
                     "processors": "",
                     "groups": ";KBM",
                     "action": "CheatMenu",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        },
+        {
+            "name": "GeneralActions",
+            "id": "4150796b-d603-4ad4-9295-497d8b136cd8",
+            "actions": [
+                {
+                    "name": "Escape",
+                    "type": "Button",
+                    "id": "7c04c0df-91e8-4ce9-83af-ad0c216567cb",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false,
+                    "priority": 0
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "90a8c0ac-dbc0-475b-b8a4-11865a30f15c",
+                    "path": "<Keyboard>/escape",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": ";KBM",
+                    "action": "Escape",
                     "isComposite": false,
                     "isPartOfComposite": false
                 }
