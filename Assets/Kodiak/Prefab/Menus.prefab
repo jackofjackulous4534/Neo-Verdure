@@ -865,7 +865,9 @@ GameObject:
   m_Component:
   - component: {fileID: 8488699660139541193}
   - component: {fileID: 4005789626795362544}
-  - component: {fileID: 6383816236158353654}
+  - component: {fileID: 4789901127512226831}
+  - component: {fileID: 6201797989694708135}
+  - component: {fileID: 8833891029320069672}
   m_Layer: 5
   m_Name: Menus
   m_TagString: Untagged
@@ -909,20 +911,48 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PauseMenuToggle
   Toggled: 0
---- !u!114 &6383816236158353654
+--- !u!114 &4789901127512226831
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 662914932007498002}
-  m_Enabled: 0
+  m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: af198f43e99caa24ab85f63ec39105cd, type: 3}
+  m_Script: {fileID: 11500000, guid: 965363ae46106044f9d925586559ed0b, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ActiveateTutorial
-  tutorial: {fileID: 11400000, guid: 941812f4abd9ba4479d4c802210a4463, type: 2}
-  tutorialScreen: {fileID: 0}
+  m_EditorClassIdentifier: Assembly-CSharp::GameOverlayManager
+  overlays:
+  - {fileID: 8771226827404445962}
+  - {fileID: 5195920150029703903}
+  - {fileID: 6338168522539014332}
+--- !u!114 &6201797989694708135
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 662914932007498002}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c3d7043f42e477e48a2dfacd87ace133, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DeactivateInputMap
+  _act: {fileID: -944628639613478452, guid: 0a51854ef9549c342aae0f8eb4391d92, type: 3}
+  _playerControllsMapName: PlayerActions
+--- !u!114 &8833891029320069672
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 662914932007498002}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 500a66e30f55f1749ba58ebe50c742cc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::StupidPauseClass
 --- !u!1 &942078583227527825
 GameObject:
   m_ObjectHideFlags: 0
@@ -3467,21 +3497,9 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 0}
-        m_TargetAssemblyTypeName: GameOverlayManager, Assembly-CSharp
-        m_MethodName: SetOverlay
-        m_Mode: 3
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
-      - m_Target: {fileID: 4005789626795362544}
-        m_TargetAssemblyTypeName: PauseMenuToggle, Assembly-CSharp
-        m_MethodName: Resume
+      - m_Target: {fileID: 8833891029320069672}
+        m_TargetAssemblyTypeName: StupidPauseClass, Assembly-CSharp
+        m_MethodName: ResumeGame
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -4757,7 +4775,7 @@ MonoBehaviour:
   m_PreserveAspect: 0
   m_FillCenter: 1
   m_FillMethod: 0
-  m_FillAmount: 0.4
+  m_FillAmount: 0.153
   m_FillClockwise: 1
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
@@ -6415,21 +6433,9 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 0}
-        m_TargetAssemblyTypeName: GameOverlayManager, Assembly-CSharp
-        m_MethodName: SetOverlay
-        m_Mode: 3
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
-      - m_Target: {fileID: 4005789626795362544}
-        m_TargetAssemblyTypeName: PauseMenuToggle, Assembly-CSharp
-        m_MethodName: Resume
+      - m_Target: {fileID: 8833891029320069672}
+        m_TargetAssemblyTypeName: StupidPauseClass, Assembly-CSharp
+        m_MethodName: ResumeGame
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -6948,14 +6954,14 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 0}
+      - m_Target: {fileID: 4789901127512226831}
         m_TargetAssemblyTypeName: GameOverlayManager, Assembly-CSharp
         m_MethodName: SetOverlay
         m_Mode: 3
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
           m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 3
+          m_IntArgument: 2
           m_FloatArgument: 0
           m_StringArgument: 
           m_BoolArgument: 0
@@ -8123,14 +8129,14 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 0}
+      - m_Target: {fileID: 4789901127512226831}
         m_TargetAssemblyTypeName: GameOverlayManager, Assembly-CSharp
         m_MethodName: SetOverlay
         m_Mode: 3
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
           m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 2
+          m_IntArgument: 3
           m_FloatArgument: 0
           m_StringArgument: 
           m_BoolArgument: 0
@@ -8457,21 +8463,9 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 0}
-        m_TargetAssemblyTypeName: GameOverlayManager, Assembly-CSharp
-        m_MethodName: SetOverlay
-        m_Mode: 3
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
-      - m_Target: {fileID: 4005789626795362544}
-        m_TargetAssemblyTypeName: PauseMenuToggle, Assembly-CSharp
-        m_MethodName: Resume
+      - m_Target: {fileID: 8833891029320069672}
+        m_TargetAssemblyTypeName: StupidPauseClass, Assembly-CSharp
+        m_MethodName: ResumeGame
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}

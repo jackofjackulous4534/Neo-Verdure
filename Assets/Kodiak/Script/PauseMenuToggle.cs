@@ -1,7 +1,9 @@
+using Unity.VisualScripting;
 using UnityEngine;
 
 public class PauseMenuToggle : MonoBehaviour
 {
+    [DoNotSerialize]
     public bool Toggled;
     public void Resume()
     {

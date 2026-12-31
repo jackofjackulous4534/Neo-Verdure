@@ -5,7 +5,7 @@ using UnityEngine.InputSystem;
 public class DeactivateInputMap : MonoBehaviour
 {
     [SerializeField] InputActionAsset _act;
-    [SerializeField] string _playerControllsMapName;
+    [SerializeField] string _playerControllsMapName = "PlayerActions";
 
     public void ChangeInputMapEnable(bool state)
     {
