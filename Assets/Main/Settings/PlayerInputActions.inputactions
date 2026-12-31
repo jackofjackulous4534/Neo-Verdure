@@ -239,6 +239,16 @@
                     "priority": 0
                 },
                 {
+                    "name": "Confirm",
+                    "type": "Button",
+                    "id": "ea988ffd-c835-41cc-b560-e4306fd86d18",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false,
+                    "priority": 0
+                },
+                {
                     "name": "Test",
                     "type": "Button",
                     "id": "80c50b8a-6c81-4126-85f4-fb817d51ef98",
@@ -269,6 +279,28 @@
                     "processors": "",
                     "groups": ";KBM",
                     "action": "Test",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "64878908-9c76-41ae-bf45-ee94c6248638",
+                    "path": "<Keyboard>/space",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Confirm",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "e5c3f2de-880b-4eaf-b3b1-7567ad69d5ee",
+                    "path": "<Keyboard>/enter",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Confirm",
                     "isComposite": false,
                     "isPartOfComposite": false
                 }
