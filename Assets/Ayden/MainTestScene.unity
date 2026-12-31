@@ -4771,6 +4771,7 @@ GameObject:
   - component: {fileID: 1969928816}
   - component: {fileID: 1969928818}
   - component: {fileID: 1969928817}
+  - component: {fileID: 1969928819}
   m_Layer: 5
   m_Name: TextBox
   m_TagString: Untagged
@@ -4836,6 +4837,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1969928815}
   m_CullTransparentMesh: 1
+--- !u!114 &1969928819
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1969928815}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 999a2ffd63e5314459779a635df85a07, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
+  _textDisplay: {fileID: 0}
 --- !u!4 &1980743452 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 3553713080776402026, guid: fe857012e38f73745b2c5efbe006ad67, type: 3}
