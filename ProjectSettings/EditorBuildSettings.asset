@@ -26,5 +26,8 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Ayden/AICore.unity
     guid: 9541e93e7dcd6ae4b974200605f95457
+  - enabled: 1
+    path: Assets/Ayden/MainTestScene.unity
+    guid: fc84f1ca33248de4fa2ce268a0d32ea3
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
