@@ -1,15 +1,26 @@
+using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
 public class DeactivateInputMap : MonoBehaviour
 {
     [SerializeField] InputActionAsset _act;
-    public void PauseIn()
+    [SerializeField] string _playerControllsMapName;
+
+    public void ChangeInputMapEnable(bool state)
     {
-        _act.Disable();
-    }
-    public void PlayIn()
-    {
-        _act.Enable();
+        InputActionMap _playerControlls = _act.FindActionMap(_playerControllsMapName);
+        if (_playerControlls == null)
+        {
+            Debug.LogError($"\"{_playerControllsMapName}\" is not a valid InputMap name.");
+        }
+        if (state)
+        {
+            _playerControlls.Enable();
+        }
+        else
+        {
+            _playerControlls.Disable();
+        }
     }
 }
