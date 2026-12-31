@@ -1,6 +1,7 @@
 using System;
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.Profiling;
 
 [RequireComponent(typeof(Rigidbody2D))]
 public class AIMovement : MonoBehaviour
@@ -57,8 +58,12 @@ public class AIMovement : MonoBehaviour
     }
     private void FixedUpdate()
     {
+        Profiler.BeginSample("Enemy Checking State");
         CheckState();
+        Profiler.EndSample();
+        Profiler.BeginSample("Enemy Executing State");
         ExecuteState();
+        Profiler.EndSample();
         // Profit();
     }
     private void CheckState()
@@ -105,25 +110,29 @@ public class AIMovement : MonoBehaviour
     {
         if (_currentState == state.Idle)
         {
+            Profiler.BeginSample("Executing Idle State");
             if (_enemyAnimator) _enemyAnimator.PlayAnimation(EnemyAnimator.Animations.Idle);
             _rb.linearVelocity = Vector2.zero;
         }
-
         else if (_currentState == state.ChaseDirect)
         {
+            Profiler.BeginSample("Executing Direct Chase State");
             if (_enemyAnimator) _enemyAnimator.PlayAnimation(EnemyAnimator.Animations.Walk);
 
             MoveTowards(_player.transform.position, _runSpeed);
         }
-
         else if (_currentState == state.ChasePathfind)
         {
+            Profiler.BeginSample("Executing Path Find State");
             if (_enemyAnimator) _enemyAnimator.PlayAnimation(EnemyAnimator.Animations.Walk);
 
+            Profiler.BeginSample("Gettin path");
             List<Vector3> pathPoints = _AStar.GetPath(transform.position, _player.transform.position);
+            Profiler.EndSample();
             if (pathPoints == null)
             {
                 _rb.linearVelocity = Vector2.zero;
+                Profiler.EndSample();
                 return;
             }
             if ((pathPoints[0] - transform.position).magnitude < 1.1f)
@@ -132,6 +141,11 @@ public class AIMovement : MonoBehaviour
             }
             MoveTowards(pathPoints[0], _runSpeed);
         }
+        else
+        {
+            Profiler.BeginSample("No State Executed");
+        }
+        Profiler.EndSample();
     }
 
     private void MoveTowards(Vector3 targetPosition, float speed)
@@ -143,6 +157,7 @@ public class AIMovement : MonoBehaviour
     }
     private Vector3 CorrectMoveForTerrain(Vector3 moveTargetPos) // Blue = Left, Green = Right
     {
+        Profiler.BeginSample("Correcting for terrain");
         moveTargetPos = moveTargetPos.normalized;
         Color moveDirectionColor = Color.white; // White by defualt, becomes purple if it has been modified.
         bool hasLeftHit = false;
@@ -176,6 +191,7 @@ public class AIMovement : MonoBehaviour
 
         if (_drawTerrainAvoidenceWhileRunning) 
             Debug.DrawRay(transform.position, moveTargetPos * 2f, moveDirectionColor);
+        Profiler.EndSample();
         return moveTargetPos;
     }
 
