@@ -41,12 +41,10 @@ public class AStarManager : MonoBehaviour
     /// <returns></returns>
     public List<Vector3> GetPath(Vector3 startPos, Vector3 targetPos)
     {
-        Profiler.BeginSample("Preping Pathfinding");
         TileAStarData startTile = _selfTileData.GetTileData(_selfTilemap.WorldToCell(startPos));
         TileAStarData targetTile = _selfTileData.GetTileData(_selfTilemap.WorldToCell(targetPos));
         if (startTile == null || targetTile == null)
         {
-            Profiler.EndSample();
             return null;
         }
         
@@ -61,9 +59,7 @@ public class AStarManager : MonoBehaviour
 
         SetTileCost(startTile, startTile, targetTile);
         openTiles.Add(startTile);
-        Profiler.EndSample();
         // Setup done, start looking for path.
-        Profiler.BeginSample("Getting the path made");
         while (!foundPath)
         {
             openTiles = openTiles.OrderBy(t => t.FScore()).ToList();
@@ -99,16 +95,13 @@ public class AStarManager : MonoBehaviour
             currentIteration++;
             if (currentIteration >= _maxIterations)
             {
-                Profiler.EndSample();
                 return null;
             }
         }
-        Profiler.EndSample();
         // Path found, make it into a list of points to be returned.
         currentIteration = 0;
         bool madePath = false;
         TileAStarData current = targetTile;
-        Profiler.BeginSample("Constucting path list");
         while (!madePath)
         {
             finalPath.Add(_selfTilemap.CellToWorld(current.selfPos) + _selfTilemap.cellSize / 2);
@@ -120,20 +113,17 @@ public class AStarManager : MonoBehaviour
                
             if (current.parentTile == null)
             {
-                Profiler.EndSample();
                 return null;
             }
             current = current.parentTile;
             currentIteration++;
             if (currentIteration >= _maxIterations)
             {
-                Profiler.EndSample();
                 return null;
             }
         }
 
         finalPath.Reverse();
-        Profiler.EndSample();
         return finalPath;
     }
 
