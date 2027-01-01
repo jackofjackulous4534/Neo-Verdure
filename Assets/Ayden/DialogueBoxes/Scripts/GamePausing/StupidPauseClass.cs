@@ -19,12 +19,14 @@ public class StupidPauseClass : MonoBehaviour
 
     public void PauseGame()
     {
+        if (!enabled) return;
         _overlayManager.SetOverlay(1);
         _playerInputDeactivator.ChangeInputMapEnable(false);
         _pauseToggle.Pause();
     }
     public void ResumeGame()
     {
+        if (!enabled) return;
         _overlayManager.SetOverlay(0);
         _playerInputDeactivator.ChangeInputMapEnable(true);
         _pauseToggle.Resume();
