@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 77e99dd5bb3f7e443b8aaf368f5af4cd, type: 3}
+  m_Name: TestStartDialogue
+  m_EditorClassIdentifier: Assembly-CSharp::GameDialogue
+  Sentances:
+  - Wow, this level is so beutiful.
+  - Shame the devs forgot to set the dialogue text at the start. Rather embarressing,
+    wouldn't you agree, player?

@@ -96724,6 +96724,18 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+      - m_Target: {fileID: 1998967065}
+        m_TargetAssemblyTypeName: PauseGameOnStart, Assembly-CSharp
+        m_MethodName: ResumeGame
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &1302894799
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -121462,15 +121474,15 @@ PrefabInstance:
       objectReference: {fileID: 1002883863}
     - target: {fileID: 2247311211536166653, guid: 46038ca180c5483439581c632f4d99e8, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 1.31504
+      value: 3.14
       objectReference: {fileID: 0}
     - target: {fileID: 2247311211536166653, guid: 46038ca180c5483439581c632f4d99e8, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 22.97528
+      value: 1.07
       objectReference: {fileID: 0}
     - target: {fileID: 2247311211536166653, guid: 46038ca180c5483439581c632f4d99e8, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 0
+      value: -7
       objectReference: {fileID: 0}
     - target: {fileID: 2247311211536166653, guid: 46038ca180c5483439581c632f4d99e8, type: 3}
       propertyPath: m_LocalRotation.w
@@ -152048,6 +152060,7 @@ GameObject:
   - component: {fileID: 1998967060}
   - component: {fileID: 1998967059}
   - component: {fileID: 1998967064}
+  - component: {fileID: 1998967065}
   m_Layer: 5
   m_Name: Canvas
   m_TagString: Untagged
@@ -152156,6 +152169,21 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ActiveateTutorial
   tutorial: {fileID: 11400000, guid: 941812f4abd9ba4479d4c802210a4463, type: 2}
   tutorialScreen: {fileID: 1279644329}
+--- !u!114 &1998967065
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1998967058}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efc76bc550d00694aa960c2bf63d58df, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
+  _inputDeactivator: {fileID: 5521112299810859121}
+  _gamePauser: {fileID: 5521112299810859122}
+  _pauseMenuPauser: {fileID: 5521112299810859118}
 --- !u!1 &2048233116 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 4836289251051239079, guid: 5b6ad080bb08be24a991b4c0ca90a45b, type: 3}
@@ -152621,6 +152649,28 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 500a66e30f55f1749ba58ebe50c742cc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::StupidPauseClass
+--- !u!114 &5521112299810859121 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 6201797989694708135, guid: b82cefd8f6afd574fa1aa14ff6c6814d, type: 3}
+  m_PrefabInstance: {fileID: 5521112299810859117}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c3d7043f42e477e48a2dfacd87ace133, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DeactivateInputMap
+--- !u!114 &5521112299810859122 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 4005789626795362544, guid: b82cefd8f6afd574fa1aa14ff6c6814d, type: 3}
+  m_PrefabInstance: {fileID: 5521112299810859117}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b0bc5f74a217f58458d5c503a09a7486, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PauseMenuToggle
 --- !u!1001 &8949923535164271063
 PrefabInstance:
   m_ObjectHideFlags: 0
