@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: TestDialogue
   m_EditorClassIdentifier: Assembly-CSharp::GameDialogue
   Sentances:
-  - ERROR! This is a test.
+  - ERROR! This is a the defualt game text.
   - If you are seeing this, turn your eyes off immidiately and pretend that there
     are no bugs.
   - 'Bugs? What bugs, this game has no bugs.

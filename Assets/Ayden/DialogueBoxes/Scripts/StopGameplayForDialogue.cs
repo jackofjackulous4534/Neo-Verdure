@@ -2,18 +2,33 @@ using NaughtyAttributes;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
+[RequireComponent(typeof(PauseMenuToggle))]
+[RequireComponent(typeof(DeactivateInputMap))]
+[RequireComponent(typeof(StupidPauseClass))]
 public class StopGameplayForDialogue : MonoBehaviour
 {
     [Required][SerializeField] TextBox _dialogueBox;
-    [Required][SerializeField] GameDialogue _dialogue;
-    [Required][SerializeField] DeactivateInputMap _inputDeactivator;
-    [Required][SerializeField] PauseMenuToggle _gamePauser;
+    [Label("Default text dialogue")][Required][SerializeField] GameDialogue _dialogue;
+    [InfoBox("(The default text should never be used, lol)", EInfoBoxType.Normal)]
+    private DeactivateInputMap _inputDeactivator;
+    private PauseMenuToggle _gamePauser;
+    private StupidPauseClass _pauseMenuPauser;
 
-    [Required][SerializeField] StupidPauseClass _pauseMenuPauser;
+    private void Awake()
+    {
+        _inputDeactivator = GetComponent<DeactivateInputMap>();
+        _gamePauser = GetComponent<PauseMenuToggle>();
+        _pauseMenuPauser = GetComponent<StupidPauseClass>();
+    }
 
+    public void TriggerAndSetDialogue(GameDialogue dialogue)
+    {
+        _dialogue = dialogue;
+        TriggerTextInterlude();
+    }
 
-    //[Button(enabledMode: EButtonEnableMode.Playmode)]
-    public void TriggerTextInterlude()
+    [Button("Test trigger dialogue", enabledMode: EButtonEnableMode.Playmode)]
+    private void TriggerTextInterlude()
     {
         _pauseMenuPauser.enabled = false;
         _inputDeactivator.ChangeInputMapEnable(false);
