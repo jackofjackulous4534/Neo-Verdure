@@ -7,7 +7,7 @@ public class AutoEnableTutorial
     {
 #if UNITY_EDITOR
         ManditoryTutorial MD = UnityEngine.Resources.Load<ManditoryTutorial>("ManditoryTutorial"); // SCREW U UNITYYYYYYYYYYYYY
-        MD.TutorialDone = false;
+        //MD.TutorialDone = false;
 #endif
     }
 }

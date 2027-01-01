@@ -199,51 +199,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 556ba213cbc33e74f99fbe7c9f109463, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ValueBar
---- !u!1 &74398686
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 74398688}
-  - component: {fileID: 74398687}
-  m_Layer: 0
-  m_Name: SCREAM
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!114 &74398687
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 74398686}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 8ea3e49296204ee449bc2b90988fc2f9, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::SCREAM
-  _impu: {fileID: 0}
---- !u!4 &74398688
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 74398686}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 1593.5806, y: 575.874, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &118128403
 GameObject:
   m_ObjectHideFlags: 0
@@ -96168,7 +96123,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3914156293761643197, guid: 91a1019c54ae39845b13047c1251abf8, type: 3}
       propertyPath: m_ActionEvents.Array.size
-      value: 8
+      value: 9
       objectReference: {fileID: 0}
     - target: {fileID: 3914156293761643197, guid: 91a1019c54ae39845b13047c1251abf8, type: 3}
       propertyPath: m_ActionEvents.Array.data[6].m_ActionId
@@ -96179,6 +96134,10 @@ PrefabInstance:
       value: 80c50b8a-6c81-4126-85f4-fb817d51ef98
       objectReference: {fileID: 0}
     - target: {fileID: 3914156293761643197, guid: 91a1019c54ae39845b13047c1251abf8, type: 3}
+      propertyPath: m_ActionEvents.Array.data[8].m_ActionId
+      value: ea988ffd-c835-41cc-b560-e4306fd86d18
+      objectReference: {fileID: 0}
+    - target: {fileID: 3914156293761643197, guid: 91a1019c54ae39845b13047c1251abf8, type: 3}
       propertyPath: m_ActionEvents.Array.data[6].m_ActionName
       value: 'PlayerActions/Yest[/Keyboard/y]'
       objectReference: {fileID: 0}
@@ -96187,11 +96146,19 @@ PrefabInstance:
       value: 'GeneralActions/Test[/Keyboard/t]'
       objectReference: {fileID: 0}
     - target: {fileID: 3914156293761643197, guid: 91a1019c54ae39845b13047c1251abf8, type: 3}
+      propertyPath: m_ActionEvents.Array.data[8].m_ActionName
+      value: 'GeneralActions/Confirm[/Keyboard/space,/Keyboard/enter,/Mouse/leftButton]'
+      objectReference: {fileID: 0}
+    - target: {fileID: 3914156293761643197, guid: 91a1019c54ae39845b13047c1251abf8, type: 3}
       propertyPath: m_ActionEvents.Array.data[1].m_PersistentCalls.m_Calls.Array.size
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 3914156293761643197, guid: 91a1019c54ae39845b13047c1251abf8, type: 3}
       propertyPath: m_ActionEvents.Array.data[5].m_PersistentCalls.m_Calls.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3914156293761643197, guid: 91a1019c54ae39845b13047c1251abf8, type: 3}
+      propertyPath: m_ActionEvents.Array.data[8].m_PersistentCalls.m_Calls.Array.size
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 3914156293761643197, guid: 91a1019c54ae39845b13047c1251abf8, type: 3}
@@ -96204,6 +96171,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3914156293761643197, guid: 91a1019c54ae39845b13047c1251abf8, type: 3}
       propertyPath: m_ActionEvents.Array.data[5].m_PersistentCalls.m_Calls.Array.data[1].m_Mode
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3914156293761643197, guid: 91a1019c54ae39845b13047c1251abf8, type: 3}
+      propertyPath: m_ActionEvents.Array.data[8].m_PersistentCalls.m_Calls.Array.data[0].m_Mode
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3914156293761643197, guid: 91a1019c54ae39845b13047c1251abf8, type: 3}
@@ -96223,11 +96194,19 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 5521112299810859118}
     - target: {fileID: 3914156293761643197, guid: 91a1019c54ae39845b13047c1251abf8, type: 3}
+      propertyPath: m_ActionEvents.Array.data[8].m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 5521112299810859120}
+    - target: {fileID: 3914156293761643197, guid: 91a1019c54ae39845b13047c1251abf8, type: 3}
       propertyPath: m_ActionEvents.Array.data[1].m_PersistentCalls.m_Calls.Array.data[1].m_CallState
       value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 3914156293761643197, guid: 91a1019c54ae39845b13047c1251abf8, type: 3}
       propertyPath: m_ActionEvents.Array.data[5].m_PersistentCalls.m_Calls.Array.data[1].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 3914156293761643197, guid: 91a1019c54ae39845b13047c1251abf8, type: 3}
+      propertyPath: m_ActionEvents.Array.data[8].m_PersistentCalls.m_Calls.Array.data[0].m_CallState
       value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 3914156293761643197, guid: 91a1019c54ae39845b13047c1251abf8, type: 3}
@@ -96247,6 +96226,10 @@ PrefabInstance:
       value: InputToggleGame
       objectReference: {fileID: 0}
     - target: {fileID: 3914156293761643197, guid: 91a1019c54ae39845b13047c1251abf8, type: 3}
+      propertyPath: m_ActionEvents.Array.data[8].m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: InputNextSentance
+      objectReference: {fileID: 0}
+    - target: {fileID: 3914156293761643197, guid: 91a1019c54ae39845b13047c1251abf8, type: 3}
       propertyPath: m_ActionEvents.Array.data[1].m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
       value: playerAttackInput, Assembly-CSharp
       objectReference: {fileID: 0}
@@ -96261,6 +96244,10 @@ PrefabInstance:
     - target: {fileID: 3914156293761643197, guid: 91a1019c54ae39845b13047c1251abf8, type: 3}
       propertyPath: m_ActionEvents.Array.data[5].m_PersistentCalls.m_Calls.Array.data[1].m_TargetAssemblyTypeName
       value: StupidPauseClass, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 3914156293761643197, guid: 91a1019c54ae39845b13047c1251abf8, type: 3}
+      propertyPath: m_ActionEvents.Array.data[8].m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: StopGameplayForDialogue, Assembly-CSharp
       objectReference: {fileID: 0}
     - target: {fileID: 3914156293761643197, guid: 91a1019c54ae39845b13047c1251abf8, type: 3}
       propertyPath: m_ActionEvents.Array.data[1].m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_StringArgument
@@ -96284,6 +96271,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3914156293761643197, guid: 91a1019c54ae39845b13047c1251abf8, type: 3}
       propertyPath: m_ActionEvents.Array.data[5].m_PersistentCalls.m_Calls.Array.data[1].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
+    - target: {fileID: 3914156293761643197, guid: 91a1019c54ae39845b13047c1251abf8, type: 3}
+      propertyPath: m_ActionEvents.Array.data[8].m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
       value: UnityEngine.Object, UnityEngine
       objectReference: {fileID: 0}
     - target: {fileID: 5592111163522659205, guid: 91a1019c54ae39845b13047c1251abf8, type: 3}
@@ -96727,6 +96718,18 @@ MonoBehaviour:
       - m_Target: {fileID: 1998967065}
         m_TargetAssemblyTypeName: PauseGameOnStart, Assembly-CSharp
         m_MethodName: ResumeGame
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+      - m_Target: {fileID: 1998967066}
+        m_TargetAssemblyTypeName: NoTutorialTriggerDialogue, Assembly-CSharp
+        m_MethodName: TriggerDialogue
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -152061,6 +152064,7 @@ GameObject:
   - component: {fileID: 1998967059}
   - component: {fileID: 1998967064}
   - component: {fileID: 1998967065}
+  - component: {fileID: 1998967066}
   m_Layer: 5
   m_Name: Canvas
   m_TagString: Untagged
@@ -152184,6 +152188,22 @@ MonoBehaviour:
   _inputDeactivator: {fileID: 5521112299810859121}
   _gamePauser: {fileID: 5521112299810859122}
   _pauseMenuPauser: {fileID: 5521112299810859118}
+  _manditortutorials: {fileID: 11400000, guid: 941812f4abd9ba4479d4c802210a4463, type: 2}
+--- !u!114 &1998967066
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1998967058}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8ebd6960efdac9144b64c987f8f2964d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::NoTutorialTriggerDialogue
+  _dialogue: {fileID: 11400000, guid: 880b2d8de8ee0cd42ad19fe782110e6a, type: 2}
+  _dialogueManager: {fileID: 5521112299810859120}
+  _mandTut: {fileID: 11400000, guid: 941812f4abd9ba4479d4c802210a4463, type: 2}
 --- !u!1 &2048233116 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 4836289251051239079, guid: 5b6ad080bb08be24a991b4c0ca90a45b, type: 3}
@@ -152649,6 +152669,17 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 500a66e30f55f1749ba58ebe50c742cc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::StupidPauseClass
+--- !u!114 &5521112299810859120 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 6817566294680646722, guid: b82cefd8f6afd574fa1aa14ff6c6814d, type: 3}
+  m_PrefabInstance: {fileID: 5521112299810859117}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 26e639866ce40c84d82df66ce80b9929, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::StopGameplayForDialogue
 --- !u!114 &5521112299810859121 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 6201797989694708135, guid: b82cefd8f6afd574fa1aa14ff6c6814d, type: 3}
@@ -152759,4 +152790,3 @@ SceneRoots:
   - {fileID: 1853354134}
   - {fileID: 1837475839}
   - {fileID: 1676484461}
-  - {fileID: 74398688}
