@@ -3,7 +3,16 @@ using UnityEngine;
 
 public class TextBox : MonoBehaviour
 {
-    [SerializeField] TextMeshPro _textDisplay;
+    [SerializeField] TMP_Text _textDisplay;
+    [TextArea]
+    [SerializeField] string[] _sentances;
 
+    private bool _isAnimating = false;
 
+    private void Start()
+    {
+        _textDisplay.text = "RUNTIME TEXT DISPLAY TEXT";
+    }
+
+    
 }
